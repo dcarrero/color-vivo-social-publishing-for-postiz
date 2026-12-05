@@ -2,6 +2,7 @@
 
 WordPress plugin that auto-publishes and schedules your content on social networks through **your own Postiz instance** (self-hosted or Postiz Cloud). WordPress talks directly to the Postiz public API: no middleman service.
 
+- On wordpress.org: https://wordpress.org/plugins/color-vivo-social-publishing-for-postiz/
 - Requires WordPress 7.0+ and PHP 8.2+.
 - Status: version 1.0.1 (see [CHANGELOG.md](CHANGELOG.md)).
 

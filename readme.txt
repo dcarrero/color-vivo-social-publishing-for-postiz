@@ -161,3 +161,8 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 * Status sync with Postiz every 15 minutes and through the Postiz webhook, with its own tab (status, guide, URL check, last calls).
 * "Social networks" column in the posts list, failure alerts (dashboard and optional email), activity log, dashboard widget.
 * WP-CLI commands and Abilities API for AI agents.
+
+== Upgrade Notice ==
+
+= 1.0.1 =
+Adds translations for 15 languages, used when wordpress.org has no language pack for yours.
