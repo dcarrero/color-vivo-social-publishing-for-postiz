@@ -1,6 +1,6 @@
 {
 	"name": "color-vivo-social-publishing-for-postiz",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"description": "Build tooling for the Color Vivo Social Publishing for Postiz editor panel.",
 	"license": "GPL-2.0-or-later",

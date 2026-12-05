@@ -43,11 +43,6 @@
 		"lint:fix": "phpcbf",
 		"analyse": "phpstan analyse --memory-limit=1G",
 		"test": "phpunit",
-		"i18n": [
-			"wp i18n make-pot . languages/color-vivo-social-publishing-for-postiz.pot --slug=color-vivo-social-publishing-for-postiz --domain=color-vivo-social-publishing-for-postiz --exclude=vendor,tests,node_modules,assets/src",
-			"wp i18n update-po languages/color-vivo-social-publishing-for-postiz.pot languages/",
-			"wp i18n make-mo languages/",
-			"wp i18n make-json languages/ --pretty-print"
-		]
+		"i18n": "bin/i18n.sh"
 	}
 }

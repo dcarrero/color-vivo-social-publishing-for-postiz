@@ -119,7 +119,7 @@ final class ErrorAlerts implements Module {
 			<p>
 				<a class="button button-primary" href="<?php echo esc_url( self::errors_url( (int) array_key_first( $posts ) ) ); ?>"><?php esc_html_e( 'Posts with errors', 'color-vivo-social-publishing-for-postiz' ); ?></a>
 				<a class="button" href="<?php echo esc_url( admin_url( 'admin.php?page=social-relay-log&level=error' ) ); ?>"><?php esc_html_e( 'Log', 'color-vivo-social-publishing-for-postiz' ); ?></a>
-				<a href="<?php echo esc_url( $hide_url ); ?>" style="margin-left:8px"><?php esc_html_e( 'Hide until new errors', 'color-vivo-social-publishing-for-postiz' ); ?></a>
+				<a href="<?php echo esc_url( $hide_url ); ?>" style="margin-inline-start:8px"><?php esc_html_e( 'Hide until new errors', 'color-vivo-social-publishing-for-postiz' ); ?></a>
 			</p>
 		</div>
 		<?php

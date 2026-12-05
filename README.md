@@ -2,8 +2,9 @@
 
 WordPress plugin that auto-publishes and schedules your content on social networks through **your own Postiz instance** (self-hosted or Postiz Cloud). WordPress talks directly to the Postiz public API: no middleman service.
 
+- On wordpress.org: https://wordpress.org/plugins/color-vivo-social-publishing-for-postiz/
 - Requires WordPress 7.0+ and PHP 8.2+.
-- Status: version 1.0.0 (see [CHANGELOG.md](CHANGELOG.md)).
+- Status: version 1.0.1 (see [CHANGELOG.md](CHANGELOG.md)).
 
 ## Features
 
@@ -21,7 +22,7 @@ WordPress plugin that auto-publishes and schedules your content on social networ
 - REST routes for status, channels, a post's shares and a dry-run preview.
 - WP-CLI: `wp social-publishing status|test|channels|preview|share|shares|cancel|sync|log` (`wp help social-publishing` for details).
 - Abilities API: `socialrelaycvi/get-status`, `list-channels`, `preview-post`, `share-post`, `get-post-shares`, `cancel-post-shares`, available to AI agents through the MCP Adapter.
-- English base, Spanish (es_ES) translation included.
+- English base, with translations included for 15 locales (ar, ca, de_DE, es_ES, fr_FR, he_IL, id_ID, it_IT, ja, nl_NL, pl_PL, pt_BR, pt_PT, ru_RU, tr_TR).
 
 ## Development
 
@@ -90,10 +91,12 @@ Color Vivo Social Publishing for Postiz is a product by [Color Vivo](https://col
 
 ## Translations
 
-All strings are written in English with the `color-vivo-social-publishing-for-postiz` text domain. `languages/` holds the `.pot` template and the Spanish (`es_ES`) translation, ready to import into translate.wordpress.org. They stay in the repository only: the release zip leaves `languages/` out, as wordpress.org asks, and WordPress loads translations (PHP and JavaScript) from the language packs; the plugin does not call `load_plugin_textdomain()`.
+All strings are written in English with the `color-vivo-social-publishing-for-postiz` text domain. `languages/` holds the `.pot` template and one `.po` per locale (the source of truth), with the files WordPress loads compiled from them: `.l10n.php` and `.mo` for PHP and one JSON per script in `build/`.
+
+The release zip ships the compiled files (not the `.po`). `src/I18n.php` points the `lang_dir_for_domain` filter to them only when there is no language pack from translate.wordpress.org for the locale, so an approved language pack always wins. The plugin does not call `load_plugin_textdomain()`. The same translations are submitted to translate.wordpress.org.
 
 ```bash
-composer i18n   # regenerate the .pot, update the .po files and compile the .mo files
+composer i18n   # bin/i18n.sh: regenerate the .pot, update the .po files and compile .mo, .l10n.php and JSON
 ```
 
 In JavaScript, write the text domain literally in every call (`__( 'Text', 'color-vivo-social-publishing-for-postiz' )`) so the extractor finds it; run `npm run build` before `composer i18n`, because strings are extracted from `build/`. When adding strings: use `_x()` when a word has more than one meaning (e.g. "Post"), `_n()` for counts, and a `translators:` comment for every placeholder.

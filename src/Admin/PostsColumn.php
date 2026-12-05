@@ -238,7 +238,7 @@ final class PostsColumn implements Module {
 			. '.socialrelaycvi-col{display:flex;flex-wrap:wrap;gap:4px}'
 			. '.socialrelaycvi-col__badge{position:relative;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;color:#fff;font-size:11px;font-weight:600;line-height:1}'
 			. '.socialrelaycvi-col__badge img{width:22px;height:22px;border-radius:50%;object-fit:cover;background:#fff}'
-			. '.socialrelaycvi-col__badge i{position:absolute;right:-4px;bottom:-4px;display:flex;align-items:center;justify-content:center;width:12px;height:12px;border:2px solid #fff;border-radius:50%;color:#fff;font-size:9px;font-style:normal;font-weight:700;line-height:1}'
+			. '.socialrelaycvi-col__badge i{position:absolute;inset-inline-end:-4px;bottom:-4px;display:flex;align-items:center;justify-content:center;width:12px;height:12px;border:2px solid #fff;border-radius:50%;color:#fff;font-size:9px;font-style:normal;font-weight:700;line-height:1}'
 			. '.socialrelaycvi-col__none{color:#646970}'
 		);
 	}

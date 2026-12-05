@@ -3,7 +3,7 @@
  * Plugin Name:       Color Vivo Social Publishing for Postiz
  * Plugin URI:        https://github.com/dcarrero/color-vivo-social-publishing-for-postiz
  * Description:       Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud).
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 7.0
  * Requires PHP:      8.2
  * Author:            Color Vivo
@@ -11,13 +11,14 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       color-vivo-social-publishing-for-postiz
+ * Domain Path:       /languages
  *
  * @package SocialRelayCvi
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SOCIALRELAYCVI_VERSION', '1.0.0' );
+define( 'SOCIALRELAYCVI_VERSION', '1.0.1' );
 define( 'SOCIALRELAYCVI_FILE', __FILE__ );
 define( 'SOCIALRELAYCVI_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SOCIALRELAYCVI_URL', plugin_dir_url( __FILE__ ) );
@@ -47,6 +48,9 @@ if ( ! is_readable( SOCIALRELAYCVI_DIR . 'vendor/autoload.php' ) ) {
 }
 
 require_once SOCIALRELAYCVI_DIR . 'vendor/autoload.php';
+
+// Bundled translations, used only for the locales without a wordpress.org language pack.
+\SocialRelayCvi\I18n::register();
 
 // Action Scheduler must be loaded before plugins_loaded; it picks the newest copy among active plugins.
 if ( is_readable( SOCIALRELAYCVI_DIR . 'vendor/woocommerce/action-scheduler/action-scheduler.php' ) ) {

@@ -13,6 +13,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 	define( 'ABSPATH', __DIR__ . '/' );
 }
 
+if ( ! defined( 'SOCIALRELAYCVI_DIR' ) ) {
+	define( 'SOCIALRELAYCVI_DIR', dirname( __DIR__ ) . '/' );
+}
+
 // Minimal i18n stubs so pure classes with translatable labels can be tested.
 if ( ! function_exists( '__' ) ) {
 	function __( string $text, string $domain = 'default' ): string { // phpcs:ignore

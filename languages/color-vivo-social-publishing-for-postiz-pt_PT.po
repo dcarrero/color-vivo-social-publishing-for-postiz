@@ -1,0 +1,1859 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt_PT\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "Publicar e agendar automaticamente o seu conteúdo do WordPress nas redes sociais através da sua própria instância do Postiz (auto-alojada ou Postiz Cloud)."
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "O Color Vivo Social Publishing for Postiz requer PHP 8.2 ou superior."
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "Faltam as dependências do Color Vivo Social Publishing for Postiz. Execute “composer install” ou instale uma versão publicada."
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "Redes sociais"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "Publicação e agendamento de conteúdo nas redes sociais."
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "ID do artigo do WordPress."
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "Obter o estado da ligação ao Postiz"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "Indica se o site está ligado ao Postiz, o URL da instância, o caminho da API detectado e a origem da chave de API. Nunca devolve a chave."
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "Listar canais sociais"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "Lista os canais de redes sociais ligados no Postiz (ID, nome, identificador da rede, desactivado)."
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "Pré-visualizar publicações sociais"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "Mostra a mensagem que cada canal receberia para um artigo (com modelos, UTM e limites aplicados) sem enviar nada."
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "Partilhar um artigo nas redes sociais"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "Coloca em fila um artigo publicado para ser enviado ao Postiz com o seu perfil de publicação. Use primeiro preview-post para verificar as mensagens."
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "Enviar mesmo que o mesmo conteúdo já tenha sido enviado."
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "Obter o estado da partilha social de um artigo"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "Lista o que foi enviado ao Postiz para um artigo: canal, estado (em fila, publicada, erro, rascunho, cancelada), data de publicação, URL publicado e erro."
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "Cancelar publicações sociais pendentes"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "Elimina no Postiz os rascunhos e as publicações agendadas de um artigo do WordPress. As publicações que já estão nas redes não são alteradas."
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "Este artigo acabou de ser enviado. Aguarde um minuto antes de o partilhar novamente."
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "Artigo não encontrado."
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "Faltam os ecrãs de administração. Execute “npm ci && npm run build” ou instale uma versão publicada."
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "A carregar…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "Redes sociais (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "Partilhar ao publicar"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "Canais"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "Como no perfil"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "De imediato"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "Agendar"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "Próximo horário livre no Postiz"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "Rascunho no Postiz"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "Quando"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "Data e hora"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "A data é usada com “Agendar”. Vazio: o atraso do perfil após a publicação."
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "Sem imagens"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "%d imagem escolhida no editor de blocos"
+msgstr[1] "%d imagens escolhidas no editor de blocos"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "Imagens"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "Texto para todas as redes"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "Vazio = modelo do perfil"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "Partilhar novamente na próxima actualização"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "Estado"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "Ver publicação"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "Publicadas (7 dias)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "Em fila"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "Erros"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "Erros mais recentes"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "Próximas"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "Nada agendado."
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "Registo"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "Opções"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "Abrir o Postiz"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(sem título)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: algumas partilhas falharam no Postiz."
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "E mais %d artigo."
+msgstr[1] "E mais %d artigos."
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "Artigos com erros"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "Esconder até haver novos erros"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "Desculpe, não tem permissão para fazer isso."
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] Algumas partilhas nas redes sociais falharam"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "Estas partilhas para o Postiz falharam e não foram repetidas com sucesso:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "Artigos com erros: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "Recebe este email porque os emails de falhas estão activados em Social Publishing → Opções → Avançadas."
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "Erro"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "Redes sociais"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "Partilha desactivada"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "Todos os estados nas redes sociais"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "Redes sociais: com erros"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "Redes sociais: em fila ou rascunho"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "Filtrar por estado nas redes sociais"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "O Color Vivo Social Publishing for Postiz não recolhe dados dos seus visitantes. Só actua quando publica conteúdo."
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "Quando publicamos um artigo, a mensagem que escrevemos para as redes sociais, a ligação para o artigo e o endereço da sua imagem de destaque são enviados para a nossa instância do Postiz, que os publica nas redes sociais que ligámos. O Postiz torna então esse conteúdo público nessas redes."
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "Se usarmos o Postiz Cloud, essa informação é tratada pelo Postiz de acordo com a respectiva política de privacidade: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "Quando pedimos uma sugestão de mensagem, o texto do artigo é enviado para o fornecedor de IA que configurámos no WordPress, de acordo com os termos desse fornecedor. Não contém dados de visitantes."
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "Publicada"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "Cancelada"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "Publicar nas redes sociais através da sua instância do Postiz (auto-alojada ou Postiz Cloud). Defina o URL da instância em Social Publishing → Opções."
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "O Postiz ainda não está configurado."
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "O Postiz demorou demasiado a responder e pode ter criado a publicação na mesma. Verifique o Postiz antes de partilhar novamente."
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · A chave de API não é válida para esta instância do Postiz."
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · A chave de API não tem acesso a este recurso."
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · Endpoint não encontrado. Verifique o URL do Postiz."
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · Pedido demasiado grande."
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · Foi atingido o limite de pedidos da API do Postiz."
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · Resposta inesperada do Postiz."
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "Quem pode responder"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "Todos"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "Contas que segue"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "Contas mencionadas"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "Subscritores"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "Contas verificadas"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "URL da comunidade (opcional)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "Mostrar várias imagens como carrossel"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "Publicar como"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "Publicação"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "História"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "ID da pasta"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "Tipo de publicação"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "Novidade"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "Botão"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "Nenhum"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "Saiba mais"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "Reservar"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "Encomendar"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "Comprar"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "Registar"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "A cada 15 minutos"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "Use um endereço https://: a chave de API não pode circular sem encriptação."
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "O endereço do Postiz mudou: introduza de novo a chave de API para que não seja enviada para outro servidor."
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "A chave de API definida na configuração do servidor será enviada para %s. Use este endereço apenas se essa instância do Postiz for sua."
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "Este ficheiro não é uma exportação de perfis do Social Publishing."
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "Apenas estes ID de canal (nova tentativa). Vazio: todos os canais do artigo."
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "ID do canal para o qual escrever; vazio para um texto para todas as redes."
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "Pediu muitas sugestões na última hora. Tente de novo mais tarde."
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "Introduza o URL da sua instância do Postiz."
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "Introduza a sua chave de API do Postiz (Postiz → Settings → Developers → Public API)."
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "Ligação ao Postiz bem sucedida."
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "Não foi possível contactar %1$s. Verifique o URL, o DNS e a firewall. (%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "O URL do Postiz não é válido."
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "Não há nenhum fornecedor de IA configurado. Adicione um em Opções → Conectores."
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "O Postiz nunca indicou esta publicação como publicada. Verifique-a no Postiz."
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "O artigo não cumpre as condições do perfil; não foi partilhado."
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "O Postiz não está configurado; nada foi enviado."
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "O mesmo conteúdo já foi enviado; ignorado para evitar um duplicado."
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "O limite horário da API do Postiz está quase esgotado; o envio será feito dentro de 10 minutos."
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "Esta rede precisa de uma imagem e o artigo não tem nenhuma; ignorado."
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "A partilha está desactivada no perfil de publicação de “%s”."
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "A partilha está desactivada para este artigo."
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "O artigo ainda não está publicado."
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "O artigo está protegido por senha; o seu texto não é partilhado."
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "O canal já não existe no Postiz; ignorado."
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "O canal está desactivado no Postiz; ignorado."
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "Faltam opções da rede (%s); ignorado."
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "Publicações pendentes canceladas no Postiz."
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "O artigo já não está publicado; nada foi enviado."
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "O Postiz aceitou o pedido, mas não devolveu a publicação; verifique-a no Postiz."
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "Enviado ao Postiz: %1$d canal, %2$s."
+msgstr[1] "Enviado ao Postiz: %1$d canais, %2$s."
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "agendado"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "como rascunho"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "para publicar agora"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s A tentar de novo (%2$d de %3$d)."
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "Resposta inesperada ao carregamento."
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "O Postiz não conseguiu obter uma imagem (%s). Enviado sem ela."
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "Já não existe no Postiz."
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "Publicada na rede."
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "O Postiz indica um erro nesta publicação."
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "Agendado para %s"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "Agendado para %d minutos após a publicação"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "Este artigo não será partilhado: as suas categorias ou etiquetas não cumprem as condições do perfil."
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "Este artigo não será partilhado."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "Será enviado ao Postiz para %d canal:"
+msgstr[1] "Será enviado ao Postiz para %d canais:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "Ainda não há canais no Postiz."
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "Escolhidos para este artigo"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "Do perfil de publicação"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "Todos"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "Desligado no Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "%d canal seleccionado já não existe no Postiz e será ignorado."
+msgstr[1] "%d canais seleccionados já não existem no Postiz e serão ignorados."
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "Removê-los"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "Rever o perfil"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "Usar os canais do perfil"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "Opção do perfil: %s."
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "Imagem de destaque e imagens do artigo"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "Imagem de destaque"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "Partilhado sem imagens. As redes que precisam de uma (Instagram, Pinterest…) são ignoradas."
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "Apenas estas imagens, por esta ordem."
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "Escolha as imagens para este artigo na biblioteca multimédia."
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "Este artigo ainda não tem imagens para a opção do perfil."
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "Perfil"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "Escolher"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "Remover imagem"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "Editar selecção"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "Seleccionar imagens"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s recebe as primeiras %2$d."
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "personalizado"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "Inserir etiqueta de variável"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "Artigo"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "Título"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "Excerto, até 180 caracteres"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "Primeiras 40 palavras do conteúdo"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "Ligação para o artigo"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "Ligação curta"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "Autor"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "Data"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "Minutos de leitura"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "Categorias e etiquetas"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "Categoria principal (Yoast ou Rank Math) ou a primeira"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "Todas as categorias"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "Etiquetas como #hashtags"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "Categorias como #hashtags"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "Site e SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "Nome do site"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "Título SEO ou o título"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "Descrição meta ou o excerto"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "Fios"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "Nova parte do fio"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "Sugerir com IA"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "Anular"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "Usar texto do perfil"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "A IA usa o artigo guardado e o seu fornecedor em Opções → Conectores. Reveja o texto antes de publicar."
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "texto próprio"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "Todas"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "Texto para todos os canais"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "Deixe em branco para usar o modelo do perfil (a cinzento). Um ponto no separador de um canal indica que tem texto próprio."
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "Vazio: usa o texto para todos os canais. Limite: %d caracteres; verifique a contagem na pré-visualização."
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "Vazio: usa o texto para todos os canais."
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "caracteres"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "Fio de %d parte."
+msgstr[1] "Fio de %d partes."
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "Mais longo do que a rede permite: será encurtado."
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (%2$d canal)"
+msgstr[1] "%1$s (%2$d canais)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "Este artigo não cumpre as condições do perfil e não será partilhado."
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "Tem alterações por guardar: a pré-visualização mostra a última versão guardada."
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "Com base na última versão guardada."
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "Guarde um rascunho para ver a pré-visualização."
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "Em fila para o Postiz. O estado é actualizado aqui dentro de poucos segundos."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d em fila"
+msgstr[1] "%d em fila"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d publicada"
+msgstr[1] "%d publicadas"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "%d erro"
+msgstr[1] "%d erros"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "%d rascunho no Postiz"
+msgstr[1] "%d rascunhos no Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d cancelada"
+msgstr[1] "%d canceladas"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "Não foi possível carregar o estado:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "Tentar de novo"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "Ainda nada foi enviado ao Postiz."
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "Canal inexistente no Postiz"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "Pendente"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "Partilhar novamente agora…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "Não há canais para partilhar: escolha alguns em Canais."
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "Guarde primeiro as alterações: o Postiz recebe a versão guardada."
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "Cancelar pendentes"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "Partilhar novamente agora?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "Partilhar novamente"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "O artigo guardado é enviado novamente ao Postiz para %1$d canal. Momento de publicação: %2$s."
+msgstr[1] "O artigo guardado é enviado novamente ao Postiz para %1$d canais. Momento de publicação: %2$s."
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "Cancelar o que está pendente?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "Manter"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "%d publicação agendada cancelada no Postiz."
+msgstr[1] "%d publicações agendadas canceladas no Postiz."
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "Nada pendente no Postiz para este artigo."
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "As publicações agendadas e os rascunhos deste artigo são eliminados no Postiz. O que já foi publicado mantém-se."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "O Postiz publica de imediato quando o artigo é publicado."
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "O Postiz escolhe o próximo horário livre no calendário de publicação de cada canal."
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "É criado como rascunho no Postiz, para rever e publicar lá."
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "Sem data: logo após a publicação."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "O Postiz publica nesta data. Uma data passada significa de imediato."
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "Sem data: %d minutos após a publicação, como no perfil."
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "Agora"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "Próximo horário livre"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "Rascunho"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "Escolher uma data"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "Limpar"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "Voltar ao perfil (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(Opção do perfil.)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "A partilha está desactivada para este tipo de conteúdo."
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "O Postiz ainda não está ligado."
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "Configurar um perfil de publicação"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "Ligar o Postiz"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "Perfil “%1$s” · %2$d de %3$d canais · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "Partilhar este artigo"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "Mensagem"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "Pré-visualização"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "Todos os níveis"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "Informação"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "Partilha"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "Sincronização de estado"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "Teste de ligação"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "Carregamento de imagem"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "Nível"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "Acção"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "Canal"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "Limpar registo"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "Publicadas (30 dias)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "Erros (30 dias)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "Pedidos ao Postiz na última hora (permite 90)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "Pesquisar mensagens"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "Registo limpo."
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "Nenhuma entrada corresponde à pesquisa ou ao filtro."
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "Ainda não há nada no registo."
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "Anterior"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "Página %1$d de %2$d (%3$d entradas)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "Seguinte"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "Eliminar todas as entradas do registo? Esta acção não pode ser anulada."
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "Publicar de imediato"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "Agendar com atraso"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "Criar como rascunho no Postiz"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "Importados: %s."
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "Não existem neste site, ignorados: %s."
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "Categorias ou etiquetas que não existem neste site, deixadas de fora das condições: %s."
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "%d canal não existe na sua instância do Postiz. Reveja os perfis para o remover."
+msgstr[1] "%d canais não existem na sua instância do Postiz. Reveja os perfis para os remover."
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "Perfis de publicação"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "Copie os seus perfis para outro site: canais, mensagens, momento de publicação e condições. A ligação ao Postiz não é incluída."
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "Exportar perfis"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "Importar perfis…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "Importar perfis?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "“%1$s” substitui os perfis de: %2$s."
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "Os outros tipos de conteúdo mantêm o seu perfil. Os artigos já partilhados não são alterados."
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "Importar"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "Notificações"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "Guardado."
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "Enviar-me um email quando uma partilha falhar"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "Um resumo para %s, no máximo uma vez por hora, apenas das falhas que não foram repetidas com sucesso. Os administradores também vêem um aviso no painel."
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "Dados do plugin"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Eliminar todos os dados do plugin quando o plugin for eliminado"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "Remove a configuração, o registo, o histórico de envios e as opções de cada artigo. Nada é eliminado no Postiz."
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "Imposto por SOCIALRELAYCVI_DELETE_DATA no wp-config.php."
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "Última chamada %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "Nenhuma chamada recebida"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "Chamada sem publicações (um teste do Postiz?)."
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "%d publicação não enviada a partir deste site."
+msgstr[1] "%d publicações não enviadas a partir deste site."
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "Webhook do Postiz"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "O Postiz chama este URL assim que uma publicação sai, e o estado no WordPress é actualizado de imediato. Sem ele, o plugin consulta o Postiz a cada 15 minutos."
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "Este site (%s) não está acessível a partir da internet, pelo que o Postiz só o pode chamar se ambos estiverem na mesma máquina ou rede. Os estados continuam a ser actualizados a cada 15 minutos."
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "Nenhuma chamada há vários dias. Se publicou entretanto, verifique se o webhook ainda existe no Postiz com este URL."
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "URL do webhook"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "Copiado"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "Copiar"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "Foi criado um novo URL do webhook. Actualize-o no Postiz: o anterior já não funciona."
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "Configurar no Postiz"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "No Postiz, abra Settings → Webhooks e adicione um webhook."
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "Dê-lhe um nome (por exemplo, “WordPress”), cole o URL acima e escolha todos os canais ou apenas os usados neste site."
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "Guarde-o e prima “Send test”: a chamada aparece abaixo dentro de poucos segundos."
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "O URL responde. O Postiz pode usá-lo se conseguir chegar a este site."
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "O URL responde “não encontrado” (404). A API REST pode estar desactivada ou reescrita: verifique as ligações permanentes e qualquer plugin que limite a API REST."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "O URL está bloqueado (%d). Um plugin de segurança, a Cloudflare ou uma firewall está a impedir as chamadas à API REST: permita /wp-json/socialrelaycvi/v1/webhook/."
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "Este servidor não conseguiu chamar o seu próprio endereço. Muitos fornecedores de alojamento bloqueiam-no, por isso não significa que o Postiz não consiga: use “Send test” no Postiz para confirmar."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "Resposta inesperada (%d). Use “Send test” no Postiz para verificar."
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "Verificar URL"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "Criar um novo URL"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "Criar novo URL"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "O URL actual deixa de funcionar de imediato e terá de colar o novo no Postiz. Continuar?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "Últimas chamadas"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "Ainda não há chamadas. A primeira aparece aqui quando o Postiz publicar ou quando premir “Send test”."
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "Lida da variável de ambiente POSTIZ_API_KEY."
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "Definida no wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "Não ligado"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "Não é possível contactar o Postiz"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "Ligado · %d canal"
+msgstr[1] "Ligado · %d canais"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "Instância do Postiz"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "Os estados são actualizados de imediato através do webhook do Postiz."
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "Os estados são actualizados a cada 15 minutos. Configure o webhook (separador Webhook) para os receber de imediato."
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "Ligado ao Postiz. %d canal disponível."
+msgstr[1] "Ligado ao Postiz. %d canais disponíveis."
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "URL do Postiz"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "API detectada: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "O endereço do seu Postiz auto-alojado. Para o Postiz Cloud, use https://api.postiz.com."
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "Chave de API"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "Cole a sua chave de API"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "No Postiz: Settings → Developers → Public API. Deixe em branco para manter a chave actual."
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "Guardar e testar ligação"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "Seguinte: configurar um perfil de publicação"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "Documentação da API pública do Postiz"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "Usar este endereço"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "Para não guardar a chave na base de dados, os programadores podem usar SOCIALRELAYCVI_POSTIZ_API_KEY no wp-config.php ou a variável de ambiente POSTIZ_API_KEY."
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "Categorias"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "%d categoria seleccionada."
+msgstr[1] "%d categorias seleccionadas."
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "Pesquisar categorias"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "Nenhuma categoria corresponde."
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "Apenas"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "Partilhar apenas artigos com pelo menos uma destas. Vazio: qualquer artigo."
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "Nunca"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "Nunca partilhar artigos com alguma destas, mesmo que correspondam a “Apenas”."
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "Escolha os artigos a partilhar pelas suas categorias e etiquetas (as deste site). Deixe tudo em branco para partilhar todos os artigos."
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "Modelo para este canal (limite: %d caracteres)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "Modelo para este canal"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "Vazio = modelo comum"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "Por omissão"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "Partilhar %s no momento da publicação"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "A partilha está activa, mas não há nenhum canal marcado, pelo que nada será enviado. Escolha pelo menos um canal abaixo."
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "Ainda não há canais no Postiz. Adicione-os no Postiz e recarregue esta página."
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "%d canal deste perfil já não existe no Postiz e é ignorado."
+msgstr[1] "%d canais deste perfil já não existem no Postiz e são ignorados."
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "Modelo da mensagem"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "Use “Inserir etiqueta de variável” para os dados do artigo. Os filtros como |limit:100, |words:30, |upper, |hashtag ou |default:text vão dentro de uma etiqueta de variável. Uma linha com --- inicia uma nova parte do fio."
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "Opcional. Um canal sem modelo próprio usa o modelo comum."
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "Atraso em minutos"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "Até 10 imagens; cada rede recebe as que aceitar (X 4, LinkedIn 9, Instagram 10, Pinterest 1). No editor é possível escolher outras para cada artigo."
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "Permitir que os editores voltem a partilhar um artigo depois de o actualizar"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "Condições"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "Ligações e etiquetas"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "Adicionar parâmetros UTM a {url} (utm_source = rede, utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "Aceita etiquetas de variável, por exemplo {slug}."
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "Encurtar ligações com o Postiz"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "Etiquetar as publicações no Postiz com as categorias do artigo"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "Testar este perfil"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "Escolha um artigo para ver as mensagens que o perfil guardado enviaria. Nada é enviado."
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "Guarde o perfil para testar as alterações mais recentes."
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "Escreva para pesquisar um artigo…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "Nenhum canal seleccionado."
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "Ligue primeiro o Postiz (separador Ligação)."
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "partilha activa"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "Um perfil por tipo de conteúdo: active a partilha, escolha os canais, ajuste a mensagem e guarde. Os artigos passam a ser partilhados quando os publicar."
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "Guardar perfis"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "Alterações não guardadas"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "Perfis guardados."
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "Ligação"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "Avançadas"
