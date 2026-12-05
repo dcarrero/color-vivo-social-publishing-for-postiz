@@ -193,7 +193,10 @@ export default function ProfileTransfer( { settings, setSettings } ) {
 		<Card>
 			<CardHeader>
 				<h3>
-					{ __( 'Publishing profiles', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Publishing profiles',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</h3>
 			</CardHeader>
 			<CardBody>
@@ -220,7 +223,10 @@ export default function ProfileTransfer( { settings, setSettings } ) {
 						isBusy={ busy && ! pending }
 						disabled={ busy }
 					>
-						{ __( 'Export profiles', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Export profiles',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 					<FormFileUpload
 						accept="application/json,.json"
@@ -272,7 +278,10 @@ export default function ProfileTransfer( { settings, setSettings } ) {
 							onClick={ () => setPending( null ) }
 							disabled={ busy }
 						>
-							{ __( 'Cancel', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Cancel',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Button>
 						<Button
 							variant="primary"
@@ -280,7 +289,10 @@ export default function ProfileTransfer( { settings, setSettings } ) {
 							isBusy={ busy }
 							disabled={ busy }
 						>
-							{ __( 'Import', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Import',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Button>
 					</Flex>
 				</Modal>

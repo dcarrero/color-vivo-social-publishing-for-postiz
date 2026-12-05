@@ -74,7 +74,10 @@ export default function ProfilesTab( {
 				<Marked
 					label={ info.label }
 					marked={ !! profiles[ name ]?.enabled }
-					note={ __( 'sharing on', 'color-vivo-social-publishing-for-postiz' ) }
+					note={ __(
+						'sharing on',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 			),
 		} )
@@ -145,16 +148,25 @@ export default function ProfilesTab( {
 					disabled={ busy || ! dirty }
 					__next40pxDefaultSize
 				>
-					{ __( 'Save profiles', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Save profiles',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</Button>
 				{ dirty && (
 					<span className="description">
-						{ __( 'Unsaved changes', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Unsaved changes',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</span>
 				) }
 				{ saved && ! dirty && (
 					<span className="socialrelaycvi-settings__saved">
-						{ __( 'Profiles saved.', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Profiles saved.',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</span>
 				) }
 			</div>

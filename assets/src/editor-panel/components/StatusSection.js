@@ -62,7 +62,12 @@ function statusCount( status, count ) {
 		case 'error':
 			return sprintf(
 				/* translators: %d: number of channels. */
-				_n( '%d error', '%d errors', count, 'color-vivo-social-publishing-for-postiz' ),
+				_n(
+					'%d error',
+					'%d errors',
+					count,
+					'color-vivo-social-publishing-for-postiz'
+				),
 				count
 			);
 		case 'draft':
@@ -136,7 +141,11 @@ function Confirm( {
 			<p>{ children }</p>
 			<Flex justify="flex-end" gap={ 2 }>
 				<Button variant="tertiary" onClick={ onClose }>
-					{ dismiss || __( 'Cancel', 'color-vivo-social-publishing-for-postiz' ) }
+					{ dismiss ||
+						__(
+							'Cancel',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 				</Button>
 				<Button
 					variant="primary"
@@ -291,7 +300,10 @@ export default function StatusSection( { postId, saves, meta } ) {
 					) }{ ' ' }
 					{ loadError }{ ' ' }
 					<Button variant="link" onClick={ load }>
-						{ __( 'Retry', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Retry',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				</Notice>
 			) }
@@ -411,7 +423,10 @@ export default function StatusSection( { postId, saves, meta } ) {
 					isBusy={ busy }
 					onClick={ () => setAsking( 'share' ) }
 				>
-					{ __( 'Share again now…', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Share again now…',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</Button>
 				{ ! channelCount && ! dirty && (
 					<p className="description">
@@ -433,13 +448,19 @@ export default function StatusSection( { postId, saves, meta } ) {
 
 			<p className="description socialrelaycvi-status__footer">
 				<Button variant="link" onClick={ load }>
-					{ __( 'Refresh', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Refresh',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</Button>
 				{ config.canManage && (
 					<>
 						{ ' · ' }
 						<ExternalLink href={ config.logUrl }>
-							{ __( 'Log', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Log',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</ExternalLink>
 					</>
 				) }
@@ -467,7 +488,10 @@ export default function StatusSection( { postId, saves, meta } ) {
 						'Share again now?',
 						'color-vivo-social-publishing-for-postiz'
 					) }
-					confirm={ __( 'Share again', 'color-vivo-social-publishing-for-postiz' ) }
+					confirm={ __(
+						'Share again',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					onConfirm={ () => shareAgain() }
 					onClose={ () => setAsking( null ) }
 				>
@@ -495,7 +519,10 @@ export default function StatusSection( { postId, saves, meta } ) {
 						'Cancel pending',
 						'color-vivo-social-publishing-for-postiz'
 					) }
-					dismiss={ __( 'Keep them', 'color-vivo-social-publishing-for-postiz' ) }
+					dismiss={ __(
+						'Keep them',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					danger
 					onConfirm={ cancelPending }
 					onClose={ () => setAsking( null ) }

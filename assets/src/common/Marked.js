@@ -19,7 +19,10 @@ export default function Marked( { label, marked, note } ) {
 					<span className="screen-reader-text">
 						{ ` (${
 							note ||
-							__( 'customized', 'color-vivo-social-publishing-for-postiz' )
+							__(
+								'customized',
+								'color-vivo-social-publishing-for-postiz'
+							)
 						})` }
 					</span>
 				</>

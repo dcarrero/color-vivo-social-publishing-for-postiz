@@ -36,7 +36,10 @@ export function webhookStatus( last ) {
 	if ( ! last ) {
 		return {
 			kind: 'off',
-			text: __( 'Never received', 'color-vivo-social-publishing-for-postiz' ),
+			text: __(
+				'Never received',
+				'color-vivo-social-publishing-for-postiz'
+			),
 		};
 	}
 	const days = ( Date.now() / 1000 - last ) / 86400;
@@ -275,7 +278,10 @@ export default function WebhookTab( { settings, setSettings } ) {
 			<Card className="socialrelaycvi-webhook">
 				<CardHeader>
 					<h3>
-						{ __( 'Postiz webhook', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Postiz webhook',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</h3>
 					<span
 						className={ `socialrelaycvi-connection__status is-${ status.kind }` }
@@ -331,8 +337,14 @@ export default function WebhookTab( { settings, setSettings } ) {
 							__next40pxDefaultSize
 						>
 							{ copied
-								? __( 'Copied', 'color-vivo-social-publishing-for-postiz' )
-								: __( 'Copy', 'color-vivo-social-publishing-for-postiz' ) }
+								? __(
+										'Copied',
+										'color-vivo-social-publishing-for-postiz'
+								  )
+								: __(
+										'Copy',
+										'color-vivo-social-publishing-for-postiz'
+								  ) }
 						</Button>
 					</div>
 
@@ -388,7 +400,10 @@ export default function WebhookTab( { settings, setSettings } ) {
 							isBusy={ checking }
 							disabled={ checking }
 						>
-							{ __( 'Check URL', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Check URL',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Button>
 						<Button
 							variant="tertiary"
@@ -421,7 +436,12 @@ export default function WebhookTab( { settings, setSettings } ) {
 
 			<Card>
 				<CardHeader>
-					<h3>{ __( 'Last calls', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+					<h3>
+						{ __(
+							'Last calls',
+							'color-vivo-social-publishing-for-postiz'
+						) }
+					</h3>
 				</CardHeader>
 				<CardBody>
 					{ webhook.history.length ? (

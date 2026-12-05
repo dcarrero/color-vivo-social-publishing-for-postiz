@@ -21,11 +21,17 @@ if ( config ) {
 		render: () => (
 			<>
 				<PluginSidebarMoreMenuItem target={ SIDEBAR } icon={ ICON }>
-					{ __( 'Social Publishing', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Social Publishing',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</PluginSidebarMoreMenuItem>
 				<PluginSidebar
 					name={ SIDEBAR }
-					title={ __( 'Social networks', 'color-vivo-social-publishing-for-postiz' ) }
+					title={ __(
+						'Social networks',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					icon={ ICON }
 				>
 					<Sidebar />

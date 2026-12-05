@@ -85,7 +85,10 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 	if ( connection.configured && settings.channelsError ) {
 		status = {
 			kind: 'error',
-			text: __( 'Cannot reach Postiz', 'color-vivo-social-publishing-for-postiz' ),
+			text: __(
+				'Cannot reach Postiz',
+				'color-vivo-social-publishing-for-postiz'
+			),
 		};
 	} else if ( connection.configured ) {
 		status = {
@@ -106,7 +109,12 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 	return (
 		<Card className="socialrelaycvi-connection">
 			<CardHeader>
-				<h3>{ __( 'Postiz instance', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+				<h3>
+					{ __(
+						'Postiz instance',
+						'color-vivo-social-publishing-for-postiz'
+					) }
+				</h3>
 				<span
 					className={ `socialrelaycvi-connection__status is-${ status.kind }` }
 				>
@@ -153,7 +161,10 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 				) }
 
 				<TextControl
-					label={ __( 'Postiz URL', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Postiz URL',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					type="url"
 					value={ url }
 					placeholder="https://postiz.example.com"
@@ -181,7 +192,10 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 
 				{ connection.key_editable ? (
 					<TextControl
-						label={ __( 'API key', 'color-vivo-social-publishing-for-postiz' ) }
+						label={ __(
+							'API key',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						type="password"
 						autoComplete="off"
 						value={ key }
@@ -204,7 +218,10 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 					<>
 						<p>
 							<strong>
-								{ __( 'API key', 'color-vivo-social-publishing-for-postiz' ) }
+								{ __(
+									'API key',
+									'color-vivo-social-publishing-for-postiz'
+								) }
 							</strong>
 							<br />
 							<code>{ connection.masked_key }</code>

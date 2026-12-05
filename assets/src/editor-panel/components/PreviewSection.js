@@ -103,7 +103,10 @@ export default function PreviewSection( { postId, saves } ) {
 							'color-vivo-social-publishing-for-postiz'
 					  ) }{ ' ' }
 				<Button variant="link" onClick={ load } disabled={ loading }>
-					{ __( 'Refresh', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Refresh',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</Button>
 			</p>
 		</>

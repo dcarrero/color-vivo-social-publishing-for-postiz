@@ -72,14 +72,20 @@ export default function ChannelsSection( { meta, setMeta } ) {
 							)
 						}
 					>
-						{ __( 'All', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'All',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 					{ ' · ' }
 					<Button
 						variant="link"
 						onClick={ () => setChannels( [ NO_CHANNELS ] ) }
 					>
-						{ __( 'None', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'None',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				</span>
 			</div>
@@ -129,7 +135,10 @@ export default function ChannelsSection( { meta, setMeta } ) {
 								)
 							}
 						>
-							{ __( 'Remove them', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Remove them',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Button>
 					) : (
 						config.canManage && (

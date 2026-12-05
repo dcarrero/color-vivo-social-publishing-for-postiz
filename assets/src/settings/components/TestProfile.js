@@ -56,7 +56,10 @@ export default function TestProfile( { postType, dirty } ) {
 							value: post.id,
 							label:
 								decodeEntities( post.title?.rendered || '' ) ||
-								__( '(no title)', 'color-vivo-social-publishing-for-postiz' ),
+								__(
+									'(no title)',
+									'color-vivo-social-publishing-for-postiz'
+								),
 						} ) )
 					);
 				} )
@@ -87,7 +90,10 @@ export default function TestProfile( { postType, dirty } ) {
 		<Card className="socialrelaycvi-settings__test">
 			<CardHeader>
 				<h3>
-					{ __( 'Test this profile', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Test this profile',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</h3>
 			</CardHeader>
 			<CardBody>

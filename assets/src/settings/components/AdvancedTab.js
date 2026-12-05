@@ -51,7 +51,10 @@ export default function AdvancedTab( { settings, setSettings } ) {
 			<Card>
 				<CardHeader>
 					<h3>
-						{ __( 'Notifications', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Notifications',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</h3>
 				</CardHeader>
 				<CardBody>
@@ -60,7 +63,10 @@ export default function AdvancedTab( { settings, setSettings } ) {
 							status="success"
 							onRemove={ () => setSaved( false ) }
 						>
-							{ __( 'Saved.', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Saved.',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Notice>
 					) }
 					{ error && (
@@ -93,7 +99,12 @@ export default function AdvancedTab( { settings, setSettings } ) {
 			</Card>
 			<Card>
 				<CardHeader>
-					<h3>{ __( 'Plugin data', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+					<h3>
+						{ __(
+							'Plugin data',
+							'color-vivo-social-publishing-for-postiz'
+						) }
+					</h3>
 				</CardHeader>
 				<CardBody>
 					<ToggleControl

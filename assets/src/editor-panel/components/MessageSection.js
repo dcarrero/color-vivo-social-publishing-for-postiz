@@ -98,7 +98,10 @@ function MessageEditor( {
 						isBusy={ thinking }
 						disabled={ thinking || ! postId }
 					>
-						{ __( 'Suggest with AI', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Suggest with AI',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				) }
 				<TagMenu onInsert={ insert } />
@@ -111,7 +114,10 @@ function MessageEditor( {
 							setPrevious( null );
 						} }
 					>
-						{ __( 'Undo', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Undo',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				) }
 				{ value && previous === null && (
@@ -120,7 +126,10 @@ function MessageEditor( {
 						size="compact"
 						onClick={ () => onChange( '' ) }
 					>
-						{ __( 'Use profile text', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Use profile text',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				) }
 			</div>
@@ -173,7 +182,10 @@ export default function MessageSection( { meta, setMeta } ) {
 					( shared ? ' · ' + network( identifier ).label : '' )
 				}
 				marked={ !! overrides[ id ] }
-				note={ __( 'own text', 'color-vivo-social-publishing-for-postiz' ) }
+				note={ __(
+					'own text',
+					'color-vivo-social-publishing-for-postiz'
+				) }
 			/>
 		);
 	};
@@ -183,9 +195,15 @@ export default function MessageSection( { meta, setMeta } ) {
 			name: ALL,
 			title: (
 				<Marked
-					label={ __( 'All', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'All',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					marked={ !! message }
-					note={ __( 'own text', 'color-vivo-social-publishing-for-postiz' ) }
+					note={ __(
+						'own text',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 			),
 		},

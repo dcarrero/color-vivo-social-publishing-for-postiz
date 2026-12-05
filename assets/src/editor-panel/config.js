@@ -142,11 +142,20 @@ export function modeLabel( mode ) {
 				config.profile.delayMinutes
 			);
 		case 'slot':
-			return __( 'Next free time in Postiz', 'color-vivo-social-publishing-for-postiz' );
+			return __(
+				'Next free time in Postiz',
+				'color-vivo-social-publishing-for-postiz'
+			);
 		case 'draft':
-			return __( 'Draft in Postiz', 'color-vivo-social-publishing-for-postiz' );
+			return __(
+				'Draft in Postiz',
+				'color-vivo-social-publishing-for-postiz'
+			);
 		default:
-			return __( 'Right away', 'color-vivo-social-publishing-for-postiz' );
+			return __(
+				'Right away',
+				'color-vivo-social-publishing-for-postiz'
+			);
 	}
 }
 
@@ -161,7 +170,10 @@ export function statusLabel( status ) {
 		queued: __( 'Queued', 'color-vivo-social-publishing-for-postiz' ),
 		published: __( 'Published', 'color-vivo-social-publishing-for-postiz' ),
 		error: __( 'Error', 'color-vivo-social-publishing-for-postiz' ),
-		draft: __( 'Draft in Postiz', 'color-vivo-social-publishing-for-postiz' ),
+		draft: __(
+			'Draft in Postiz',
+			'color-vivo-social-publishing-for-postiz'
+		),
 		cancelled: __( 'Cancelled', 'color-vivo-social-publishing-for-postiz' ),
 		pending: __( 'Pending', 'color-vivo-social-publishing-for-postiz' ),
 	};

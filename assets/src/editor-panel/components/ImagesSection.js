@@ -39,7 +39,10 @@ export function imagesLabel( mode ) {
 		case 'none':
 			return __( 'No images', 'color-vivo-social-publishing-for-postiz' );
 		default:
-			return __( 'Featured image', 'color-vivo-social-publishing-for-postiz' );
+			return __(
+				'Featured image',
+				'color-vivo-social-publishing-for-postiz'
+			);
 	}
 }
 
@@ -216,7 +219,10 @@ export default function ImagesSection( { meta, setMeta } ) {
 	return (
 		<>
 			<ToggleGroupControl
-				label={ __( 'Images', 'color-vivo-social-publishing-for-postiz' ) }
+				label={ __(
+					'Images',
+					'color-vivo-social-publishing-for-postiz'
+				) }
 				hideLabelFromVision
 				value={ mode }
 				onChange={ setMode }
@@ -226,15 +232,24 @@ export default function ImagesSection( { meta, setMeta } ) {
 			>
 				<ToggleGroupControlOption
 					value="profile"
-					label={ __( 'Profile', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Profile',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 				<ToggleGroupControlOption
 					value="choose"
-					label={ __( 'Choose', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Choose',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 				<ToggleGroupControlOption
 					value="none"
-					label={ __( 'None', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'None',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 			</ToggleGroupControl>
 
@@ -285,8 +300,14 @@ export default function ImagesSection( { meta, setMeta } ) {
 				<div className="socialrelaycvi-images__actions">
 					{ picker(
 						ids.length
-							? __( 'Edit selection', 'color-vivo-social-publishing-for-postiz' )
-							: __( 'Select images', 'color-vivo-social-publishing-for-postiz' ),
+							? __(
+									'Edit selection',
+									'color-vivo-social-publishing-for-postiz'
+							  )
+							: __(
+									'Select images',
+									'color-vivo-social-publishing-for-postiz'
+							  ),
 						'secondary'
 					) }
 				</div>

@@ -56,15 +56,23 @@ function SettingsApp() {
 	const tabs = [
 		{
 			name: 'connection',
-			title: __( 'Connection', 'color-vivo-social-publishing-for-postiz' ),
+			title: __(
+				'Connection',
+				'color-vivo-social-publishing-for-postiz'
+			),
 		},
 		{
 			name: 'profiles',
 			title:
-				__( 'Publishing profiles', 'color-vivo-social-publishing-for-postiz' ) +
-				( dirty ? ' *' : '' ),
+				__(
+					'Publishing profiles',
+					'color-vivo-social-publishing-for-postiz'
+				) + ( dirty ? ' *' : '' ),
 		},
-		{ name: 'webhook', title: __( 'Webhook', 'color-vivo-social-publishing-for-postiz' ) },
+		{
+			name: 'webhook',
+			title: __( 'Webhook', 'color-vivo-social-publishing-for-postiz' ),
+		},
 		{
 			name: 'advanced',
 			title: __( 'Advanced', 'color-vivo-social-publishing-for-postiz' ),
@@ -74,7 +82,10 @@ function SettingsApp() {
 	return (
 		<div className="socialrelaycvi-settings">
 			<h1>
-				{ __( 'Color Vivo Social Publishing for Postiz', 'color-vivo-social-publishing-for-postiz' ) }
+				{ __(
+					'Color Vivo Social Publishing for Postiz',
+					'color-vivo-social-publishing-for-postiz'
+				) }
 			</h1>
 			<TabPanel
 				key={ tab.key }

@@ -37,7 +37,10 @@ export default function NetworkOptions( {
 	const title =
 		`${ channel.name } · ${ network( channel.identifier ).label }` +
 		( customized
-			? ` · ${ __( 'customized', 'color-vivo-social-publishing-for-postiz' ) }`
+			? ` · ${ __(
+					'customized',
+					'color-vivo-social-publishing-for-postiz'
+			  ) }`
 			: '' );
 
 	return (

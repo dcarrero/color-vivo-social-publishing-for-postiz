@@ -94,7 +94,12 @@ export default function ProfileEditor( {
 
 			<Card>
 				<CardHeader>
-					<h3>{ __( 'Channels', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+					<h3>
+						{ __(
+							'Channels',
+							'color-vivo-social-publishing-for-postiz'
+						) }
+					</h3>
 				</CardHeader>
 				<CardBody>
 					{ ! channels.length && (
@@ -145,7 +150,12 @@ export default function ProfileEditor( {
 
 			<Card>
 				<CardHeader>
-					<h3>{ __( 'Message', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+					<h3>
+						{ __(
+							'Message',
+							'color-vivo-social-publishing-for-postiz'
+						) }
+					</h3>
 				</CardHeader>
 				<CardBody>
 					<TemplateField
@@ -200,11 +210,19 @@ export default function ProfileEditor( {
 
 			<Card>
 				<CardHeader>
-					<h3>{ __( 'When', 'color-vivo-social-publishing-for-postiz' ) }</h3>
+					<h3>
+						{ __(
+							'When',
+							'color-vivo-social-publishing-for-postiz'
+						) }
+					</h3>
 				</CardHeader>
 				<CardBody>
 					<SelectControl
-						label={ __( 'When', 'color-vivo-social-publishing-for-postiz' ) }
+						label={ __(
+							'When',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						hideLabelFromVision
 						value={ profile.mode }
 						options={ MODES }
@@ -232,7 +250,10 @@ export default function ProfileEditor( {
 						/>
 					) }
 					<SelectControl
-						label={ __( 'Images', 'color-vivo-social-publishing-for-postiz' ) }
+						label={ __(
+							'Images',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						value={ profile.images }
 						options={ IMAGE_MODES }
 						onChange={ ( images ) => update( { images } ) }
@@ -262,7 +283,10 @@ export default function ProfileEditor( {
 				<Card>
 					<CardHeader>
 						<h3>
-							{ __( 'Conditions', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Conditions',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</h3>
 					</CardHeader>
 					<CardBody>
@@ -279,7 +303,10 @@ export default function ProfileEditor( {
 			<Card>
 				<CardHeader>
 					<h3>
-						{ __( 'Links and tags', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Links and tags',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</h3>
 				</CardHeader>
 				<CardBody>

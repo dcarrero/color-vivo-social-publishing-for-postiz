@@ -32,9 +32,18 @@ const channels = config.channels || {};
 const PER_PAGE = 25;
 
 const LEVELS = [
-	{ value: '', label: __( 'All levels', 'color-vivo-social-publishing-for-postiz' ) },
-	{ value: 'info', label: __( 'Info', 'color-vivo-social-publishing-for-postiz' ) },
-	{ value: 'error', label: __( 'Error', 'color-vivo-social-publishing-for-postiz' ) },
+	{
+		value: '',
+		label: __( 'All levels', 'color-vivo-social-publishing-for-postiz' ),
+	},
+	{
+		value: 'info',
+		label: __( 'Info', 'color-vivo-social-publishing-for-postiz' ),
+	},
+	{
+		value: 'error',
+		label: __( 'Error', 'color-vivo-social-publishing-for-postiz' ),
+	},
 ];
 
 /**
@@ -48,7 +57,10 @@ function actionLabel( action ) {
 		share: __( 'Share', 'color-vivo-social-publishing-for-postiz' ),
 		cancel: __( 'Cancel', 'color-vivo-social-publishing-for-postiz' ),
 		sync: __( 'Status sync', 'color-vivo-social-publishing-for-postiz' ),
-		test: __( 'Connection test', 'color-vivo-social-publishing-for-postiz' ),
+		test: __(
+			'Connection test',
+			'color-vivo-social-publishing-for-postiz'
+		),
 		upload: __( 'Image upload', 'color-vivo-social-publishing-for-postiz' ),
 		webhook: __( 'Webhook', 'color-vivo-social-publishing-for-postiz' ),
 	};
@@ -80,7 +92,10 @@ function Row( { item } ) {
 				{ item.edit_link && (
 					<a href={ item.edit_link }>
 						{ item.post_title ||
-							__( '(no title)', 'color-vivo-social-publishing-for-postiz' ) }
+							__(
+								'(no title)',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 					</a>
 				) }
 			</td>
@@ -183,10 +198,15 @@ function LogApp() {
 	return (
 		<div className="socialrelaycvi-log">
 			<div className="socialrelaycvi-log__header">
-				<h1>{ __( 'Log', 'color-vivo-social-publishing-for-postiz' ) }</h1>
+				<h1>
+					{ __( 'Log', 'color-vivo-social-publishing-for-postiz' ) }
+				</h1>
 				<div className="socialrelaycvi-log__actions">
 					<Button variant="secondary" onClick={ refresh }>
-						{ __( 'Refresh', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Refresh',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 					<Button
 						variant="tertiary"
@@ -194,7 +214,10 @@ function LogApp() {
 						onClick={ () => setConfirming( true ) }
 						disabled={ ! data.total }
 					>
-						{ __( 'Clear log', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Clear log',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				</div>
 			</div>
@@ -212,12 +235,18 @@ function LogApp() {
 						],
 						[
 							stats.queued,
-							__( 'Queued', 'color-vivo-social-publishing-for-postiz' ),
+							__(
+								'Queued',
+								'color-vivo-social-publishing-for-postiz'
+							),
 							'is-info',
 						],
 						[
 							stats.errors,
-							__( 'Errors (30 days)', 'color-vivo-social-publishing-for-postiz' ),
+							__(
+								'Errors (30 days)',
+								'color-vivo-social-publishing-for-postiz'
+							),
 							'is-error',
 						],
 						[
@@ -242,7 +271,10 @@ function LogApp() {
 
 			<div className="socialrelaycvi-log__filters">
 				<SearchControl
-					label={ __( 'Search messages', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Search messages',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					value={ search }
 					onChange={ ( value ) => {
 						setSearch( value );
@@ -251,7 +283,10 @@ function LogApp() {
 					__nextHasNoMarginBottom
 				/>
 				<SelectControl
-					label={ __( 'Level', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Level',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					hideLabelFromVision
 					value={ level }
 					options={ LEVELS }
@@ -267,7 +302,10 @@ function LogApp() {
 
 			{ cleared && (
 				<Notice status="success" onRemove={ () => setCleared( false ) }>
-					{ __( 'Log cleared.', 'color-vivo-social-publishing-for-postiz' ) }
+					{ __(
+						'Log cleared.',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				</Notice>
 			) }
 			{ error && (
@@ -315,7 +353,10 @@ function LogApp() {
 						disabled={ page <= 1 }
 						onClick={ () => setPage( page - 1 ) }
 					>
-						{ __( 'Previous', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Previous',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 					<span>
 						{ sprintf(
@@ -334,7 +375,10 @@ function LogApp() {
 						disabled={ page >= data.pages }
 						onClick={ () => setPage( page + 1 ) }
 					>
-						{ __( 'Next', 'color-vivo-social-publishing-for-postiz' ) }
+						{ __(
+							'Next',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 					</Button>
 				</div>
 			) }

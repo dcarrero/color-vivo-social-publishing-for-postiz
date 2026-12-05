@@ -56,7 +56,11 @@ export default function PreviewCard( { item, linkTitle } ) {
 				>
 					{ item.limit ? `${ longest } / ${ item.limit }` : longest }
 					<span className="screen-reader-text">
-						{ ' ' + __( 'characters', 'color-vivo-social-publishing-for-postiz' ) }
+						{ ' ' +
+							__(
+								'characters',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 					</span>
 				</span>
 			</div>

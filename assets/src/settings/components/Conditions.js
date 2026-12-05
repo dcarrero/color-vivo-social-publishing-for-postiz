@@ -82,7 +82,10 @@ function CategoriesField( { id, categories, value, onToggle } ) {
 	return (
 		<BaseControl
 			id={ id }
-			label={ __( 'Categories', 'color-vivo-social-publishing-for-postiz' ) }
+			label={ __(
+				'Categories',
+				'color-vivo-social-publishing-for-postiz'
+			) }
 			help={
 				value.length
 					? sprintf(
@@ -114,7 +117,10 @@ function CategoriesField( { id, categories, value, onToggle } ) {
 			<div
 				className="socialrelaycvi-settings__terms"
 				role="group"
-				aria-label={ __( 'Categories', 'color-vivo-social-publishing-for-postiz' ) }
+				aria-label={ __(
+					'Categories',
+					'color-vivo-social-publishing-for-postiz'
+				) }
 			>
 				{ shown.map( ( category ) => (
 					<CheckboxControl

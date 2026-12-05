@@ -38,7 +38,10 @@ function NotReady() {
 								'Set up a publishing profile',
 								'color-vivo-social-publishing-for-postiz'
 						  )
-						: __( 'Connect Postiz', 'color-vivo-social-publishing-for-postiz' ) }
+						: __(
+								'Connect Postiz',
+								'color-vivo-social-publishing-for-postiz'
+						  ) }
 				</ExternalLink>
 			) }
 		</PanelBody>
@@ -79,7 +82,10 @@ export default function Sidebar() {
 		<>
 			<PanelBody className="socialrelaycvi-sidebar__share">
 				<ToggleControl
-					label={ __( 'Share this post', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Share this post',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 					checked={ enabled }
 					onChange={ ( value ) => setMeta( META.enabled, value ) }
 					help={ summary }
@@ -100,7 +106,12 @@ export default function Sidebar() {
 
 			{ /* The history stays visible even when sharing is turned off afterwards. */ }
 			{ published && (
-				<PanelBody title={ __( 'Status', 'color-vivo-social-publishing-for-postiz' ) }>
+				<PanelBody
+					title={ __(
+						'Status',
+						'color-vivo-social-publishing-for-postiz'
+					) }
+				>
 					<StatusSection
 						postId={ postId }
 						saves={ saves }
@@ -112,31 +123,46 @@ export default function Sidebar() {
 			{ enabled && (
 				<>
 					<PanelBody
-						title={ __( 'Channels', 'color-vivo-social-publishing-for-postiz' ) }
+						title={ __(
+							'Channels',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						initialOpen={ ! published }
 					>
 						<ChannelsSection meta={ meta } setMeta={ setMeta } />
 					</PanelBody>
 					<PanelBody
-						title={ __( 'When', 'color-vivo-social-publishing-for-postiz' ) }
+						title={ __(
+							'When',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						initialOpen={ ! published }
 					>
 						<TimingSection meta={ meta } setMeta={ setMeta } />
 					</PanelBody>
 					<PanelBody
-						title={ __( 'Message', 'color-vivo-social-publishing-for-postiz' ) }
+						title={ __(
+							'Message',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						initialOpen={ ! published }
 					>
 						<MessageSection meta={ meta } setMeta={ setMeta } />
 					</PanelBody>
 					<PanelBody
-						title={ __( 'Images', 'color-vivo-social-publishing-for-postiz' ) }
+						title={ __(
+							'Images',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						initialOpen={ false }
 					>
 						<ImagesSection meta={ meta } setMeta={ setMeta } />
 					</PanelBody>
 					<PanelBody
-						title={ __( 'Preview', 'color-vivo-social-publishing-for-postiz' ) }
+						title={ __(
+							'Preview',
+							'color-vivo-social-publishing-for-postiz'
+						) }
 						initialOpen={ false }
 					>
 						<PreviewSection postId={ postId } saves={ saves } />

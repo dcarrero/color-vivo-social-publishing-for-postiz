@@ -13,7 +13,10 @@ function groups() {
 		{
 			label: __( 'Post', 'color-vivo-social-publishing-for-postiz' ),
 			tags: [
-				[ '{title}', __( 'Title', 'color-vivo-social-publishing-for-postiz' ) ],
+				[
+					'{title}',
+					__( 'Title', 'color-vivo-social-publishing-for-postiz' ),
+				],
 				[
 					'{excerpt|limit:180}',
 					__(
@@ -30,22 +33,40 @@ function groups() {
 				],
 				[
 					'{url}',
-					__( 'Link to the post', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'Link to the post',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 				[
 					'{shortlink}',
-					__( 'Short link', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'Short link',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
-				[ '{author}', __( 'Author', 'color-vivo-social-publishing-for-postiz' ) ],
-				[ '{date}', __( 'Date', 'color-vivo-social-publishing-for-postiz' ) ],
+				[
+					'{author}',
+					__( 'Author', 'color-vivo-social-publishing-for-postiz' ),
+				],
+				[
+					'{date}',
+					__( 'Date', 'color-vivo-social-publishing-for-postiz' ),
+				],
 				[
 					'{reading_time}',
-					__( 'Minutes to read', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'Minutes to read',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 			],
 		},
 		{
-			label: __( 'Categories and tags', 'color-vivo-social-publishing-for-postiz' ),
+			label: __(
+				'Categories and tags',
+				'color-vivo-social-publishing-for-postiz'
+			),
 			tags: [
 				[
 					'{first_category}',
@@ -56,25 +77,46 @@ function groups() {
 				],
 				[
 					'{categories}',
-					__( 'All categories', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'All categories',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 				[
 					'{hashtags:post_tag}',
-					__( 'Tags as #hashtags', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'Tags as #hashtags',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 				[
 					'{categories|hashtag}',
-					__( 'Categories as #hashtags', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'Categories as #hashtags',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 			],
 		},
 		{
-			label: __( 'Site and SEO', 'color-vivo-social-publishing-for-postiz' ),
+			label: __(
+				'Site and SEO',
+				'color-vivo-social-publishing-for-postiz'
+			),
 			tags: [
-				[ '{site_name}', __( 'Site name', 'color-vivo-social-publishing-for-postiz' ) ],
+				[
+					'{site_name}',
+					__(
+						'Site name',
+						'color-vivo-social-publishing-for-postiz'
+					),
+				],
 				[
 					'{seo_title}',
-					__( 'SEO title, or the title', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'SEO title, or the title',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 				[
 					'{seo_description}',
@@ -90,7 +132,10 @@ function groups() {
 			tags: [
 				[
 					'\n---\n',
-					__( 'New part of the thread', 'color-vivo-social-publishing-for-postiz' ),
+					__(
+						'New part of the thread',
+						'color-vivo-social-publishing-for-postiz'
+					),
 				],
 			],
 		},
@@ -129,8 +174,14 @@ export default function TagMenu( { onInsert } ) {
 	return (
 		<DropdownMenu
 			icon="editor-code"
-			text={ __( 'Insert tag', 'color-vivo-social-publishing-for-postiz' ) }
-			label={ __( 'Insert tag', 'color-vivo-social-publishing-for-postiz' ) }
+			text={ __(
+				'Insert tag',
+				'color-vivo-social-publishing-for-postiz'
+			) }
+			label={ __(
+				'Insert tag',
+				'color-vivo-social-publishing-for-postiz'
+			) }
 			toggleProps={ { variant: 'secondary', size: 'compact' } }
 			popoverProps={ { className: 'socialrelaycvi-tag-menu' } }
 		>

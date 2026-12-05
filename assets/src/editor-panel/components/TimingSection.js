@@ -70,7 +70,10 @@ export default function TimingSection( { meta, setMeta } ) {
 	return (
 		<>
 			<ToggleGroupControl
-				label={ __( 'When', 'color-vivo-social-publishing-for-postiz' ) }
+				label={ __(
+					'When',
+					'color-vivo-social-publishing-for-postiz'
+				) }
 				hideLabelFromVision
 				value={ mode }
 				onChange={ setMode }
@@ -80,19 +83,31 @@ export default function TimingSection( { meta, setMeta } ) {
 			>
 				<ToggleGroupControlOption
 					value="now"
-					label={ __( 'Now', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Now',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 				<ToggleGroupControlOption
 					value="schedule"
-					label={ __( 'Date', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Date',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 				<ToggleGroupControlOption
 					value="slot"
-					label={ __( 'Next free', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Next free',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 				<ToggleGroupControlOption
 					value="draft"
-					label={ __( 'Draft', 'color-vivo-social-publishing-for-postiz' ) }
+					label={ __(
+						'Draft',
+						'color-vivo-social-publishing-for-postiz'
+					) }
 				/>
 			</ToggleGroupControl>
 
@@ -134,7 +149,10 @@ export default function TimingSection( { meta, setMeta } ) {
 							size="compact"
 							onClick={ () => setMeta( META.publishAt, '' ) }
 						>
-							{ __( 'Clear', 'color-vivo-social-publishing-for-postiz' ) }
+							{ __(
+								'Clear',
+								'color-vivo-social-publishing-for-postiz'
+							) }
 						</Button>
 					) }
 				</div>
@@ -160,7 +178,10 @@ export default function TimingSection( { meta, setMeta } ) {
 						) }
 					</Button>
 				) : (
-					__( '(Profile setting.)', 'color-vivo-social-publishing-for-postiz' )
+					__(
+						'(Profile setting.)',
+						'color-vivo-social-publishing-for-postiz'
+					)
 				) }
 			</p>
 		</>

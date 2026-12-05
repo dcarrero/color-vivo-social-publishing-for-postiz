@@ -39,7 +39,10 @@ export default function PrePublish() {
 
 	return (
 		<PluginPrePublishPanel
-			title={ __( 'Social networks', 'color-vivo-social-publishing-for-postiz' ) }
+			title={ __(
+				'Social networks',
+				'color-vivo-social-publishing-for-postiz'
+			) }
 			initialOpen
 			icon={ ICON }
 		>
