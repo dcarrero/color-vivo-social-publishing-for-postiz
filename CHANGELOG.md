@@ -2,23 +2,32 @@
 
 All notable changes to Color Vivo Social Publishing for Postiz. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.1] - 2026-12-05
 
-Changes asked for in the wordpress.org review of 1.0.0, before its approval.
+### Added
+- Translations included in the plugin for Arabic, Catalan, Dutch, French, German, Hebrew, Indonesian, Italian, Japanese, Polish, Portuguese (Portugal and Brazil), Russian, Spanish and Turkish, PHP and JavaScript. They are used only when translate.wordpress.org has no language pack for the locale, so an approved language pack always wins. `bin/i18n.sh` (`composer i18n`) regenerates the template and compiles the `.mo`, `.l10n.php` and JSON files.
+
+### Changed
+- Translation contexts for "Next" (dashboard widget heading and log pagination) and "All" (select all channels and the message tab for all networks), which need different words in most languages.
+- Right-to-left languages: the inline spacing of the error notice and the status badge in the posts list follow the reading direction.
+
+## [1.0.0] - 2026-12-05
+
+First version published on wordpress.org: the 1.0.0 of 2026-11-11 below with the changes asked for in its review.
 
 ### Changed
 - New name **Color Vivo Social Publishing for Postiz** and slug and text domain `color-vivo-social-publishing-for-postiz` (was Social Relay for Postiz / `social-relay-for-postiz`): the old name was already used by another social publishing service. The main file is now `color-vivo-social-publishing-for-postiz.php`. The admin menu and the editor panel are called "Social Publishing", and the WP-CLI command is `wp social-publishing`. Internal names (the `socialrelaycvi_` prefix, options, tables, hooks, REST routes and admin page slugs) do not change. The GitHub repository is now `dcarrero/color-vivo-social-publishing-for-postiz` (the old URL redirects).
 - Failure alerts show only in the dashboard, the plugin settings screen and the posts lists of the post types that are shared, instead of every admin screen.
 - Action Scheduler 4.2.0 (was 3.9.3).
-- The release zip no longer includes `languages/`: translations come from translate.wordpress.org. JavaScript translations load from the language packs.
+- The release zip did not include `languages/`: translations came only from translate.wordpress.org (bundled again, as a fallback, in 1.0.1).
 
 ### Fixed
 - `{meta:key}` only reads custom fields registered with `show_in_rest` (single, scalar) or allowed by name with the new `socialrelaycvi_template_meta_keys` filter. Before, any unprotected field was readable, and anyone who could edit a post could see it through its message and the preview.
 - Changing the Postiz address drops the API base detected for the old one. If the connection test fails, nothing is sent until a test succeeds, so a new key never goes to the previous server.
 
-## [1.0.0] - 2026-11-11
+## [1.0.0-github] - 2026-11-11
 
-First public release: the changes below, on top of the development versions 0.1.0 to 0.3.1.
+First public release on GitHub: the changes below, on top of the development versions 0.1.0 to 0.3.1.
 
 ### Added
 - Webhook tab: status of the Postiz webhook (last call, never received, or no calls for days), a step-by-step guide to set it up in Postiz, a "Check URL" button that calls the webhook from the site itself and explains a 404 (REST API off) or 401/403 (security plugin, Cloudflare, firewall), a warning when the site address is not reachable from the internet (localhost, .test, private IPs), and the last 20 calls with the shares each one named, their current status and the published link. The list refreshes every 10 seconds while the tab is open. The Connection tab says whether statuses update at once or every 15 minutes. Admin REST routes `GET socialrelaycvi/v1/admin/webhook` and `POST …/admin/webhook/check`.
@@ -171,7 +180,7 @@ First public release: the changes below, on top of the development versions 0.1.
 - Shares and log tables, settings and log screens, `socialrelaycvi/v1` status and channels routes.
 - Module registry (`socialrelaycvi_modules` filter) for the Pro add-on.
 
-[Unreleased]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v1.0.0...HEAD
+[1.0.1]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v0.3.1...v1.0.0
 [0.3.1]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v0.2.0...v0.3.0

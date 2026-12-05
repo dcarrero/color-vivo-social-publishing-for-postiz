@@ -1,0 +1,1839 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "ご自身の Postiz インスタンス (インストール型または Postiz Cloud) を通じて、WordPress のコンテンツを SNS に自動公開・予約投稿します。"
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "Color Vivo Social Publishing for Postiz には PHP 8.2 以上が必要です。"
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "Color Vivo Social Publishing for Postiz の依存関係が不足しています。「composer install」を実行するか、リリースビルドをインストールしてください。"
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "ソーシャルメディア"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "SNS へのコンテンツの公開と予約。"
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "WordPress の投稿 ID。"
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "Postiz の接続ステータスを取得"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "サイトが Postiz に接続されているかどうか、インスタンスの URL、検出された API パス、API キーの取得元を返します。キー自体は返しません。"
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "SNS チャンネルを一覧表示"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "Postiz で接続されている SNS チャンネルを一覧表示します (ID、名前、SNS 識別子、無効かどうか)。"
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "SNS 投稿をプレビュー"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "投稿について各チャンネルが受け取るメッセージ (テンプレート、UTM、文字数制限を適用済み) を、何も送信せずに表示します。"
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "投稿を SNS で共有"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "公開済みの投稿を、その公開プロファイルで Postiz に送信するキューに追加します。先に preview-post でメッセージを確認してください。"
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "同じコンテンツがすでに送信されている場合でも送信します。"
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "投稿の SNS 共有ステータスを取得"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "投稿について Postiz に送信した内容を一覧表示します: チャンネル、ステータス (待機中、公開済み、エラー、下書き、キャンセル済み)、公開日、公開 URL、エラー。"
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "保留中の SNS 投稿をキャンセル"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "WordPress の投稿に対応する Postiz 上の下書きと今後の予約済み SNS 投稿を削除します。SNS で公開済みの投稿は変更されません。"
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "この投稿は送信されたばかりです。再共有する前に1分ほどお待ちください。"
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "投稿が見つかりません。"
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "管理画面のファイルが見つかりません。「npm ci && npm run build」を実行するか、リリースビルドをインストールしてください。"
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "読み込み中…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "SNS (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "公開時に共有"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "チャンネル"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "プロファイルの設定どおり"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "すぐに"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "予約"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "Postiz の次の空き枠"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "Postiz で下書き"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "タイミング"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "日付と時刻"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "日時は「予約」で使用されます。空欄の場合: プロファイルで設定した公開後の遅延。"
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "画像なし"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "ブロックエディターで %d 枚の画像を選択済み"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "画像"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "全 SNS 共通のテキスト"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "空欄 = プロファイルのテンプレート"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "次回の更新時に再共有"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "ステータス"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "投稿を表示"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "公開済み (7日間)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "待機中"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "エラー"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "最近のエラー"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "予定"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "予約はありません。"
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "ログ"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "設定"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "Postiz を開く"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(タイトルなし)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: Postiz で一部の共有に失敗しました。"
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "ほか %d 件の投稿。"
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "エラーのある投稿"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "新しいエラーが発生するまで非表示"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "その操作を実行する権限がありません。"
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] 一部の SNS 共有に失敗しました"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "以下の Postiz への共有に失敗し、再試行でも成功しませんでした:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "エラーのある投稿: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "このメールは、Social Publishing → 設定 → 高度な設定で失敗通知メールが有効になっているため送信されています。"
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "エラー"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "SNS"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "共有オフ"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "すべての SNS ステータス"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "SNS: エラーあり"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "SNS: 待機中または下書き"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "SNS のステータスで絞り込む"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "Color Vivo Social Publishing for Postiz は訪問者のデータを収集しません。コンテンツを公開したときにのみ動作します。"
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "投稿を公開すると、SNS 用に作成したメッセージ、投稿へのリンク、アイキャッチ画像のアドレスが当サイトの Postiz インスタンスに送信され、接続済みの SNS に公開されます。これにより、Postiz がそのコンテンツを各 SNS 上で公開します。"
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "Postiz Cloud を使用している場合、その情報は Postiz のプライバシーポリシーに従って Postiz により処理されます: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "メッセージの提案をリクエストすると、投稿のテキストが WordPress で設定した AI プロバイダーに送信され、そのプロバイダーの規約に従って処理されます。訪問者のデータは含まれません。"
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "公開済み"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "Postiz インスタンス (インストール型または Postiz Cloud) を通じて SNS に公開します。インスタンスの URL は Social Publishing → 設定で設定してください。"
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "Postiz はまだ設定されていません。"
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "Postiz の応答に時間がかかりすぎました。SNS 投稿は作成されている可能性があります。再共有する前に Postiz を確認してください。"
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · この API キーはこの Postiz インスタンスで有効ではありません。"
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · この API キーではこのリソースにアクセスできません。"
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · エンドポイントが見つかりません。Postiz URL を確認してください。"
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · リクエストが大きすぎます。"
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · Postiz API のレート制限に達しました。"
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · Postiz から予期しない応答がありました。"
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "返信できるユーザー"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "全員"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "フォローしているアカウント"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "メンションしたアカウント"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "サブスクライバー"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "認証済みアカウント"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "コミュニティ URL (オプション)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "複数の画像をカルーセルで表示"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "公開形式"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "投稿"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "ストーリーズ"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "ボード ID"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "投稿タイプ"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "最新情報"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "ボタン"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "なし"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "さらに詳しく"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "予約"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "注文"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "購入"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "登録"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "15分ごと"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "https:// のアドレスを使用してください。API キーを暗号化せずに送信することはできません。"
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "Postiz のアドレスが変更されました。別のサーバーに送信されないよう、API キーを再入力してください。"
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "サーバー設定の API キーが %s に送信されます。このアドレスは、その Postiz インスタンスがご自身のものである場合にのみ使用してください。"
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "このファイルは Social Publishing のプロファイルのエクスポートではありません。"
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "これらのチャンネル ID のみ (再試行)。空の場合: 投稿のすべてのチャンネル。"
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "テキストを作成する対象のチャンネル ID。空の場合は全 SNS 共通のテキスト。"
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "過去1時間に多数の提案をリクエストしました。しばらくしてからもう一度お試しください。"
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "Postiz インスタンスの URL を入力してください。"
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "Postiz の API キーを入力してください (Postiz → Settings → Developers → Public API)。"
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "Postiz への接続は正常です。"
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "%1$s にアクセスできませんでした。URL、DNS、ファイアウォールを確認してください。(%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "Postiz URL が正しくありません。"
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "AI プロバイダーが設定されていません。設定 → コネクタで追加してください。"
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "Postiz からこの投稿が公開済みと報告されませんでした。Postiz で確認してください。"
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "投稿がプロファイルの条件に一致しないため、共有されませんでした。"
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "Postiz が設定されていないため、何も送信されませんでした。"
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "同じコンテンツがすでに送信されているため、重複を避けるためにスキップしました。"
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "Postiz API の1時間あたりの上限に近づいているため、10分後に送信します。"
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "この SNS には画像が必要ですが、投稿に画像がないため、スキップしました。"
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "「%s」の公開プロファイルで共有が無効になっています。"
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "この投稿では共有が無効になっています。"
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "投稿はまだ公開されていません。"
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "投稿がパスワードで保護されているため、本文は共有されません。"
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "Postiz にチャンネルが存在しなくなったため、スキップしました。"
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "Postiz でチャンネルが無効になっているため、スキップしました。"
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "SNS の設定が不足しているため (%s)、スキップしました。"
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "Postiz で保留中の SNS 投稿をキャンセルしました。"
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "投稿が公開状態ではなくなったため、何も送信されませんでした。"
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "Postiz はリクエストを受け付けましたが、SNS 投稿を返しませんでした。Postiz で確認してください。"
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "Postiz に送信しました: %1$d チャンネル、%2$s。"
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "予約済み"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "下書きとして"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "すぐに公開"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s 再試行しています (%2$d / %3$d)。"
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "予期しないアップロード応答です。"
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "Postiz が画像を取得できませんでした (%s)。画像なしで送信しました。"
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "Postiz に存在しなくなりました。"
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "SNS で公開済みです。"
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "Postiz がこの投稿のエラーを報告しています。"
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "%s に予約"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "公開の %d 分後に予約"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "この投稿は共有されません。カテゴリーまたはタグがプロファイルの条件に一致しません。"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "この投稿は共有されません。"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "%d 個のチャンネル向けに Postiz へ送信されます:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "Postiz にまだチャンネルがありません。"
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "この投稿用に選択"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "公開プロファイルから"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "すべて"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "Postiz で接続解除済み"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "選択した %d 個のチャンネルは Postiz に存在しなくなったため、スキップされます。"
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "削除する"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "プロファイルを確認"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "プロファイルのチャンネルを使用"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "プロファイルの設定: %s。"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "アイキャッチ画像と投稿内の画像"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "アイキャッチ画像"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "画像なしで共有します。画像が必要な SNS (Instagram、Pinterest など) はスキップされます。"
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "これらの画像のみをこの順序で使用します。"
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "メディアライブラリからこの投稿の画像を選択してください。"
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "この投稿には、プロファイルの設定に合う画像がまだありません。"
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "プロファイル"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "選択"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "画像を削除"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "選択を編集"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "画像を選択"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s には最初の %2$d 枚が送信されます。"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "カスタマイズ済み"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "タグを挿入"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "投稿"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "タイトル"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "抜粋 (最大180文字)"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "本文の最初の40語"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "投稿へのリンク"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "短縮リンク"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "投稿者"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "日付"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "読了時間 (分)"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "カテゴリーとタグ"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "メインカテゴリー (Yoast または Rank Math)、または最初のカテゴリー"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "すべてのカテゴリー"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "タグを #ハッシュタグとして"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "カテゴリーを #ハッシュタグとして"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "サイトと SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "サイト名"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "SEO タイトル、またはタイトル"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "メタディスクリプション、または抜粋"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "スレッド"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "スレッドの新しいパート"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "AI で提案"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "元に戻す"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "プロファイルのテキストを使用"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "AI は保存済みの投稿と、設定 → コネクタで設定したプロバイダーを使用します。公開前にテキストを確認してください。"
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "独自のテキスト"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "すべて"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "全チャンネル共通のテキスト"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "空欄のままにすると、プロファイルのテンプレート (グレーで表示) を使用します。チャンネルタブのドットは、独自のテキストがあることを示します。"
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "空欄の場合: 全チャンネル共通のテキストを使用します。上限: %d 文字。文字数は「プレビュー」で確認してください。"
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "空欄の場合: 全チャンネル共通のテキストを使用します。"
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "文字"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "%d パートのスレッド。"
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "SNS の上限を超えているため、短縮されます。"
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (%2$d チャンネル)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "この投稿はプロファイルの条件に一致しないため、共有されません。"
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "未保存の変更があります。プレビューには最後に保存したバージョンが表示されます。"
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "最後に保存したバージョンに基づいています。"
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "再読み込み"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "プレビューを表示するには下書きを保存してください。"
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "Postiz への送信キューに追加しました。数秒後にここでステータスが更新されます。"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d 件待機中"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d 件公開済み"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "%d 件のエラー"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "Postiz に下書き %d 件"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d 件キャンセル済み"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "ステータスを読み込めませんでした:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "再試行"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "まだ Postiz に何も送信されていません。"
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "Postiz にないチャンネル"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "保留中"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "今すぐ再共有…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "共有先のチャンネルがありません。「チャンネル」で選択してください。"
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "先に変更を保存してください。Postiz には保存済みのバージョンが送信されます。"
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "保留中をキャンセル"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "今すぐ再共有しますか ?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "再共有"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "保存済みの投稿を %1$d 個のチャンネル向けに Postiz へ再送信します。タイミング: %2$s。"
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "保留中のものをキャンセルしますか ?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "残す"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "Postiz で予約済みの SNS 投稿 %d 件をキャンセルしました。"
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "この投稿について Postiz で保留中のものはありません。"
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "この投稿の予約済みの SNS 投稿と下書きを Postiz から削除します。公開済みのものはそのまま残ります。"
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "投稿が公開されると、Postiz がすぐに公開します。"
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "Postiz が各チャンネルの投稿スケジュールから次の空き枠を選択します。"
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "Postiz に下書きとして作成され、Postiz で確認してから公開します。"
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "日付なし: 公開直後。"
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "Postiz はこの日時に公開します。過去の日時を指定した場合はすぐに公開されます。"
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "日付なし: プロファイルの設定どおり、公開の %d 分後。"
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "今すぐ"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "次の空き枠"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "下書き"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "日付を選択"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "クリア"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "プロファイルの設定に戻す (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(プロファイルの設定)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "この投稿タイプでは共有が無効になっています。"
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "Postiz にまだ接続されていません。"
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "公開プロファイルを設定"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "Postiz に接続"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "プロファイル「%1$s」 · %2$d / %3$d チャンネル · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "この投稿を共有"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "メッセージ"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "プレビュー"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "すべてのレベル"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "情報"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "共有"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "ステータス同期"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "接続テスト"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "画像アップロード"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "レベル"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "操作"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "チャンネル"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "ログをクリア"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "公開済み (30日間)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "エラー (30日間)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "過去1時間の Postiz へのリクエスト (上限90件)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "メッセージを検索"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "ログをクリアしました。"
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "検索条件または絞り込み条件に一致するエントリーはありません。"
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "まだログはありません。"
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "前へ"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "%1$d / %2$d ページ (%3$d 件)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "次へ"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "すべてのログエントリーを削除しますか ? この操作は取り消せません。"
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "すぐに公開"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "時間をおいて予約"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "Postiz で下書きとして作成"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "インポート完了: %s。"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "このサイトに存在しないためスキップ: %s。"
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "このサイトに存在しないため条件から除外したカテゴリー・タグ: %s。"
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "%d 個のチャンネルが Postiz インスタンスに存在しません。プロファイルを確認して削除してください。"
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "公開プロファイル"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "プロファイル (チャンネル、メッセージ、タイミング、条件) を別のサイトにコピーします。Postiz への接続設定は含まれません。"
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "プロファイルをエクスポート"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "プロファイルをインポート…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "プロファイルをインポートしますか ?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "「%1$s」で次のプロファイルを置き換えます: %2$s。"
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "その他の投稿タイプのプロファイルはそのまま残ります。共有済みの投稿は変更されません。"
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "インポート"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "通知"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "保存しました。"
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "共有に失敗したときにメールで通知"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "再試行でも成功しなかった失敗についてのみ、%s 宛てに最大1時間に1回まとめて送信します。管理者にはダッシュボードにも通知が表示されます。"
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "プラグインデータ"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "プラグインの削除時にすべてのプラグインデータを削除"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "設定、ログ、送信履歴、投稿ごとのオプションを削除します。Postiz 側では何も削除されません。"
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "wp-config.php の SOCIALRELAYCVI_DELETE_DATA により強制されています。"
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "最後の呼び出し: %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "受信履歴なし"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "投稿を含まない呼び出しです (Postiz からのテスト ?)。"
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "このサイトから送信されていない投稿が %d 件あります。"
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "Postiz Webhook"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "投稿が送信されるとすぐに Postiz がこの URL を呼び出し、WordPress のステータスが即座に更新されます。Webhook がない場合、プラグインは15分ごとに Postiz に問い合わせます。"
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "このサイト (%s) にはインターネットからアクセスできないため、Postiz が呼び出せるのは両方が同じマシンまたはネットワーク上で動作している場合のみです。ステータスはこれまでどおり15分ごとに更新されます。"
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "数日間呼び出しがありません。その間に公開した場合は、Postiz にこの URL の Webhook がまだあるか確認してください。"
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "Webhook URL"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "コピーしました"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "コピー"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "新しい Webhook URL を作成しました。Postiz で URL を更新してください。古い URL は使えなくなりました。"
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "Postiz で設定する"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "Postiz で Settings → Webhooks を開き、Webhook を追加してください。"
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "名前 (例:「WordPress」) を付け、上の URL を貼り付けて、すべてのチャンネル、またはこのサイトで使用するチャンネルを選択してください。"
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "保存して「Send test」を押してください。数秒以内に下に呼び出しが表示されます。"
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "URL は応答しています。Postiz がこのサイトにアクセスできれば、この URL を使用できます。"
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "URL が「not found」(404) を返しています。REST API が無効になっているか、書き換えられている可能性があります。パーマリンク設定と、REST API を制限しているプラグインを確認してください。"
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "URL がブロックされています (%d)。セキュリティプラグイン、Cloudflare、またはファイアウォールが REST API への呼び出しを止めています。/wp-json/socialrelaycvi/v1/webhook/ を許可してください。"
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "このサーバーから自分自身のアドレスを呼び出せませんでした。多くのホスティングサービスではこれがブロックされているため、Postiz から呼び出せないとは限りません。確実に確かめるには Postiz の「Send test」を使用してください。"
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "予期しない応答です (%d)。Postiz の「Send test」で確認してください。"
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "URL を確認"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "新しい URL を作成"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "新しい URL を作成"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "現在の URL はすぐに使えなくなり、新しい URL を Postiz に貼り付ける必要があります。続行しますか ?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "最近の呼び出し"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "まだ呼び出しはありません。Postiz が公開したとき、または「Send test」を押したときに、最初の呼び出しがここに表示されます。"
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "環境変数 POSTIZ_API_KEY から読み込んでいます。"
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "wp-config.php で定義されています (SOCIALRELAYCVI_POSTIZ_API_KEY)。"
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "未接続"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "Postiz にアクセスできません"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "接続済み · %d チャンネル"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "Postiz インスタンス"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "ステータスは Postiz Webhook により即座に更新されます。"
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "ステータスは15分ごとに更新されます。即座に反映するには Webhook を設定してください (「Webhook」タブ)。"
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "Postiz に接続しました。%d 個のチャンネルが利用可能です。"
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "Postiz URL"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "検出された API: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "インストール型 Postiz のアドレスです。Postiz Cloud の場合は https://api.postiz.com を使用してください。"
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "API キー"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "API キーを貼り付け"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "Postiz の Settings → Developers → Public API で取得できます。現在のキーをそのまま使う場合は空欄のままにしてください。"
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "保存して接続をテスト"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "次のステップ: 公開プロファイルを設定"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "Postiz 公開 API ドキュメント"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "このアドレスを使用"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "開発者は、wp-config.php の SOCIALRELAYCVI_POSTIZ_API_KEY または環境変数 POSTIZ_API_KEY を使うことで、キーをデータベースに保存せずに済みます。"
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "カテゴリー"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "%d 個のカテゴリーを選択中。"
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "カテゴリーを検索"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "一致するカテゴリーはありません。"
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "限定"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "これらのうち1つ以上を持つ投稿のみ共有します。空欄: すべての投稿。"
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "除外"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "これらのいずれかを持つ投稿は、「限定」に一致する場合でも共有しません。"
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "カテゴリーとタグ (このサイトのもの) で、共有する投稿を選択します。すべての投稿を共有する場合は、すべて空欄のままにしてください。"
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "タグ"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "このチャンネルのテンプレート (上限: %d 文字)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "このチャンネルのテンプレート"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "空欄 = 共通テンプレート"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "デフォルト"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "公開時に %s を共有"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "共有は有効ですが、チャンネルが1つも選択されていないため何も送信されません。下でチャンネルを1つ以上選択してください。"
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "Postiz にまだチャンネルがありません。Postiz でチャンネルを追加し、このページを再読み込みしてください。"
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "このプロファイルの %d 個のチャンネルは Postiz に存在しなくなったため、スキップされます。"
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "メッセージテンプレート"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "投稿データは「タグを挿入」から追加してください。|limit:100、|words:30、|upper、|hashtag、|default:text などのフィルターはタグの中に記述します。--- だけの行から新しいスレッドのパートが始まります。"
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "オプション。独自のテンプレートがないチャンネルでは共通テンプレートを使用します。"
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "遅延 (分)"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "画像は最大10枚です。各 SNS には受け付け可能な枚数まで送信されます (X は4枚、LinkedIn は9枚、Instagram は10枚、Pinterest は1枚)。投稿ごとにエディターで別の画像を選択できます。"
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "更新後に投稿を再共有することを編集者に許可"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "条件"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "リンクとタグ"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "{url} に UTM パラメータを追加 (utm_source = SNS 名、utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "タグを使用できます (例: {slug})。"
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "Postiz でリンクを短縮"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "投稿のカテゴリーを Postiz の投稿にタグとして付ける"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "このプロファイルをテスト"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "投稿を選択すると、保存済みのプロファイルで送信されるメッセージを確認できます。実際には何も送信されません。"
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "最新の変更をテストするには、プロファイルを保存してください。"
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "入力して投稿を検索…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "チャンネルが選択されていません。"
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "先に Postiz に接続してください (「接続」タブ)。"
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "共有オン"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "コンテンツタイプごとにプロファイルを1つ設定します。共有を有効にし、チャンネルを選択し、メッセージを調整して保存してください。以降、投稿を公開すると共有されます。"
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "プロファイルを保存"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "未保存の変更"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "プロファイルを保存しました。"
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "接続"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "高度な設定"

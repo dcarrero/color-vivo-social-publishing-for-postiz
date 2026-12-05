@@ -1,18 +1,18 @@
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+"Language-Team: Spanish (Spain)\n"
+"Last-Translator: Color Vivo\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"POT-Creation-Date: 2026-11-10T10:13:03+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: Color Vivo Social Publishing for Postiz 0.1.0-dev\n"
 "Report-Msgid-Bugs-To: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/issues\n"
-"Last-Translator: Color Vivo\n"
-"Language-Team: Spanish (Spain)\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-10T10:13:03+00:00\n"
-"PO-Revision-Date: 2026-11-15T09:48:22+00:00\n"
-"Language: es_ES\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: color-vivo-social-publishing-for-postiz\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.12.0\n"
 
 #. Plugin Name of the plugin
 #: color-vivo-social-publishing-for-postiz.php:3
@@ -25,7 +25,7 @@ msgstr "Color Vivo Social Publishing for Postiz"
 #. Plugin URI of the plugin
 #: color-vivo-social-publishing-for-postiz.php:4
 msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
-msgstr ""
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
 
 #. Description of the plugin
 #: color-vivo-social-publishing-for-postiz.php:5
@@ -42,13 +42,13 @@ msgstr "Color Vivo"
 msgid "https://colorvivo.com"
 msgstr "https://colorvivo.com"
 
-#: color-vivo-social-publishing-for-postiz.php:30
+#: color-vivo-social-publishing-for-postiz.php:31
 msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
 msgstr "Color Vivo Social Publishing for Postiz necesita PHP 8.2 o superior."
 
-#: color-vivo-social-publishing-for-postiz.php:42
+#: color-vivo-social-publishing-for-postiz.php:43
 msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
-msgstr "A Color Vivo Social Publishing for Postiz le faltan dependencias. Ejecuta \"composer install\" o instala una versión publicada."
+msgstr "A Color Vivo Social Publishing for Postiz le faltan dependencias. Ejecuta «composer install» o instala una versión publicada."
 
 #: src/Abilities/AbilitiesRegistration.php:55
 msgid "Social media"
@@ -256,7 +256,7 @@ msgid "Latest errors"
 msgstr "Últimos errores"
 
 #: src/Admin/DashboardWidget.php:85
-#: build/log.js:2
+msgctxt "heading of the upcoming scheduled social posts"
 msgid "Next"
 msgstr "Próximas"
 
@@ -549,7 +549,7 @@ msgstr "Ha cambiado la dirección de Postiz: escribe de nuevo la clave de la API
 msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
 msgstr "La clave de la API de la configuración del servidor se enviará a %s. Usa esta dirección solo si esa instancia de Postiz es tuya."
 
-#: src/Rest/AdminController.php:368
+#: src/Rest/AdminController.php:375
 #: build/settings.js:5
 msgid "This file is not an export of Social Publishing profiles."
 msgstr "Este archivo no es una exportación de perfiles de Social Publishing."
@@ -749,9 +749,9 @@ msgid "From the publishing profile"
 msgstr "Del perfil de publicación"
 
 #: build/editor-panel.js:4
-#: build/editor-panel.js:7
+msgctxt "select all channels"
 msgid "All"
-msgstr "Todas"
+msgstr "Todos"
 
 #: build/editor-panel.js:4
 msgid "Disconnected in Postiz"
@@ -969,6 +969,11 @@ msgstr "La IA usa la entrada guardada y tu proveedor de Ajustes → Conectores. 
 #: build/editor-panel.js:7
 msgid "own text"
 msgstr "texto propio"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "Todas"
 
 #: build/editor-panel.js:7
 msgid "Text for all channels"
@@ -1344,6 +1349,11 @@ msgid "Page %1$d of %2$d (%3$d entries)"
 msgstr "Página %1$d de %2$d (%3$d entradas)"
 
 #: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "Siguiente"
+
+#: build/log.js:2
 msgid "Delete every log entry? This cannot be undone."
 msgstr "¿Borrar todas las entradas del registro? No se puede deshacer."
 
@@ -1612,7 +1622,7 @@ msgstr "Los estados se actualizan cada 15 minutos. Configura el webhook (pestañ
 
 #. translators: %d: number of channels.
 #: build/settings.js:14
-#, php-format,js-format
+#, js-format
 msgid "Connected to Postiz. %d channel available."
 msgid_plural "Connected to Postiz. %d channels available."
 msgstr[0] "Conectado a Postiz. %d canal disponible."
@@ -1729,7 +1739,7 @@ msgstr "Por defecto"
 
 #. translators: %s: post type label, e.g. Posts.
 #: build/settings.js:18
-#, php-format,js-format
+#, js-format
 msgid "Share %s when they are published"
 msgstr "Compartir %s cuando se publiquen"
 

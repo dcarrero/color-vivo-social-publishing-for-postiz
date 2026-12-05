@@ -3,7 +3,7 @@ import { Button, TabPanel, TextareaControl } from '@wordpress/components';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { store as editorStore } from '@wordpress/editor';
 import { useRef, useState } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
+import { __, _x, sprintf } from '@wordpress/i18n';
 import { store as noticesStore } from '@wordpress/notices';
 
 import { network } from '../../common/networks';
@@ -195,8 +195,9 @@ export default function MessageSection( { meta, setMeta } ) {
 			name: ALL,
 			title: (
 				<Marked
-					label={ __(
+					label={ _x(
 						'All',
+						'message tab for all networks',
 						'color-vivo-social-publishing-for-postiz'
 					) }
 					marked={ !! message }

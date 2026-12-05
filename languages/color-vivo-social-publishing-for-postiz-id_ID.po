@@ -1,0 +1,1859 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id_ID\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "Publikasikan otomatis dan jadwalkan konten WordPress Anda di jejaring sosial melalui instans Postiz Anda sendiri (di-hosting sendiri atau Postiz Cloud)."
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "Color Vivo Social Publishing for Postiz memerlukan PHP 8.2 atau yang lebih baru."
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "Dependensi Color Vivo Social Publishing for Postiz tidak ditemukan. Jalankan “composer install” atau instal build rilis."
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "Media sosial"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "Memublikasikan dan menjadwalkan konten di jejaring sosial."
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "ID pos WordPress."
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "Dapatkan status koneksi Postiz"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "Mengembalikan informasi apakah situs tersambung ke Postiz, URL instans, jalur API yang terdeteksi, dan asal kunci API. Tidak pernah mengembalikan kuncinya."
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "Daftar saluran sosial"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "Menampilkan daftar saluran jejaring sosial yang tersambung di Postiz (ID, nama, pengenal jaringan, nonaktif)."
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "Pratinjau unggahan sosial"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "Menampilkan pesan yang akan diterima setiap saluran untuk sebuah pos (dengan template, UTM, dan batas diterapkan) tanpa mengirim apa pun."
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "Bagikan pos di jejaring sosial"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "Memasukkan pos yang telah dipublikasikan ke antrian untuk dikirim ke Postiz dengan profil publikasinya. Gunakan preview-post terlebih dahulu untuk memeriksa pesannya."
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "Kirim meskipun konten yang sama sudah pernah dikirim."
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "Dapatkan status berbagi sosial sebuah pos"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "Menampilkan daftar apa saja yang dikirim ke Postiz untuk sebuah pos: saluran, status (dalam antrian, dipublikasikan, eror, draf, dibatalkan), tanggal publikasi, URL publikasi, dan eror."
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "Batalkan unggahan sosial yang tertunda"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "Menghapus di Postiz draf dan unggahan terjadwal mendatang dari sebuah pos WordPress. Unggahan yang sudah dipublikasikan di jejaring tidak diubah."
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "Pos ini baru saja dikirim. Tunggu satu menit sebelum membagikannya lagi."
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "Pos tidak ditemukan."
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "Layar admin tidak ditemukan. Jalankan “npm ci && npm run build” atau instal build rilis."
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "Memuat…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "Jejaring sosial (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "Bagikan saat memublikasikan"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "Saluran"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "Sesuai profil"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "Segera"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "Jadwalkan"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "Waktu kosong berikutnya di Postiz"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "Draf di Postiz"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "Kapan"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "Tanggal dan waktu"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "Tanggal digunakan dengan “Jadwalkan”. Kosong: jeda profil setelah publikasi."
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "Tanpa gambar"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "%d gambar dipilih di editor blok"
+msgstr[1] "%d gambar dipilih di editor blok"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "Gambar"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "Teks untuk semua jaringan"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "Kosong = template profil"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "Bagikan ulang pada pembaruan berikutnya"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "Status"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "Lihat pos"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "Dipublikasikan (7 hari)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "Dalam antrian"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "Eror"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "Eror terbaru"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "Mendatang"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "Tidak ada yang dijadwalkan."
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "Log"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "Buka Postiz"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(tanpa judul)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: beberapa pembagian gagal di Postiz."
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "Dan %d pos lainnya."
+msgstr[1] "Dan %d pos lainnya."
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "Pos dengan eror"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "Sembunyikan hingga ada eror baru"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "Maaf, Anda tidak diizinkan melakukannya."
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] Beberapa pembagian ke media sosial gagal"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "Pembagian ke Postiz berikut gagal dan tidak berhasil dicoba ulang:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "Pos dengan eror: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "Anda menerima e-mail ini karena e-mail kegagalan diaktifkan di Social Publishing → Pengaturan → Tingkat lanjut."
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "Eror"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "Jejaring sosial"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "Berbagi nonaktif"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "Semua status sosial"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "Sosial: dengan eror"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "Sosial: dalam antrian atau draf"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "Saring menurut status jejaring sosial"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "Color Vivo Social Publishing for Postiz tidak mengumpulkan data dari pengunjung Anda. Plugin ini hanya bertindak saat Anda memublikasikan konten."
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "Saat kami memublikasikan pos, pesan yang kami tulis untuk jejaring sosial, tautan ke pos, dan alamat gambar andalannya dikirim ke instans Postiz kami, yang memublikasikannya di jejaring sosial yang kami sambungkan. Postiz kemudian menjadikan konten tersebut publik di jejaring tersebut."
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "Jika kami menggunakan Postiz Cloud, informasi tersebut diproses oleh Postiz sesuai kebijakan privasinya: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "Saat kami meminta saran pesan, teks pos dikirim ke penyedia AI yang kami atur di WordPress, dengan ketentuannya sendiri. Teks tersebut tidak berisi data pengunjung."
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "Dipublikasikan"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "Publikasikan ke jejaring sosial melalui instans Postiz Anda (di-hosting sendiri atau Postiz Cloud). Atur URL instans di Social Publishing → Pengaturan."
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "Postiz belum dikonfigurasi."
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "Postiz terlalu lama menjawab dan mungkin tetap telah membuat unggahannya. Periksa Postiz sebelum membagikan ulang."
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · Kunci API tidak valid untuk instans Postiz ini."
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · Kunci API tidak dapat mengakses sumber daya ini."
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · Endpoint tidak ditemukan. Periksa URL Postiz."
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · Permintaan terlalu besar."
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · Batas laju API Postiz tercapai."
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · Respons tidak terduga dari Postiz."
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "Siapa yang dapat membalas"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "Semua orang"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "Akun yang Anda ikuti"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "Akun yang disebut"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "Pelanggan"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "Akun terverifikasi"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "URL komunitas (opsional)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "Tampilkan beberapa gambar sebagai carousel"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "Publikasikan sebagai"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "Unggahan"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "Cerita"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "ID papan"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "Tipe pos"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "Kabar terbaru"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "Tombol"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "Tidak ada"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "Pelajari selengkapnya"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "Reservasi"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "Pesan"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "Belanja"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "Daftar"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "Setiap 15 menit"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "Gunakan alamat https://: kunci API tidak boleh dikirim tanpa enkripsi."
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "Alamat Postiz berubah: ketik ulang kunci API agar tidak terkirim ke server lain."
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "Kunci API dari konfigurasi server akan dikirim ke %s. Gunakan alamat ini hanya jika instans Postiz tersebut milik Anda."
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "Berkas ini bukan hasil ekspor profil Social Publishing."
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "Hanya ID saluran ini (coba lagi). Kosong: semua saluran pos."
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "ID saluran yang ditulisi; kosongkan untuk teks bagi semua jaringan."
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "Anda telah meminta banyak saran dalam satu jam terakhir. Coba lagi nanti."
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "Masukkan URL instans Postiz Anda."
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "Masukkan kunci API Postiz Anda (Postiz → Settings → Developers → Public API)."
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "Koneksi ke Postiz berhasil."
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "Tidak dapat menjangkau %1$s. Periksa URL, DNS, dan firewall. (%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "URL Postiz tidak valid."
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "Belum ada penyedia AI yang diatur. Tambahkan di Pengaturan → Konektor."
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "Postiz tidak pernah melaporkan unggahan ini sebagai sudah dipublikasikan. Periksa di Postiz."
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "Pos tidak sesuai dengan ketentuan profil; tidak dibagikan."
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "Postiz belum dikonfigurasi; tidak ada yang dikirim."
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "Konten yang sama sudah dikirim; dilewati untuk menghindari duplikat."
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "Batas per jam API Postiz hampir habis; akan dikirim dalam 10 menit."
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "Jaringan ini memerlukan gambar dan pos tidak memilikinya; dilewati."
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "Berbagi dinonaktifkan di profil publikasi untuk “%s”."
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "Berbagi dinonaktifkan untuk pos ini."
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "Pos belum dipublikasikan."
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "Pos dilindungi kata sandi; teksnya tidak dibagikan."
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "Saluran sudah tidak ada di Postiz; dilewati."
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "Saluran dinonaktifkan di Postiz; dilewati."
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "Pengaturan jaringan tidak lengkap (%s); dilewati."
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "Unggahan yang tertunda dibatalkan di Postiz."
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "Pos sudah tidak dipublikasikan; tidak ada yang dikirim."
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "Postiz menerima permintaan tetapi tidak mengembalikan unggahannya; periksa di Postiz."
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "Dikirim ke Postiz: %1$d saluran, %2$s."
+msgstr[1] "Dikirim ke Postiz: %1$d saluran, %2$s."
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "terjadwal"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "sebagai draf"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "untuk dipublikasikan sekarang"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s Mencoba lagi (%2$d dari %3$d)."
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "Respons unggahan tidak terduga."
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "Postiz tidak dapat mengambil gambar (%s). Dikirim tanpa gambar tersebut."
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "Sudah tidak ada di Postiz."
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "Dipublikasikan di jaringan."
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "Postiz melaporkan eror untuk unggahan ini."
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "Dijadwalkan pada %s"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "Dijadwalkan %d menit setelah publikasi"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "Pos ini tidak akan dibagikan: kategori atau tagnya tidak sesuai dengan ketentuan profil."
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "Pos ini tidak akan dibagikan."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "Akan dikirim ke Postiz untuk %d saluran:"
+msgstr[1] "Akan dikirim ke Postiz untuk %d saluran:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "Belum ada saluran di Postiz."
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "Dipilih untuk pos ini"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "Dari profil publikasi"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "Semua"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "Terputus di Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "%d saluran yang dipilih sudah tidak ada di Postiz dan akan dilewati."
+msgstr[1] "%d saluran yang dipilih sudah tidak ada di Postiz dan akan dilewati."
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "Hapus saluran tersebut"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "Tinjau profil"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "Gunakan saluran profil"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "Pengaturan profil: %s."
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "Gambar andalan dan gambar di dalam pos"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "Gambar andalan"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "Dibagikan tanpa gambar. Jaringan yang memerlukan gambar (Instagram, Pinterest…) dilewati."
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "Hanya gambar ini, dengan urutan ini."
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "Pilih gambar untuk pos ini di Pustaka Media."
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "Pos ini belum memiliki gambar untuk pengaturan profil."
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "Profil"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "Pilih"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "Hapus gambar"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "Edit pilihan"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "Pilih gambar"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s mendapat %2$d gambar pertama."
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "disesuaikan"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "Sisipkan tag"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "Pos"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "Judul"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "Kutipan, hingga 180 karakter"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "40 kata pertama dari konten"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "Tautan ke pos"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "Tautan pendek"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "Penulis"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "Tanggal"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "Menit membaca"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "Kategori dan tag"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "Kategori utama (Yoast atau Rank Math) atau yang pertama"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "Semua kategori"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "Tag sebagai #tagar"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "Kategori sebagai #tagar"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "Situs dan SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "Nama situs"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "Judul SEO, atau judul"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "Deskripsi meta, atau kutipan"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "Utas"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "Bagian baru utas"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "Sarankan dengan AI"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "Urungkan"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "Gunakan teks profil"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "AI menggunakan pos yang tersimpan dan penyedia Anda di Pengaturan → Konektor. Tinjau teksnya sebelum memublikasikan."
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "teks sendiri"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "Semua"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "Teks untuk semua saluran"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "Biarkan kosong untuk menggunakan template profil (berwarna abu-abu). Titik pada tab saluran berarti saluran tersebut memiliki teks sendiri."
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "Kosong: menggunakan teks untuk semua saluran. Batas: %d karakter; periksa jumlahnya di Pratinjau."
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "Kosong: menggunakan teks untuk semua saluran."
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "karakter"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "Utas berisi %d bagian."
+msgstr[1] "Utas berisi %d bagian."
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "Lebih panjang dari yang diizinkan jaringan: teks akan dipersingkat."
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (%2$d saluran)"
+msgstr[1] "%1$s (%2$d saluran)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "Pos ini tidak sesuai dengan ketentuan profil dan tidak akan dibagikan."
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "Ada perubahan yang belum disimpan: pratinjau menampilkan versi terakhir yang tersimpan."
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "Berdasarkan versi terakhir yang tersimpan."
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "Segarkan"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "Simpan draf untuk melihat pratinjau."
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "Batalkan"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "Masuk antrian untuk Postiz. Status akan diperbarui di sini dalam beberapa detik."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d dalam antrian"
+msgstr[1] "%d dalam antrian"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d dipublikasikan"
+msgstr[1] "%d dipublikasikan"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "%d eror"
+msgstr[1] "%d eror"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "%d draf di Postiz"
+msgstr[1] "%d draf di Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d dibatalkan"
+msgstr[1] "%d dibatalkan"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "Tidak dapat memuat status:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "Coba Lagi"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "Belum ada yang dikirim ke Postiz."
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "Saluran tidak ada di Postiz"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "Tertunda"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "Bagikan ulang sekarang…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "Tidak ada saluran tujuan berbagi: pilih beberapa di bagian Saluran."
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "Simpan perubahan Anda terlebih dahulu: Postiz menerima versi yang tersimpan."
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "Batalkan yang tertunda"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "Bagikan ulang sekarang?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "Bagikan ulang"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "Pos yang tersimpan dikirim lagi ke Postiz untuk %1$d saluran. Waktu: %2$s."
+msgstr[1] "Pos yang tersimpan dikirim lagi ke Postiz untuk %1$d saluran. Waktu: %2$s."
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "Batalkan yang masih tertunda?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "Pertahankan"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "%d unggahan terjadwal di Postiz dibatalkan."
+msgstr[1] "%d unggahan terjadwal di Postiz dibatalkan."
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "Tidak ada yang tertunda di Postiz untuk pos ini."
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "Unggahan terjadwal dan draf dari pos ini akan dihapus di Postiz. Yang sudah dipublikasikan tetap ada."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "Postiz langsung memublikasikan saat pos dipublikasikan."
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "Postiz memilih waktu kosong berikutnya dalam jadwal unggahan setiap saluran."
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "Dibuat sebagai draf di Postiz, untuk ditinjau dan dipublikasikan di sana."
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "Tanpa tanggal: segera setelah publikasi."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "Postiz memublikasikan pada tanggal ini. Tanggal yang sudah lewat berarti segera."
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "Tanpa tanggal: %d menit setelah publikasi, sesuai profil."
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "Sekarang"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "Slot kosong"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "Draf"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "Pilih tanggal"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "Kosongkan"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "Kembali ke profil (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(Pengaturan profil.)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "Berbagi nonaktif untuk tipe pos ini."
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "Postiz belum tersambung."
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "Atur profil publikasi"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "Sambungkan Postiz"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "Profil “%1$s” · %2$d dari %3$d saluran · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "Bagikan pos ini"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "Pesan"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "Pratinjau"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "Semua tingkat"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "Info"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "Bagikan"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "Penyelarasan status"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "Uji koneksi"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "Unggah gambar"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "Tingkat"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "Tindakan"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "Saluran"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "Kosongkan log"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "Dipublikasikan (30 hari)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "Eror (30 hari)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "Permintaan ke Postiz dalam satu jam terakhir (batasnya 90)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "Cari pesan"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "Log telah dikosongkan."
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "Tidak ada entri yang cocok dengan pencarian atau penyaring."
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "Belum ada yang tercatat di log."
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "Halaman %1$d dari %2$d (%3$d entri)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "Selanjutnya"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "Hapus semua entri log? Tindakan ini tidak dapat dibatalkan."
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "Publikasikan segera"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "Jadwalkan dengan jeda"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "Buat sebagai draf di Postiz"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "Diimpor: %s."
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "Tidak ada di situs ini, dilewati: %s."
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "Kategori atau tag yang tidak dimiliki situs ini, dikeluarkan dari ketentuan: %s."
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "%d saluran tidak ada di instans Postiz Anda. Tinjau profil untuk menghapusnya."
+msgstr[1] "%d saluran tidak ada di instans Postiz Anda. Tinjau profil untuk menghapusnya."
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "Profil publikasi"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "Salin profil Anda ke situs lain: saluran, pesan, waktu, dan ketentuan. Koneksi ke Postiz tidak disertakan."
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "Ekspor profil"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "Impor profil…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "Impor profil?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "“%1$s” menggantikan profil dari: %2$s."
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "Tipe pos lainnya tetap memakai profilnya. Pos yang sudah dibagikan tidak diubah."
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "Impor"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "Pemberitahuan"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "Tersimpan."
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "Kirimi saya e-mail saat pembagian gagal"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "Rangkuman dikirim ke %s, paling banyak sejam sekali, hanya untuk kegagalan yang tidak berhasil dicoba ulang. Administrator juga melihat peringatan di dasbor."
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "Data plugin"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Hapus semua data plugin saat plugin dihapus"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "Menghapus pengaturan, log, catatan apa saja yang telah dikirim, dan pilihan per pos. Tidak ada yang dihapus di Postiz."
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "Dipaksakan oleh SOCIALRELAYCVI_DELETE_DATA di wp-config.php."
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "Panggilan terakhir %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "Belum pernah diterima"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "Panggilan tanpa unggahan (uji coba dari Postiz?)."
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "%d unggahan tidak dikirim dari situs ini."
+msgstr[1] "%d unggahan tidak dikirim dari situs ini."
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "Webhook Postiz"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "Postiz memanggil URL ini segera setelah sebuah unggahan terbit, dan status di WordPress langsung diperbarui. Tanpanya, plugin akan menanyakan ke Postiz setiap 15 menit."
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "Situs ini (%s) tidak dapat dijangkau dari internet, sehingga Postiz hanya dapat memanggilnya jika keduanya berjalan di mesin atau jaringan yang sama. Status tetap diperbarui setiap 15 menit."
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "Tidak ada panggilan selama beberapa hari. Jika Anda memublikasikan sesuatu dalam kurun waktu tersebut, periksa apakah webhook masih ada di Postiz dengan URL ini."
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "Disalin"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "Salin"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "URL webhook baru telah dibuat. Perbarui di Postiz: URL lama tidak berfungsi lagi."
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "Atur di Postiz"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "Di Postiz, buka Settings → Webhooks dan tambahkan webhook."
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "Beri nama (misalnya “WordPress”), tempelkan URL di atas, lalu pilih semua saluran atau saluran yang digunakan di situs ini."
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "Simpan, lalu tekan “Send test”: panggilannya akan muncul di bawah dalam beberapa detik."
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "URL menjawab. Postiz dapat menggunakannya jika dapat menjangkau situs ini."
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "URL menjawab “tidak ditemukan” (404). REST API mungkin nonaktif atau ditulis ulang: periksa permalink dan plugin apa pun yang membatasi REST API."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "URL diblokir (%d). Sebuah plugin keamanan, Cloudflare, atau firewall menghentikan panggilan ke REST API: izinkan /wp-json/socialrelaycvi/v1/webhook/."
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "Server ini tidak dapat memanggil alamatnya sendiri. Banyak penyedia hosting memblokir hal itu, jadi bukan berarti Postiz tidak bisa: gunakan “Send test” di Postiz untuk memastikannya."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "Jawaban tidak terduga (%d). Gunakan “Send test” di Postiz untuk memeriksanya."
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "Periksa URL"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "Buat URL baru"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "Buat URL baru"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "URL saat ini akan langsung berhenti berfungsi, dan Anda harus menempelkan URL yang baru di Postiz. Lanjutkan?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "Panggilan terakhir"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "Belum ada panggilan. Panggilan pertama akan muncul di sini saat Postiz memublikasikan, atau saat Anda menekan “Send test”."
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "Dibaca dari variabel lingkungan POSTIZ_API_KEY."
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "Ditetapkan di wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "Tidak tersambung"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "Tidak dapat menjangkau Postiz"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "Tersambung · %d saluran"
+msgstr[1] "Tersambung · %d saluran"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "Instans Postiz"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "Status diperbarui seketika melalui webhook Postiz."
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "Status diperbarui setiap 15 menit. Atur webhook (tab Webhook) untuk mendapatkannya seketika."
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "Tersambung ke Postiz. %d saluran tersedia."
+msgstr[1] "Tersambung ke Postiz. %d saluran tersedia."
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "URL Postiz"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "API terdeteksi: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "Alamat Postiz yang Anda hosting sendiri. Untuk Postiz Cloud, gunakan https://api.postiz.com."
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "Kunci API"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "Tempelkan kunci API Anda"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "Di Postiz: Settings → Developers → Public API. Biarkan kosong untuk mempertahankan kunci saat ini."
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "Simpan dan uji koneksi"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "Selanjutnya: atur profil publikasi"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "Dokumentasi API publik Postiz"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "Gunakan alamat ini"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "Pengembang dapat menyimpan kunci di luar basis data dengan SOCIALRELAYCVI_POSTIZ_API_KEY di wp-config.php atau variabel lingkungan POSTIZ_API_KEY."
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "Kategori"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "%d kategori dipilih."
+msgstr[1] "%d kategori dipilih."
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "Cari kategori"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "Tidak ada kategori yang cocok."
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "Hanya"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "Bagikan hanya pos yang memiliki setidaknya salah satu dari ini. Kosong: pos apa pun."
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "Jangan pernah"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "Jangan pernah bagikan pos yang memiliki salah satu dari ini, meskipun cocok dengan “Hanya”."
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "Pilih pos mana yang dibagikan berdasarkan kategori dan tagnya (milik situs ini). Biarkan semuanya kosong untuk membagikan semua pos."
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "Tag"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "Template untuk saluran ini (batas: %d karakter)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "Template untuk saluran ini"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "Kosong = template umum"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "Standar"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "Bagikan %s saat dipublikasikan"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "Berbagi aktif, tetapi tidak ada saluran yang dicentang, sehingga tidak ada yang akan dikirim. Pilih setidaknya satu saluran di bawah."
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "Belum ada saluran di Postiz. Tambahkan di Postiz, lalu muat ulang halaman ini."
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "%d saluran dari profil ini sudah tidak ada di Postiz dan dilewati."
+msgstr[1] "%d saluran dari profil ini sudah tidak ada di Postiz dan dilewati."
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "Template pesan"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "Gunakan “Sisipkan tag” untuk data pos. Penyaring seperti |limit:100, |words:30, |upper, |hashtag, atau |default:text ditulis di dalam tag. Baris berisi --- memulai bagian utas yang baru."
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "Opsional. Saluran tanpa template sendiri menggunakan template umum."
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "Jeda dalam menit"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "Hingga 10 gambar; setiap jaringan mendapat sebanyak yang diterimanya (X 4, LinkedIn 9, Instagram 10, Pinterest 1). Penyunting dapat memilih gambar lain untuk setiap pos."
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "Izinkan penyunting membagikan ulang pos setelah memperbaruinya"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "Ketentuan"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "Tautan dan tag"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "Tambahkan parameter UTM ke {url} (utm_source = jaringan, utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "Menerima tag, misalnya {slug}."
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "Persingkat tautan dengan Postiz"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "Beri tag pada unggahan di Postiz dengan kategori pos"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "Uji profil ini"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "Pilih pos untuk melihat pesan yang akan dikirim oleh profil yang tersimpan. Tidak ada yang dikirim."
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "Simpan profil untuk menguji perubahan terbaru Anda."
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "Ketik untuk mencari pos…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "Tidak ada saluran yang dipilih."
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "Sambungkan Postiz terlebih dahulu (tab Koneksi)."
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "berbagi aktif"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "Satu profil per tipe konten: aktifkan berbagi, pilih saluran, sesuaikan pesan, lalu simpan. Setelah itu, pos akan dibagikan saat Anda memublikasikannya."
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "Simpan profil"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "Perubahan belum disimpan"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "Profil telah disimpan."
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "Koneksi"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "Tingkat lanjut"

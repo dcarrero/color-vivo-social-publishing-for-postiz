@@ -4,7 +4,7 @@ Tags: postiz, social media, auto post, schedule, self-hosted
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -148,6 +148,11 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 
 == Changelog ==
 
+= 1.0.1 =
+* Translations included for Arabic, Catalan, Dutch, French, German, Hebrew, Indonesian, Italian, Japanese, Polish, Portuguese (Portugal and Brazil), Russian, Spanish and Turkish. A language pack from translate.wordpress.org always takes precedence.
+* Separate translations for "Next" and "All" where they mean different things.
+* Better layout in right-to-left languages.
+
 = 1.0.0 =
 * First public release.
 * Publishing profiles per post type: channels, templates per network, conditions by category and tag, timing (now, a delay, a date, the next free slot or a Postiz draft), UTM parameters, Postiz shortener and tags. Export and import as JSON.
@@ -156,4 +161,3 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 * Status sync with Postiz every 15 minutes and through the Postiz webhook, with its own tab (status, guide, URL check, last calls).
 * "Social networks" column in the posts list, failure alerts (dashboard and optional email), activity log, dashboard widget.
 * WP-CLI commands and Abilities API for AI agents.
-* Spanish (es_ES) translation.

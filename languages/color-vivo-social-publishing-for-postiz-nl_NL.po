@@ -1,0 +1,1859 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl_NL\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:05+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "Publiceer en plan je WordPress-content automatisch in op sociale netwerken via je eigen Postiz-instantie (zelf gehost of Postiz Cloud)."
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "Color Vivo Social Publishing for Postiz vereist PHP 8.2 of hoger."
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "Bij Color Vivo Social Publishing for Postiz ontbreken de afhankelijkheden. Voer “composer install” uit of installeer een release-build."
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "Sociale media"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "Content publiceren en inplannen op sociale netwerken."
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "ID van het WordPress-bericht."
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "Verbindingsstatus van Postiz ophalen"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "Geeft terug of de site met Postiz is verbonden, de URL van de instantie, het gedetecteerde API-pad en waar de API-sleutel vandaan komt. Geeft de sleutel nooit terug."
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "Sociale kanalen weergeven"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "Toont de kanalen van sociale netwerken die in Postiz zijn gekoppeld (ID, naam, netwerk-ID, uitgeschakeld)."
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "Voorbeeld van sociale publicaties"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "Toont de tekst die elk kanaal voor een bericht zou ontvangen (met templates, UTM en limieten toegepast) zonder iets te verzenden."
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "Een bericht delen op sociale netwerken"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "Zet een gepubliceerd bericht in de wachtrij om met het bijbehorende publicatieprofiel naar Postiz te worden verzonden. Gebruik eerst preview-post om de teksten te controleren."
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "Verzenden, ook als dezelfde inhoud al is verzonden."
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "Status van het sociaal delen van een bericht ophalen"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "Toont wat er voor een bericht naar Postiz is verzonden: kanaal, status (in wachtrij, gepubliceerd, fout, concept, geannuleerd), publicatiedatum, gepubliceerde URL en fout."
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "Openstaande sociale publicaties annuleren"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "Verwijdert in Postiz de concepten en toekomstige ingeplande publicaties van een WordPress-bericht. Publicaties die al op de netwerken staan, blijven ongemoeid."
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "Dit bericht is net verzonden. Wacht een minuut voordat je het opnieuw deelt."
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "Bericht niet gevonden."
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "De beheerschermen ontbreken. Voer “npm ci && npm run build” uit of installeer een release-build."
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "Aan het laden…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "Sociale netwerken (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "Delen bij publiceren"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "Kanalen"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "Zoals in het profiel"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "Direct"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "Inplannen"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "Eerstvolgend vrij tijdstip in Postiz"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "Concept in Postiz"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "Wanneer"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "Datum en tijd"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "De datum wordt gebruikt bij “Inplannen”. Leeg: de vertraging uit het profiel na publicatie."
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "Geen afbeeldingen"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "%d afbeelding gekozen in de blok-editor"
+msgstr[1] "%d afbeeldingen gekozen in de blok-editor"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "Afbeeldingen"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "Tekst voor alle netwerken"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "Leeg = template van het profiel"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "Bij de volgende update opnieuw delen"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "Status"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "Bericht bekijken"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "Gepubliceerd (7 dagen)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "In wachtrij"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "Fouten"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "Laatste fouten"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "Gepland"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "Niets ingepland."
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "Log"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "Instellingen"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "Postiz openen"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(geen titel)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: het delen via Postiz is deels mislukt."
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "En nog %d bericht."
+msgstr[1] "En nog %d berichten."
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "Berichten met fouten"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "Verbergen tot er nieuwe fouten zijn"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "Je hebt geen toestemming om dat te doen."
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] Het delen op sociale media is deels mislukt"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "Het delen via Postiz is voor deze berichten mislukt en is niet alsnog met succes opnieuw geprobeerd:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "Berichten met fouten: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "Je ontvangt deze e-mail omdat foutmeldingen per e-mail aanstaan in Social Publishing → Instellingen → Geavanceerd."
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "Fout"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "Sociale netwerken"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "Delen uit"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "Alle sociale statussen"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "Sociaal: met fouten"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "Sociaal: in wachtrij of concept"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "Filteren op status sociale netwerken"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "Color Vivo Social Publishing for Postiz verzamelt geen gegevens van je bezoekers. De plugin doet alleen iets wanneer je content publiceert."
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "Wanneer we een bericht publiceren, worden de tekst die we voor sociale netwerken hebben geschreven, de link naar het bericht en het adres van de uitgelichte afbeelding verzonden naar onze Postiz-instantie, die ze publiceert op de sociale netwerken die we hebben gekoppeld. Postiz maakt die inhoud vervolgens openbaar op die netwerken."
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "Als we Postiz Cloud gebruiken, worden die gegevens door Postiz verwerkt volgens zijn privacybeleid: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "Wanneer we een tekstvoorstel vragen, wordt de tekst van het bericht verzonden naar de AI-provider die we in WordPress hebben ingesteld, onder diens eigen voorwaarden. Deze bevat geen gegevens van bezoekers."
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "Gepubliceerd"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "Geannuleerd"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "Publiceer op sociale netwerken via je Postiz-instantie (zelf gehost of Postiz Cloud). Stel de URL van de instantie in onder Social Publishing → Instellingen."
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "Postiz is nog niet geconfigureerd."
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "Postiz deed er te lang over om te antwoorden en heeft de publicatie misschien toch aangemaakt. Controleer Postiz voordat je opnieuw deelt."
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · De API-sleutel is niet geldig voor deze Postiz-instantie."
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · De API-sleutel heeft geen toegang tot deze bron."
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · Endpoint niet gevonden. Controleer de Postiz-URL."
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · Aanvraag te groot."
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · Aanvraaglimiet van de Postiz API bereikt."
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · Onverwachte reactie van Postiz."
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "Wie kan reageren"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "Iedereen"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "Accounts die je volgt"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "Genoemde accounts"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "Abonnees"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "Geverifieerde accounts"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "Community-URL (optioneel)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "Meerdere afbeeldingen als carrousel tonen"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "Publiceren als"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "Post"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "Story"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "Bord-ID"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "Berichttype"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "Update"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "Knop"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "Geen"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "Meer informatie"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "Reserveren"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "Bestellen"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "Winkelen"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "Aanmelden"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "Elke 15 minuten"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "Gebruik een adres met https://: de API-sleutel mag niet onversleuteld worden verzonden."
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "Het Postiz-adres is gewijzigd: voer de API-sleutel opnieuw in, zodat hij niet naar een andere server wordt verzonden."
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "De API-sleutel uit de serverconfiguratie wordt naar %s verzonden. Gebruik dit adres alleen als die Postiz-instantie van jou is."
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "Dit bestand is geen export van Social Publishing-profielen."
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "Alleen deze kanaal-ID's (opnieuw proberen). Leeg: elk kanaal van het bericht."
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "ID van het kanaal waarvoor geschreven wordt; leeg voor een tekst voor alle netwerken."
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "Je hebt het afgelopen uur veel voorstellen gevraagd. Probeer het later opnieuw."
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "Voer de URL van je Postiz-instantie in."
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "Voer je Postiz API-sleutel in (Postiz → Settings → Developers → Public API)."
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "Verbinding met Postiz OK."
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "Kon %1$s niet bereiken. Controleer de URL, DNS en firewall. (%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "De Postiz-URL is ongeldig."
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "Er is geen AI-provider ingesteld. Voeg er een toe in Instellingen → Connectoren."
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "Postiz heeft deze publicatie nooit als gepubliceerd gemeld. Controleer het in Postiz."
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "Het bericht voldoet niet aan de voorwaarden van het profiel; niet gedeeld."
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "Postiz is niet geconfigureerd; er is niets verzonden."
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "Dezelfde inhoud is al verzonden; overgeslagen om een duplicaat te voorkomen."
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "De uurlimiet van de Postiz API is bijna bereikt; verzenden over 10 minuten."
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "Dit netwerk heeft een afbeelding nodig en het bericht heeft er geen; overgeslagen."
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "Delen staat uit in het publicatieprofiel voor “%s”."
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "Delen staat uit voor dit bericht."
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "Het bericht is nog niet gepubliceerd."
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "Het bericht is met een wachtwoord beveiligd; de tekst wordt niet gedeeld."
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "Kanaal bestaat niet meer in Postiz; overgeslagen."
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "Kanaal is uitgeschakeld in Postiz; overgeslagen."
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "Netwerkinstellingen ontbreken (%s); overgeslagen."
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "Openstaande publicaties in Postiz geannuleerd."
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "Het bericht is niet meer gepubliceerd; er is niets verzonden."
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "Postiz heeft de aanvraag geaccepteerd maar de publicatie niet teruggegeven; controleer het in Postiz."
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "Naar Postiz verzonden: %1$d kanaal, %2$s."
+msgstr[1] "Naar Postiz verzonden: %1$d kanalen, %2$s."
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "ingepland"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "als concept"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "om nu te publiceren"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s Opnieuw proberen (%2$d van %3$d)."
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "Onverwachte reactie bij het uploaden."
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "Postiz kon een afbeelding niet ophalen (%s). Zonder afbeelding verzonden."
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "Niet meer in Postiz."
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "Gepubliceerd op het netwerk."
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "Postiz meldt een fout voor deze publicatie."
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "Ingepland voor %s"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "Ingepland %d minuten na publicatie"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "Dit bericht wordt niet gedeeld: de categorieën of tags voldoen niet aan de voorwaarden van het profiel."
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "Dit bericht wordt niet gedeeld."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "Wordt naar Postiz verzonden voor %d kanaal:"
+msgstr[1] "Wordt naar Postiz verzonden voor %d kanalen:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "Nog geen kanalen in Postiz."
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "Gekozen voor dit bericht"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "Uit het publicatieprofiel"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "Alle"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "Ontkoppeld in Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "%d geselecteerd kanaal bestaat niet meer in Postiz en wordt overgeslagen."
+msgstr[1] "%d geselecteerde kanalen bestaan niet meer in Postiz en worden overgeslagen."
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "Verwijderen"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "Het profiel controleren"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "De kanalen van het profiel gebruiken"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "Profielinstelling: %s."
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "Uitgelichte afbeelding en afbeeldingen in het bericht"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "Uitgelichte afbeelding"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "Gedeeld zonder afbeeldingen. Netwerken die er een nodig hebben (Instagram, Pinterest…) worden overgeslagen."
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "Alleen deze afbeeldingen, in deze volgorde."
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "Kies de afbeeldingen voor dit bericht in de mediabibliotheek."
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "Dit bericht heeft nog geen afbeeldingen voor de profielinstelling."
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "Profiel"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "Kiezen"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "Afbeelding verwijderen"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "Selectie bewerken"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "Afbeeldingen selecteren"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s krijgt de eerste %2$d."
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "aangepast"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "Tag invoegen"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "Bericht"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "Titel"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "Samenvatting, tot 180 tekens"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "Eerste 40 woorden van de inhoud"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "Link naar het bericht"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "Verkorte link"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "Auteur"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "Datum"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "Leestijd in minuten"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "Categorieën en tags"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "Hoofdcategorie (Yoast of Rank Math) of de eerste"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "Alle categorieën"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "Tags als #hashtags"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "Categorieën als #hashtags"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "Site en SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "Sitenaam"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "SEO-titel, of de titel"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "Metabeschrijving, of de samenvatting"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "Threads"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "Nieuw deel van de thread"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "Voorstellen met AI"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "Profieltekst gebruiken"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "AI gebruikt het opgeslagen bericht en je provider in Instellingen → Connectoren. Controleer de tekst voordat je publiceert."
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "eigen tekst"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "Alle"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "Tekst voor alle kanalen"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "Laat leeg om de template van het profiel te gebruiken (in grijs). Een stip op de tab van een kanaal betekent dat het een eigen tekst heeft."
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "Leeg: gebruikt de tekst voor alle kanalen. Limiet: %d tekens; controleer het aantal in Voorbeeld."
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "Leeg: gebruikt de tekst voor alle kanalen."
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "tekens"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "Thread van %d deel."
+msgstr[1] "Thread van %d delen."
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "Langer dan het netwerk toestaat: de tekst wordt ingekort."
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (%2$d kanaal)"
+msgstr[1] "%1$s (%2$d kanalen)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "Dit bericht voldoet niet aan de voorwaarden van het profiel en wordt niet gedeeld."
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "Je hebt niet-opgeslagen wijzigingen: het voorbeeld toont de laatst opgeslagen versie."
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "Gebaseerd op de laatst opgeslagen versie."
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "Sla een concept op om het voorbeeld te zien."
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "In de wachtrij voor Postiz. De status wordt hier binnen enkele seconden bijgewerkt."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d in wachtrij"
+msgstr[1] "%d in wachtrij"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d gepubliceerd"
+msgstr[1] "%d gepubliceerd"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "%d fout"
+msgstr[1] "%d fouten"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "%d concept in Postiz"
+msgstr[1] "%d concepten in Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d geannuleerd"
+msgstr[1] "%d geannuleerd"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "Kon de status niet laden:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "Nog niets naar Postiz verzonden."
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "Kanaal niet in Postiz"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "In afwachting"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "Nu opnieuw delen…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "Geen kanalen om naar te delen: kies er een paar onder Kanalen."
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "Sla eerst je wijzigingen op: Postiz krijgt de opgeslagen versie."
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "Openstaande annuleren"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "Nu opnieuw delen?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "Opnieuw delen"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "Het opgeslagen bericht wordt opnieuw naar Postiz verzonden voor %1$d kanaal. Timing: %2$s."
+msgstr[1] "Het opgeslagen bericht wordt opnieuw naar Postiz verzonden voor %1$d kanalen. Timing: %2$s."
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "Wat nog in afwachting is annuleren?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "Behouden"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "%d ingeplande publicatie in Postiz geannuleerd."
+msgstr[1] "%d ingeplande publicaties in Postiz geannuleerd."
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "Niets in afwachting in Postiz voor dit bericht."
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "Ingeplande publicaties en concepten van dit bericht worden in Postiz verwijderd. Wat al gepubliceerd is, blijft staan."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "Postiz publiceert direct wanneer het bericht wordt gepubliceerd."
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "Postiz kiest het eerstvolgende vrije tijdstip in het publicatieschema van elk kanaal."
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "Als concept aangemaakt in Postiz, om daar te controleren en te publiceren."
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "Zonder datum: direct na publicatie."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "Postiz publiceert op deze datum. Een datum in het verleden betekent direct."
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "Zonder datum: %d minuten na publicatie, zoals in het profiel."
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "Nu"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "Volgend vrij tijdstip"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "Concept"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "Kies een datum"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "Wissen"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "Terug naar het profiel (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(Profielinstelling.)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "Delen staat uit voor dit berichttype."
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "Postiz is nog niet gekoppeld."
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "Een publicatieprofiel instellen"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "Postiz koppelen"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "Profiel “%1$s” · %2$d van %3$d kanalen · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "Dit bericht delen"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "Tekst"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "Voorbeeld"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "Alle niveaus"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "Info"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "Delen"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "Statussynchronisatie"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "Verbindingstest"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "Afbeelding uploaden"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "Niveau"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "Actie"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "Kanaal"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "Log wissen"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "Gepubliceerd (30 dagen)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "Fouten (30 dagen)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "Aanvragen naar Postiz in het afgelopen uur (maximaal 90 toegestaan)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "Meldingen zoeken"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "Log gewist."
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "Geen regels die overeenkomen met de zoekopdracht of het filter."
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "Nog niets gelogd."
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "Vorige"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "Pagina %1$d van %2$d (%3$d regels)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "Volgende"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "Alle logregels verwijderen? Dit kan niet ongedaan worden gemaakt."
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "Direct publiceren"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "Inplannen met vertraging"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "Als concept aanmaken in Postiz"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "Geïmporteerd: %s."
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "Niet op deze site, overgeslagen: %s."
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "Categorieën of tags die deze site niet heeft en die uit de voorwaarden zijn weggelaten: %s."
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "%d kanaal staat niet in je Postiz-instantie. Controleer de profielen om het te verwijderen."
+msgstr[1] "%d kanalen staan niet in je Postiz-instantie. Controleer de profielen om ze te verwijderen."
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "Publicatieprofielen"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "Kopieer je profielen naar een andere site: kanalen, teksten, timing en voorwaarden. De verbinding met Postiz wordt niet meegenomen."
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "Profielen exporteren"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "Profielen importeren…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "Profielen importeren?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "“%1$s” vervangt de profielen van: %2$s."
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "Andere berichttypen behouden hun profiel. Berichten die al gedeeld zijn, blijven ongemoeid."
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "Importeren"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "Meldingen"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "Opgeslagen."
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "Mij e-mailen wanneer het delen mislukt"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "Een samenvatting naar %s, hooguit één keer per uur, alleen voor fouten die niet alsnog met succes opnieuw zijn geprobeerd. Beheerders zien ook een melding op het dashboard."
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "Plugingegevens"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Alle plugingegevens verwijderen wanneer de plugin wordt verwijderd"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "Verwijdert de instellingen, de log, de registratie van wat is verzonden en de opties per bericht. In Postiz wordt niets verwijderd."
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "Afgedwongen door SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "Laatste aanroep %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "Nooit ontvangen"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "Aanroep zonder publicaties (een test vanuit Postiz?)."
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "%d publicatie die niet vanaf deze site is verzonden."
+msgstr[1] "%d publicaties die niet vanaf deze site zijn verzonden."
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "Postiz-webhook"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "Postiz roept deze URL aan zodra een publicatie de deur uit gaat, en de status in WordPress wordt direct bijgewerkt. Zonder webhook vraagt de plugin het elke 15 minuten na bij Postiz."
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "Deze site (%s) is niet bereikbaar vanaf het internet, dus Postiz kan hem alleen aanroepen als beide op dezelfde machine of hetzelfde netwerk draaien. De statussen worden nog steeds elke 15 minuten bijgewerkt."
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "Al enkele dagen geen aanroep. Als je in de tussentijd iets hebt gepubliceerd, controleer dan of de webhook met deze URL nog bestaat in Postiz."
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "Webhook-URL"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "Nieuwe webhook-URL aangemaakt. Werk hem bij in Postiz: de oude werkt niet meer."
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "Instellen in Postiz"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "Open in Postiz Settings → Webhooks en voeg een webhook toe."
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "Geef hem een naam (bijvoorbeeld “WordPress”), plak de URL hierboven en kies alle kanalen, of de kanalen die op deze site worden gebruikt."
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "Sla hem op en klik op “Send test”: de aanroep verschijnt binnen enkele seconden hieronder."
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "De URL antwoordt. Postiz kan hem gebruiken als het deze site kan bereiken."
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "De URL antwoordt met “niet gevonden” (404). De REST API staat misschien uit of wordt herschreven: controleer de permalinks en eventuele plugins die de REST API beperken."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "De URL is geblokkeerd (%d). Een beveiligingsplugin, Cloudflare of een firewall houdt aanroepen naar de REST API tegen: sta /wp-json/socialrelaycvi/v1/webhook/ toe."
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "Deze server kon zijn eigen adres niet aanroepen. Veel hostingproviders blokkeren dat, dus dat betekent niet dat Postiz het niet kan: gebruik “Send test” in Postiz om het zeker te weten."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "Onverwacht antwoord (%d). Gebruik “Send test” in Postiz om het te controleren."
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "URL controleren"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "Een nieuwe URL aanmaken"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "Nieuwe URL aanmaken"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "De huidige URL werkt direct niet meer en je moet de nieuwe in Postiz plakken. Doorgaan?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "Laatste aanroepen"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "Nog geen aanroepen. De eerste verschijnt hier zodra Postiz iets publiceert, of wanneer je op “Send test” klikt."
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "Gelezen uit de omgevingsvariabele POSTIZ_API_KEY."
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "Gedefinieerd in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "Niet verbonden"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "Postiz is niet bereikbaar"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "Verbonden · %d kanaal"
+msgstr[1] "Verbonden · %d kanalen"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "Postiz-instantie"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "De statussen worden direct bijgewerkt via de Postiz-webhook."
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "De statussen worden elke 15 minuten bijgewerkt. Stel de webhook in (tab Webhook) om ze direct te krijgen."
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "Verbonden met Postiz. %d kanaal beschikbaar."
+msgstr[1] "Verbonden met Postiz. %d kanalen beschikbaar."
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "Postiz-URL"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "Gedetecteerde API: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "Het adres van je zelf gehoste Postiz. Gebruik voor Postiz Cloud https://api.postiz.com."
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "API-sleutel"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "Plak je API-sleutel"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "In Postiz: Settings → Developers → Public API. Laat leeg om de huidige sleutel te behouden."
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "Opslaan en verbinding testen"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "Volgende stap: een publicatieprofiel instellen"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "Documentatie van de publieke API van Postiz"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "Dit adres gebruiken"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "Ontwikkelaars kunnen de sleutel buiten de database houden met SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php of met de omgevingsvariabele POSTIZ_API_KEY."
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "Categorieën"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "%d categorie geselecteerd."
+msgstr[1] "%d categorieën geselecteerd."
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "Categorieën zoeken"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "Geen overeenkomende categorieën."
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "Alleen"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "Alleen berichten delen met minstens een van deze. Leeg: elk bericht."
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "Nooit"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "Berichten met een van deze nooit delen, ook niet als ze aan “Alleen” voldoen."
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "Kies op basis van categorieën en tags (die van deze site) welke berichten worden gedeeld. Laat alles leeg om alle berichten te delen."
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "Tags"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "Template voor dit kanaal (limiet: %d tekens)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "Template voor dit kanaal"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "Leeg = gemeenschappelijke template"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "Standaard"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "%s delen wanneer ze worden gepubliceerd"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "Delen staat aan, maar er is geen kanaal aangevinkt, dus er wordt niets verzonden. Kies hieronder minstens één kanaal."
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "Nog geen kanalen in Postiz. Voeg ze toe in Postiz en laad deze pagina opnieuw."
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "%d kanaal van dit profiel bestaat niet meer in Postiz en wordt overgeslagen."
+msgstr[1] "%d kanalen van dit profiel bestaan niet meer in Postiz en worden overgeslagen."
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "Tekst-template"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "Gebruik “Tag invoegen” voor de gegevens van het bericht. Filters zoals |limit:100, |words:30, |upper, |hashtag of |default:text komen binnen een tag. Een regel met --- begint een nieuw deel van de thread."
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "Optioneel. Een kanaal zonder eigen template gebruikt de gemeenschappelijke."
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "Vertraging in minuten"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "Tot 10 afbeeldingen; elk netwerk krijgt er zoveel als het accepteert (X 4, LinkedIn 9, Instagram 10, Pinterest 1). In de editor kun je per bericht andere kiezen."
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "Redacteuren toestaan een bericht opnieuw te delen nadat het is geüpdatet"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "Voorwaarden"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "Links en tags"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "UTM-parameters toevoegen aan {url} (utm_source = netwerk, utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "Accepteert tags, bijv. {slug}."
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "Links inkorten met Postiz"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "De publicaties in Postiz taggen met de categorieën van het bericht"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "Dit profiel testen"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "Kies een bericht om te zien welke teksten het opgeslagen profiel zou versturen. Er wordt niets verzonden."
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "Sla het profiel op om je laatste wijzigingen te testen."
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "Typ om een bericht te zoeken…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "Geen kanalen geselecteerd."
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "Koppel eerst Postiz (tab Verbinding)."
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "delen aan"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "Eén profiel per type content: zet delen aan, kies de kanalen, pas de tekst aan en sla op. Berichten worden dan gedeeld zodra je ze publiceert."
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "Profielen opslaan"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "Niet-opgeslagen wijzigingen"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "Profielen opgeslagen."
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "Verbinding"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "Geavanceerd"

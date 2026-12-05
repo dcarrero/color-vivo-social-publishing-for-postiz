@@ -21,7 +21,7 @@ import {
 	useEffect,
 	useState,
 } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
+import { __, _x, sprintf } from '@wordpress/i18n';
 import { addQueryArgs, getQueryArg } from '@wordpress/url';
 
 import { ChannelLabel } from '../common/ChannelAvatar';
@@ -375,8 +375,9 @@ function LogApp() {
 						disabled={ page >= data.pages }
 						onClick={ () => setPage( page + 1 ) }
 					>
-						{ __(
+						{ _x(
 							'Next',
+							'pagination button',
 							'color-vivo-social-publishing-for-postiz'
 						) }
 					</Button>

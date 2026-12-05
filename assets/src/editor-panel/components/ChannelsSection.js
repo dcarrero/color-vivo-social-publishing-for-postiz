@@ -4,7 +4,7 @@ import {
 	ExternalLink,
 	Notice,
 } from '@wordpress/components';
-import { __, _n, sprintf } from '@wordpress/i18n';
+import { __, _n, _x, sprintf } from '@wordpress/i18n';
 
 import { ChannelLabel } from '../../common/ChannelAvatar';
 import { channelsById, config, META, NO_CHANNELS } from '../config';
@@ -72,8 +72,9 @@ export default function ChannelsSection( { meta, setMeta } ) {
 							)
 						}
 					>
-						{ __(
+						{ _x(
 							'All',
+							'select all channels',
 							'color-vivo-social-publishing-for-postiz'
 						) }
 					</Button>

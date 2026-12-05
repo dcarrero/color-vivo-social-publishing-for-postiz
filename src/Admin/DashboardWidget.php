@@ -82,7 +82,7 @@ final class DashboardWidget implements Module {
 			</ul>
 		<?php endif; ?>
 
-		<p><strong><?php esc_html_e( 'Next', 'color-vivo-social-publishing-for-postiz' ); ?></strong></p>
+		<p><strong><?php esc_html_x( 'Next', 'heading of the upcoming scheduled social posts', 'color-vivo-social-publishing-for-postiz' ); ?></strong></p>
 		<?php if ( array() === $upcoming ) : ?>
 			<p class="description"><?php esc_html_e( 'Nothing scheduled.', 'color-vivo-social-publishing-for-postiz' ); ?></p>
 		<?php else : ?>

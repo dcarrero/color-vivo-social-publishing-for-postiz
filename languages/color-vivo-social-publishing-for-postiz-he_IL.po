@@ -1,0 +1,1859 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he_IL\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "פרסום ותזמון אוטומטי של תוכן וורדפרס ברשתות החברתיות דרך מופע Postiz משלך (באחסון עצמי או Postiz Cloud)."
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "Color Vivo Social Publishing for Postiz דורש PHP 8.2 ומעלה."
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "ל-Color Vivo Social Publishing for Postiz חסרות תלויות. יש להריץ ״composer install״ או להתקין גרסת הפצה."
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "רשתות חברתיות"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "פרסום ותזמון תוכן ברשתות החברתיות."
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "מזהה הפוסט בוורדפרס."
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "קבלת סטטוס החיבור ל-Postiz"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "מחזיר אם האתר מחובר ל-Postiz, את כתובת המופע, את נתיב ה-API שזוהה ואת מקור מפתח ה-API. לעולם אינו מחזיר את המפתח עצמו."
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "רשימת ערוצי הרשתות"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "מציג את ערוצי הרשתות החברתיות המחוברים ב-Postiz (מזהה, שם, מזהה רשת, מושבת)."
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "תצוגה מקדימה של פרסומים ברשתות"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "מציג את ההודעה שכל ערוץ היה מקבל עבור פוסט (לאחר החלת תבניות, UTM ומגבלות) בלי לשלוח דבר."
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "שיתוף פוסט ברשתות החברתיות"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "מוסיף לתור פוסט שפורסם כדי לשלוח אותו ל-Postiz עם פרופיל הפרסום שלו. מומלץ להשתמש קודם ב-preview-post כדי לבדוק את ההודעות."
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "לשלוח גם אם אותו תוכן כבר נשלח."
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "קבלת סטטוס השיתוף של פוסט ברשתות"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "מציג מה נשלח ל-Postiz עבור פוסט: ערוץ, סטטוס (בתור, פורסם, שגיאה, טיוטה, בוטל), תאריך פרסום, כתובת הפרסום ושגיאה."
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "ביטול פרסומים ממתינים ברשתות"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "מוחק ב-Postiz את הטיוטות ואת הפרסומים המתוזמנים העתידיים של פוסט וורדפרס. פרסומים שכבר פורסמו ברשתות לא ישתנו."
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "פוסט זה נשלח זה עתה. יש להמתין דקה לפני ששולחים אותו שוב."
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "הפוסט לא נמצא."
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "מסכי הניהול חסרים. יש להריץ ״npm ci && npm run build״ או להתקין גרסת הפצה."
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "טוען…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "רשתות חברתיות (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "שיתוף בעת הפרסום"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "ערוצים"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "כמו בפרופיל"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "מיד"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "תזמון"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "המשבצת הפנויה הבאה ב-Postiz"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "טיוטה ב-Postiz"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "מתי"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "תאריך ושעה"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "התאריך משמש עם ״תזמון״. ריק: ההשהיה של הפרופיל אחרי הפרסום."
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "ללא תמונות"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "תמונה %d נבחרה בעורך הבלוקים"
+msgstr[1] "%d תמונות נבחרו בעורך הבלוקים"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "תמונות"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "טקסט לכל הרשתות"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "ריק = תבנית הפרופיל"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "שיתוף חוזר בעדכון הבא"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "סטטוס"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "הצגת הפוסט"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "פורסמו (7 ימים)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "בתור"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "שגיאות"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "שגיאות אחרונות"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "בקרוב"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "אין שום דבר מתוזמן."
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "יומן"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "הגדרות"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "פתיחת Postiz"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(ללא כותרת)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: חלק מהשיתופים נכשלו ב-Postiz."
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "ועוד פוסט %d."
+msgstr[1] "ועוד %d פוסטים."
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "פוסטים עם שגיאות"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "הסתרה עד לשגיאות חדשות"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] חלק מהשיתופים ברשתות החברתיות נכשלו"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "השיתופים האלה ל-Postiz נכשלו ולא הצליחו בניסיון חוזר:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "פוסטים עם שגיאות: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "אימייל זה נשלח מכיוון שהודעות האימייל על כשלים מופעלות ב-Social Publishing ← הגדרות ← מתקדם."
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "שגיאה"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "רשתות חברתיות"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "שיתוף כבוי"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "כל הסטטוסים ברשתות"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "רשתות: עם שגיאות"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "רשתות: בתור או טיוטה"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "סינון לפי סטטוס ברשתות החברתיות"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "Color Vivo Social Publishing for Postiz אינו אוסף נתונים מהמבקרים באתר. הוא פועל רק כאשר מפרסמים תוכן."
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "כאשר אנו מפרסמים פוסט, ההודעה שכתבנו לרשתות החברתיות, הקישור לפוסט וכתובת התמונה הראשית שלו נשלחים למופע ה-Postiz שלנו, שמפרסם אותם ברשתות החברתיות שחיברנו. לאחר מכן Postiz הופך את התוכן הזה לציבורי ברשתות אלה."
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "אם אנו משתמשים ב-Postiz Cloud, מידע זה מעובד על ידי Postiz בהתאם למדיניות הפרטיות שלו: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "כאשר אנו מבקשים הצעה להודעה, הטקסט של הפוסט נשלח לספק ה-AI שהגדרנו בוורדפרס, בכפוף לתנאים שלו. הוא אינו כולל נתונים של מבקרים."
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "פורסם"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "בוטל"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "פרסום ברשתות החברתיות דרך מופע ה-Postiz שלך (באחסון עצמי או Postiz Cloud). את כתובת המופע מגדירים ב-Social Publishing ← הגדרות."
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "Postiz עדיין לא הוגדר."
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "Postiz התעכב יותר מדי בתשובה וייתכן שבכל זאת יצר את הפרסום. יש לבדוק ב-Postiz לפני שיתוף חוזר."
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · מפתח ה-API אינו תקף עבור מופע Postiz זה."
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · למפתח ה-API אין גישה למשאב זה."
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · נקודת הקצה לא נמצאה. יש לבדוק את כתובת Postiz."
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · הבקשה גדולה מדי."
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · נוצלה מגבלת קצב הבקשות של ה-API של Postiz."
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · תגובה לא צפויה מ-Postiz."
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "מי יכול להגיב"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "כולם"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "חשבונות שבמעקב שלך"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "חשבונות שאוזכרו"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "מנויים"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "חשבונות מאומתים"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "כתובת הקהילה (אופציונלי)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "הצגת כמה תמונות כקרוסלה"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "פרסום בתור"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "פוסט"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "סטורי"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "מזהה לוח"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "סוג פרסום"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "עדכון"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "כפתור"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "ללא"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "מידע נוסף"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "שריון מקום"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "הזמנה"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "קנייה"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "הרשמה"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "כל 15 דקות"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "יש להשתמש בכתובת https://: אסור שמפתח ה-API יעבור ללא הצפנה."
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "כתובת Postiz השתנתה: יש להקליד שוב את מפתח ה-API כדי שלא יישלח לשרת אחר."
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "מפתח ה-API מהגדרות השרת יישלח אל %s. יש להשתמש בכתובת זו רק אם מופע ה-Postiz הזה שייך לך."
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "קובץ זה אינו ייצוא של פרופילים של Social Publishing."
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "רק מזהי הערוצים האלה (ניסיון חוזר). ריק: כל ערוצי הפוסט."
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "מזהה הערוץ שעבורו נכתב הטקסט; ריק לטקסט לכל הרשתות."
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "התבקשו הצעות רבות בשעה האחרונה. יש לנסות שוב מאוחר יותר."
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "יש להזין את הכתובת של מופע ה-Postiz שלך."
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "יש להזין את מפתח ה-API של Postiz (Postiz → Settings → Developers → Public API)."
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "החיבור ל-Postiz תקין."
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "לא ניתן להגיע אל %1$s. יש לבדוק את הכתובת, ה-DNS וחומת האש. (%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "כתובת Postiz אינה תקינה."
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "לא הוגדר ספק AI. אפשר להוסיף ספק בהגדרות ← חיבורים."
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "Postiz לא דיווח מעולם שפרסום זה פורסם. יש לבדוק זאת ב-Postiz."
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "הפוסט אינו תואם לתנאי הפרופיל; לא שותף."
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "Postiz לא הוגדר; שום דבר לא נשלח."
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "אותו תוכן כבר נשלח; דולג כדי למנוע כפילות."
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "המגבלה השעתית של ה-API של Postiz כמעט נוצלה; השליחה תתבצע בעוד 10 דקות."
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "רשת זו דורשת תמונה ולפוסט אין תמונה; דולג."
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "השיתוף כבוי בפרופיל הפרסום של ״%s״."
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "השיתוף כבוי עבור פוסט זה."
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "הפוסט עדיין לא פורסם."
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "הפוסט מוגן בסיסמה; הטקסט שלו לא משותף."
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "הערוץ כבר לא קיים ב-Postiz; דולג."
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "הערוץ מושבת ב-Postiz; דולג."
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "חסרות הגדרות רשת (%s); דולג."
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "הפרסומים הממתינים בוטלו ב-Postiz."
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "הפוסט כבר לא מפורסם; שום דבר לא נשלח."
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "Postiz קיבל את הבקשה אך לא החזיר את הפרסום; יש לבדוק זאת ב-Postiz."
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "נשלח ל-Postiz: ערוץ %1$d, %2$s."
+msgstr[1] "נשלח ל-Postiz: %1$d ערוצים, %2$s."
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "מתוזמן"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "כטיוטה"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "לפרסום מיידי"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s ניסיון חוזר (%2$d מתוך %3$d)."
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "תגובה לא צפויה להעלאה."
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "Postiz לא הצליח להוריד תמונה (%s). נשלח בלעדיה."
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "כבר לא קיים ב-Postiz."
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "פורסם ברשת."
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "Postiz מדווח על שגיאה בפרסום זה."
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "מתוזמן ל-%s"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "מתוזמן %d דקות אחרי הפרסום"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "פוסט זה לא ישותף: הקטגוריות או התגיות שלו אינן תואמות לתנאי הפרופיל."
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "פוסט זה לא ישותף."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "יישלח ל-Postiz עבור ערוץ %d:"
+msgstr[1] "יישלח ל-Postiz עבור %d ערוצים:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "עדיין אין ערוצים ב-Postiz."
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "נבחרו לפוסט זה"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "מפרופיל הפרסום"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "הכול"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "מנותק ב-Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "ערוץ נבחר %d כבר לא קיים ב-Postiz וידולג."
+msgstr[1] "%d ערוצים נבחרים כבר לא קיימים ב-Postiz וידולגו."
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "להסיר אותם"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "מעבר על הפרופיל"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "שימוש בערוצי הפרופיל"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "הגדרת הפרופיל: %s."
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "התמונה הראשית והתמונות שבפוסט"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "תמונה ראשית"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "משותף ללא תמונות. רשתות שדורשות תמונה (Instagram, Pinterest…) ידולגו."
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "רק התמונות האלה, בסדר הזה."
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "יש לבחור את התמונות לפוסט זה בספריית המדיה."
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "לפוסט זה עדיין אין תמונות עבור הגדרת הפרופיל."
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "פרופיל"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "בחירה"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "הסרת התמונה"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "עריכת הבחירה"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "בחירת תמונות"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s מקבל את %2$d הראשונות."
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "מותאם אישית"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "הוספת תגית"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "פוסט"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "כותרת"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "תקציר, עד 180 תווים"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "40 המילים הראשונות של התוכן"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "קישור לפוסט"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "קישור מקוצר"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "מחבר"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "תאריך"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "דקות קריאה"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "קטגוריות ותגיות"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "הקטגוריה הראשית (Yoast או Rank Math) או הראשונה"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "כל הקטגוריות"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "תגיות כ-#האשטאגים"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "קטגוריות כ-#האשטאגים"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "אתר ו-SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "שם האתר"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "כותרת SEO, או הכותרת"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "תיאור מטא, או התקציר"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "שרשורים"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "חלק חדש בשרשור"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "הצעה בעזרת AI"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "ביטול פעולה אחרונה"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "שימוש בטקסט הפרופיל"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "ה-AI משתמש בפוסט השמור ובספק שהוגדר בהגדרות ← חיבורים. יש לעבור על הטקסט לפני הפרסום."
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "טקסט משלו"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "הכול"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "טקסט לכל הערוצים"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "יש להשאיר ריק כדי להשתמש בתבנית הפרופיל (באפור). נקודה על לשונית של ערוץ מציינת שיש לו טקסט משלו."
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "ריק: ייעשה שימוש בטקסט לכל הערוצים. מגבלה: %d תווים; את הספירה אפשר לבדוק בתצוגה המקדימה."
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "ריק: ייעשה שימוש בטקסט לכל הערוצים."
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "תווים"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "שרשור בן חלק %d."
+msgstr[1] "שרשור בן %d חלקים."
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "ארוך יותר ממה שהרשת מאפשרת: הטקסט יקוצר."
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (ערוץ %2$d)"
+msgstr[1] "%1$s (%2$d ערוצים)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "פוסט זה אינו תואם לתנאי הפרופיל ולא ישותף."
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "יש שינויים שלא נשמרו: התצוגה המקדימה מציגה את הגרסה האחרונה שנשמרה."
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "על סמך הגרסה האחרונה שנשמרה."
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "רענון"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "יש לשמור טיוטה כדי לראות את התצוגה המקדימה."
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "ביטול"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "נוסף לתור של Postiz. הסטטוס יתעדכן כאן בעוד כמה שניות."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d בתור"
+msgstr[1] "%d בתור"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d פורסם"
+msgstr[1] "%d פורסמו"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "שגיאה %d"
+msgstr[1] "%d שגיאות"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "טיוטה %d ב-Postiz"
+msgstr[1] "%d טיוטות ב-Postiz"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d בוטל"
+msgstr[1] "%d בוטלו"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "לא ניתן לטעון את הסטטוס:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "לנסות שוב"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "עדיין לא נשלח דבר ל-Postiz."
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "הערוץ לא קיים ב-Postiz"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "ממתין"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "שיתוף חוזר עכשיו…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "אין ערוצים לשיתוף: יש לבחור ערוצים תחת ״ערוצים״."
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "יש לשמור קודם את השינויים: Postiz מקבל את הגרסה השמורה."
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "ביטול הממתינים"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "לשתף שוב עכשיו?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "שיתוף חוזר"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "הפוסט השמור יישלח שוב ל-Postiz עבור ערוץ %1$d. תזמון: %2$s."
+msgstr[1] "הפוסט השמור יישלח שוב ל-Postiz עבור %1$d ערוצים. תזמון: %2$s."
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "לבטל את מה שממתין?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "להשאיר אותם"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "בוטל פרסום מתוזמן %d ב-Postiz."
+msgstr[1] "בוטלו %d פרסומים מתוזמנים ב-Postiz."
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "אין שום דבר ממתין ב-Postiz עבור פוסט זה."
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "הפרסומים המתוזמנים והטיוטות של פוסט זה יימחקו ב-Postiz. מה שכבר פורסם יישאר."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "Postiz מפרסם מיד כשהפוסט מתפרסם."
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "Postiz בוחר את המשבצת הפנויה הבאה בלוח הזמנים של כל ערוץ."
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "נוצר כטיוטה ב-Postiz, לבדיקה ולפרסום משם."
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "ללא תאריך: מיד אחרי הפרסום."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "Postiz יפרסם בתאריך זה. תאריך שכבר עבר פירושו פרסום מיידי."
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "ללא תאריך: %d דקות אחרי הפרסום, כמו בפרופיל."
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "עכשיו"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "המשבצת הפנויה הבאה"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "טיוטה"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "בחירת תאריך"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "ניקוי"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "חזרה לפרופיל (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(הגדרת הפרופיל.)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "השיתוף כבוי עבור סוג תוכן זה."
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "Postiz עדיין לא מחובר."
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "הגדרת פרופיל פרסום"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "חיבור Postiz"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "פרופיל ״%1$s״ · %2$d מתוך %3$d ערוצים · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "שיתוף הפוסט הזה"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "הודעה"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "כל הרמות"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "מידע"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "שיתוף"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "סנכרון סטטוס"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "בדיקת חיבור"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "העלאת תמונה"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "רמה"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "פעולה"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "ערוץ"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "ניקוי היומן"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "פורסמו (30 יום)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "שגיאות (30 יום)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "בקשות ל-Postiz בשעה האחרונה (המגבלה היא 90)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "חיפוש הודעות"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "היומן נוקה."
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "אין רשומות שתואמות לחיפוש או לסינון."
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "עדיין אין רישומים ביומן."
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "הקודם"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "עמוד %1$d מתוך %2$d (%3$d רשומות)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "הבא"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "למחוק את כל רשומות היומן? לא ניתן לבטל פעולה זו."
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "פרסום מיידי"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "תזמון בהשהיה"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "יצירה כטיוטה ב-Postiz"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "יובאו: %s."
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "לא קיימים באתר הזה, דולגו: %s."
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "קטגוריות או תגיות שאינן קיימות באתר הזה והושמטו מהתנאים: %s."
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "ערוץ %d אינו קיים במופע ה-Postiz שלך. יש לעבור על הפרופילים כדי להסיר אותו."
+msgstr[1] "%d ערוצים אינם קיימים במופע ה-Postiz שלך. יש לעבור על הפרופילים כדי להסיר אותם."
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "פרופילי פרסום"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "העתקת הפרופילים לאתר אחר: ערוצים, הודעות, תזמון ותנאים. החיבור ל-Postiz אינו כלול."
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "ייצוא פרופילים"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "ייבוא פרופילים…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "לייבא את הפרופילים?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "״%1$s״ מחליף את הפרופילים של: %2$s."
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "סוגי תוכן אחרים שומרים על הפרופיל שלהם. פוסטים שכבר שותפו לא ישתנו."
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "ייבוא"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "התראות"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "נשמר."
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "לשלוח לי אימייל כשהשיתוף נכשל"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "סיכום אל %s, לכל היותר פעם בשעה, רק עבור כשלים שלא הצליחו בניסיון חוזר. מנהלי האתר רואים גם הודעה בלוח הבקרה."
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "נתוני התוסף"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "מחיקת כל נתוני התוסף כשהתוסף נמחק"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "מסיר את ההגדרות, את היומן, את רישום מה שנשלח ואת האפשרויות של כל פוסט. שום דבר לא נמחק ב-Postiz."
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "נכפה על ידי SOCIALRELAYCVI_DELETE_DATA בקובץ wp-config.php."
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "קריאה אחרונה %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "לא התקבלה אף פעם"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "קריאה ללא פרסומים (בדיקה מ-Postiz?)."
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "פרסום %d שלא נשלח מהאתר הזה."
+msgstr[1] "%d פרסומים שלא נשלחו מהאתר הזה."
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "ה-webhook של Postiz"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "Postiz קורא לכתובת הזו ברגע שפרסום יוצא, והסטטוס בוורדפרס מתעדכן מיד. בלעדיה, התוסף בודק מול Postiz כל 15 דקות."
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "האתר הזה (%s) אינו נגיש מהאינטרנט, ולכן Postiz יכול לקרוא לו רק אם שניהם פועלים על אותו מחשב או באותה רשת. הסטטוסים עדיין מתעדכנים כל 15 דקות."
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "לא התקבלה קריאה כבר כמה ימים. אם פורסם תוכן בינתיים, יש לוודא שה-webhook עדיין קיים ב-Postiz עם הכתובת הזו."
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "כתובת ה-webhook"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "הועתק"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "העתקה"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "נוצרה כתובת webhook חדשה. יש לעדכן אותה ב-Postiz: הכתובת הישנה כבר לא פועלת."
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "הגדרה ב-Postiz"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "ב-Postiz, יש לפתוח את Settings → Webhooks ולהוסיף webhook."
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "יש לתת לו שם (לדוגמה ״WordPress״), להדביק את הכתובת שלמעלה ולבחור את כל הערוצים, או את אלה שבשימוש באתר זה."
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "יש לשמור וללחוץ על ״Send test״: הקריאה תופיע למטה תוך כמה שניות."
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "הכתובת עונה. Postiz יוכל להשתמש בה אם הוא מסוגל להגיע לאתר הזה."
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "הכתובת מחזירה ״לא נמצא״ (404). ייתכן שה-REST API כבוי או שכתובותיו שוכתבו: יש לבדוק את הגדרות מבנה הקישורים וכל תוסף שמגביל את ה-REST API."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "הכתובת חסומה (%d). תוסף אבטחה, Cloudflare או חומת אש עוצרים קריאות ל-REST API: יש לאפשר את /wp-json/socialrelaycvi/v1/webhook/."
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "השרת הזה לא הצליח לקרוא לכתובת של עצמו. חברות אחסון רבות חוסמות זאת, כך שאין זה אומר ש-Postiz לא יצליח: כדי לוודא, אפשר להשתמש ב-״Send test״ ב-Postiz."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "תשובה לא צפויה (%d). אפשר לבדוק זאת עם ״Send test״ ב-Postiz."
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "בדיקת הכתובת"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "יצירת כתובת חדשה"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "יצירת כתובת חדשה"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "הכתובת הנוכחית תפסיק לפעול מיד, ויהיה צורך להדביק את הכתובת החדשה ב-Postiz. להמשיך?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "קריאות אחרונות"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "עדיין אין קריאות. הקריאה הראשונה תופיע כאן כש-Postiz יפרסם, או בלחיצה על ״Send test״."
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "נקרא ממשתנה הסביבה POSTIZ_API_KEY."
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "מוגדר בקובץ wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "לא מחובר"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "אין גישה ל-Postiz"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "מחובר · ערוץ %d"
+msgstr[1] "מחובר · %d ערוצים"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "מופע Postiz"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "הסטטוסים מתעדכנים מיד דרך ה-webhook של Postiz."
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "הסטטוסים מתעדכנים כל 15 דקות. כדי לקבל אותם מיד, יש להגדיר את ה-webhook (לשונית ״Webhook״)."
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "מחובר ל-Postiz. ערוץ %d זמין."
+msgstr[1] "מחובר ל-Postiz. %d ערוצים זמינים."
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "כתובת Postiz"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "ה-API שזוהה: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "הכתובת של Postiz באחסון העצמי שלך. עבור Postiz Cloud, יש להשתמש ב-https://api.postiz.com."
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "מפתח API"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "יש להדביק את מפתח ה-API"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "ב-Postiz: Settings → Developers → Public API. יש להשאיר ריק כדי לשמור על המפתח הנוכחי."
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "שמירה ובדיקת החיבור"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "השלב הבא: הגדרת פרופיל פרסום"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "תיעוד ה-API הציבורי של Postiz"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "שימוש בכתובת זו"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "מפתחים יכולים להשאיר את המפתח מחוץ למסד הנתונים באמצעות SOCIALRELAYCVI_POSTIZ_API_KEY בקובץ wp-config.php או משתנה הסביבה POSTIZ_API_KEY."
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "קטגוריות"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "נבחרה קטגוריה %d."
+msgstr[1] "נבחרו %d קטגוריות."
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "חיפוש קטגוריות"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "אין קטגוריות תואמות."
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "רק"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "לשתף רק פוסטים עם לפחות אחת מאלה. ריק: כל פוסט."
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "לעולם לא"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "לעולם לא לשתף פוסטים עם אחת מאלה, גם אם הם תואמים ל-״רק״."
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "בחירת הפוסטים שישותפו לפי הקטגוריות והתגיות שלהם (של אתר זה). כדי לשתף את כל הפוסטים, יש להשאיר הכול ריק."
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "תגיות"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "תבנית לערוץ זה (מגבלה: %d תווים)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "תבנית לערוץ זה"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "ריק = תבנית משותפת"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "ברירת מחדל"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "שיתוף %s בעת פרסומם"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "השיתוף מופעל אך לא סומן אף ערוץ, כך ששום דבר לא יישלח. יש לבחור למטה לפחות ערוץ אחד."
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "עדיין אין ערוצים ב-Postiz. יש להוסיף אותם ב-Postiz ולטעון מחדש את העמוד."
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "ערוץ %d של פרופיל זה כבר לא קיים ב-Postiz ומדולג."
+msgstr[1] "%d ערוצים של פרופיל זה כבר לא קיימים ב-Postiz ומדולגים."
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "תבנית ההודעה"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "לנתוני הפוסט יש להשתמש ב-״הוספת תגית״. מסננים כמו |limit:100, |words:30, |upper, |hashtag או |default:text נכתבים בתוך התגית. שורה עם --- פותחת חלק חדש בשרשור."
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "אופציונלי. ערוץ ללא תבנית משלו משתמש בתבנית המשותפת."
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "השהיה בדקות"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "עד 10 תמונות; כל רשת מקבלת כמה שהיא מאפשרת (X 4, LinkedIn 9, Instagram 10, Pinterest 1). בעורך אפשר לבחור תמונות אחרות לכל פוסט."
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "לאפשר לעורכים לשתף פוסט שוב לאחר עדכונו"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "תנאים"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "קישורים ותגיות"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "הוספת פרמטרי UTM ל-{url} (utm_source = הרשת, utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "אפשר להשתמש בתגיות, לדוגמה {slug}."
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "קיצור קישורים באמצעות Postiz"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "תיוג הפרסומים ב-Postiz לפי קטגוריות הפוסט"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "בדיקת הפרופיל הזה"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "יש לבחור פוסט כדי לראות את ההודעות שהפרופיל השמור היה שולח. שום דבר לא נשלח."
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "יש לשמור את הפרופיל כדי לבדוק את השינויים האחרונים."
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "יש להקליד כדי לחפש פוסט…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "לא נבחרו ערוצים."
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "יש לחבר קודם את Postiz (לשונית ״חיבור״)."
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "שיתוף פעיל"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "פרופיל אחד לכל סוג תוכן: יש להפעיל שיתוף, לבחור ערוצים, להתאים את ההודעה ולשמור. מעתה הפוסטים ישותפו בעת פרסומם."
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "שמירת הפרופילים"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "שינויים שלא נשמרו"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "הפרופילים נשמרו."
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "חיבור"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "מתקדם"

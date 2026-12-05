@@ -1,0 +1,1859 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr_TR\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-05T10:13:05+00:00\n"
+"POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: GlotPress/4.1.0\n"
+
+#. Plugin Name of the plugin
+#: color-vivo-social-publishing-for-postiz.php:3
+#: src/Admin/SettingsPage.php:44
+#: src/Admin/SettingsPage.php:89
+#: build/settings.js:21
+msgid "Color Vivo Social Publishing for Postiz"
+msgstr "Color Vivo Social Publishing for Postiz"
+
+#. Plugin URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:4
+msgid "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+msgstr "https://github.com/dcarrero/color-vivo-social-publishing-for-postiz"
+
+#. Description of the plugin
+#: color-vivo-social-publishing-for-postiz.php:5
+msgid "Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud)."
+msgstr "WordPress içeriğinizi kendi Postiz kurulumunuz (kendi barındırdığınız ya da Postiz Cloud) aracılığıyla sosyal ağlarda otomatik olarak yayınlayın ve zamanlayın."
+
+#. Author of the plugin
+#: color-vivo-social-publishing-for-postiz.php:9
+msgid "Color Vivo"
+msgstr "Color Vivo"
+
+#. Author URI of the plugin
+#: color-vivo-social-publishing-for-postiz.php:10
+msgid "https://colorvivo.com"
+msgstr "https://colorvivo.com"
+
+#: color-vivo-social-publishing-for-postiz.php:31
+msgid "Color Vivo Social Publishing for Postiz requires PHP 8.2 or higher."
+msgstr "Color Vivo Social Publishing for Postiz, PHP 8.2 ya da daha yeni bir sürüm gerektirir."
+
+#: color-vivo-social-publishing-for-postiz.php:43
+msgid "Color Vivo Social Publishing for Postiz is missing its dependencies. Run \"composer install\" or install a release build."
+msgstr "Color Vivo Social Publishing for Postiz eklentisinin bağımlılıkları eksik. “composer install” komutunu çalıştırın ya da yayınlanmış bir sürüm paketini kurun."
+
+#: src/Abilities/AbilitiesRegistration.php:55
+msgid "Social media"
+msgstr "Sosyal medya"
+
+#: src/Abilities/AbilitiesRegistration.php:56
+msgid "Publishing and scheduling content on social networks."
+msgstr "Sosyal ağlarda içerik yayınlama ve zamanlama."
+
+#: src/Abilities/AbilitiesRegistration.php:74
+msgid "WordPress post ID."
+msgstr "WordPress yazı kimliği."
+
+#: src/Abilities/AbilitiesRegistration.php:88
+msgid "Get Postiz connection status"
+msgstr "Postiz bağlantı durumunu al"
+
+#: src/Abilities/AbilitiesRegistration.php:89
+msgid "Returns whether the site is connected to Postiz, the instance URL, the detected API path and where the API key comes from. Never returns the key."
+msgstr "Sitenin Postiz'e bağlı olup olmadığını, kurulum adresini, algılanan API yolunu ve API anahtarının nereden geldiğini döndürür. Anahtarın kendisini asla döndürmez."
+
+#: src/Abilities/AbilitiesRegistration.php:108
+msgid "List social channels"
+msgstr "Sosyal kanalları listele"
+
+#: src/Abilities/AbilitiesRegistration.php:109
+msgid "Lists the social network channels connected in Postiz (id, name, network identifier, disabled)."
+msgstr "Postiz'de bağlı sosyal ağ kanallarını listeler (kimlik, ad, ağ tanımlayıcısı, devre dışı)."
+
+#: src/Abilities/AbilitiesRegistration.php:130
+msgid "Preview social posts"
+msgstr "Sosyal gönderileri ön izle"
+
+#: src/Abilities/AbilitiesRegistration.php:131
+msgid "Shows the message each channel would receive for a post (templates, UTM and limits applied) without sending anything."
+msgstr "Hiçbir şey göndermeden, bir yazı için her kanalın alacağı iletiyi (şablonlar, UTM ve sınırlar uygulanmış olarak) gösterir."
+
+#: src/Abilities/AbilitiesRegistration.php:141
+msgid "Share a post on social networks"
+msgstr "Bir yazıyı sosyal ağlarda paylaş"
+
+#: src/Abilities/AbilitiesRegistration.php:142
+msgid "Queues a published post to be sent to Postiz with its publishing profile. Use preview-post first to check the messages."
+msgstr "Yayınlanmış bir yazıyı, yayın profiliyle Postiz'e gönderilmek üzere sıraya alır. İletileri denetlemek için önce preview-post yeteneğini kullanın."
+
+#: src/Abilities/AbilitiesRegistration.php:151
+msgid "Send even if the same content was already sent."
+msgstr "Aynı içerik daha önce gönderilmiş olsa bile gönder."
+
+#: src/Abilities/AbilitiesRegistration.php:171
+msgid "Get social sharing status of a post"
+msgstr "Bir yazının sosyal paylaşım durumunu al"
+
+#: src/Abilities/AbilitiesRegistration.php:172
+msgid "Lists what was sent to Postiz for a post: channel, status (queued, published, error, draft, cancelled), publish date, published URL and error."
+msgstr "Bir yazı için Postiz'e gönderilenleri listeler: kanal, durum (sırada, yayınlandı, hata, taslak, iptal edildi), yayın tarihi, yayınlanan adres ve hata."
+
+#: src/Abilities/AbilitiesRegistration.php:182
+msgid "Cancel pending social posts"
+msgstr "Bekleyen sosyal gönderileri iptal et"
+
+#: src/Abilities/AbilitiesRegistration.php:183
+msgid "Deletes in Postiz the drafts and future scheduled posts of a WordPress post. Posts already published on the networks are not touched."
+msgstr "Bir WordPress yazısının Postiz'deki taslaklarını ve ileri tarihe zamanlanmış gönderilerini siler. Ağlarda daha önce yayınlanmış gönderilere dokunulmaz."
+
+#: src/Abilities/AbilitiesRegistration.php:270
+#: src/Rest/ConnectionController.php:267
+msgid "This post was just sent. Wait a minute before sharing it again."
+msgstr "Bu yazı az önce gönderildi. Yeniden paylaşmadan önce bir dakika bekleyin."
+
+#: src/Abilities/AbilitiesRegistration.php:366
+#: src/Rest/ConnectionController.php:241
+#: src/Rest/ConnectionController.php:258
+#: src/Rest/ConnectionController.php:317
+msgid "Post not found."
+msgstr "Yazı bulunamadı."
+
+#: src/Admin/AdminApp.php:63
+msgid "The admin screens are missing. Run \"npm ci && npm run build\" or install a release build."
+msgstr "Yönetim ekranları eksik. “npm ci && npm run build” komutunu çalıştırın ya da yayınlanmış bir sürüm paketini kurun."
+
+#: src/Admin/AdminApp.php:66
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: src/Admin/ClassicMetabox.php:58
+#: src/Admin/DashboardWidget.php:43
+msgid "Social networks (Postiz)"
+msgstr "Sosyal ağlar (Postiz)"
+
+#: src/Admin/ClassicMetabox.php:82
+msgid "Share when publishing"
+msgstr "Yayınlarken paylaş"
+
+#: src/Admin/ClassicMetabox.php:84
+#: build/editor-panel.js:20
+#: build/settings.js:18
+msgid "Channels"
+msgstr "Kanallar"
+
+#: src/Admin/ClassicMetabox.php:96
+#: src/Admin/ClassicMetabox.php:118
+msgid "As in the profile"
+msgstr "Profildeki gibi"
+
+#: src/Admin/ClassicMetabox.php:97
+#: build/editor-panel.js:3
+msgid "Right away"
+msgstr "Hemen"
+
+#: src/Admin/ClassicMetabox.php:98
+msgid "Schedule"
+msgstr "Zamanla"
+
+#: src/Admin/ClassicMetabox.php:99
+#: build/editor-panel.js:3
+#: build/settings.js:1
+msgid "Next free time in Postiz"
+msgstr "Postiz'deki sonraki boş zaman"
+
+#: src/Admin/ClassicMetabox.php:100
+#: src/Admin/StatusLabels.php:27
+#: build/editor-panel.js:3
+#: build/editor-panel.js:15
+msgid "Draft in Postiz"
+msgstr "Postiz'de taslak"
+
+#: src/Admin/ClassicMetabox.php:104
+#: build/editor-panel.js:18
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "When"
+msgstr "Ne zaman"
+
+#: src/Admin/ClassicMetabox.php:110
+msgid "Date and time"
+msgstr "Tarih ve saat"
+
+#: src/Admin/ClassicMetabox.php:112
+msgid "The date is used with \"Schedule\". Empty: the profile delay after publishing."
+msgstr "Tarih, “Zamanla” seçeneğiyle kullanılır. Boş: yayınlandıktan sonra profildeki gecikme uygulanır."
+
+#: src/Admin/ClassicMetabox.php:119
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "No images"
+msgstr "Görsel yok"
+
+#. translators: %d: number of images.
+#: src/Admin/ClassicMetabox.php:123
+#, php-format
+msgid "%d image chosen in the block editor"
+msgid_plural "%d images chosen in the block editor"
+msgstr[0] "Blok düzenleyicide %d görsel seçildi"
+msgstr[1] "Blok düzenleyicide %d görsel seçildi"
+
+#: src/Admin/ClassicMetabox.php:127
+#: build/editor-panel.js:6
+#: build/editor-panel.js:20
+#: build/settings.js:19
+msgid "Images"
+msgstr "Görseller"
+
+#: src/Admin/ClassicMetabox.php:135
+msgid "Text for all networks"
+msgstr "Tüm ağlar için metin"
+
+#: src/Admin/ClassicMetabox.php:136
+msgid "Empty = profile template"
+msgstr "Boş = profil şablonu"
+
+#: src/Admin/ClassicMetabox.php:139
+#: build/editor-panel.js:20
+msgid "Share again on the next update"
+msgstr "Sonraki güncellemede yeniden paylaş"
+
+#: src/Admin/ClassicMetabox.php:216
+#: build/editor-panel.js:20
+msgid "Status"
+msgstr "Durum"
+
+#: src/Admin/ClassicMetabox.php:229
+#: build/editor-panel.js:15
+#: build/settings.js:9
+msgid "View post"
+msgstr "Yazıyı görüntüle"
+
+#: src/Admin/DashboardWidget.php:58
+msgid "Published (7 days)"
+msgstr "Yayınlanan (7 gün)"
+
+#: src/Admin/DashboardWidget.php:59
+#: src/Admin/StatusLabels.php:24
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Queued"
+msgstr "Sırada"
+
+#: src/Admin/DashboardWidget.php:60
+msgid "Errors"
+msgstr "Hatalar"
+
+#: src/Admin/DashboardWidget.php:73
+msgid "Latest errors"
+msgstr "Son hatalar"
+
+#: src/Admin/DashboardWidget.php:85
+msgctxt "heading of the upcoming scheduled social posts"
+msgid "Next"
+msgstr "Yaklaşan"
+
+#: src/Admin/DashboardWidget.php:87
+msgid "Nothing scheduled."
+msgstr "Zamanlanmış bir şey yok."
+
+#: src/Admin/DashboardWidget.php:101
+#: src/Admin/ErrorAlerts.php:121
+#: src/Admin/LogPage.php:49
+#: src/Admin/LogPage.php:50
+#: src/Admin/LogPage.php:92
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Log"
+msgstr "Kayıtlar"
+
+#: src/Admin/DashboardWidget.php:102
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:79
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: src/Admin/DashboardWidget.php:104
+msgid "Open Postiz"
+msgstr "Postiz'i aç"
+
+#: src/Admin/DashboardWidget.php:118
+#: src/Admin/ErrorAlerts.php:224
+#: src/Admin/ErrorAlerts.php:257
+#: build/log.js:1
+#: build/settings.js:9
+#: build/settings.js:21
+msgid "(no title)"
+msgstr "(başlıksız)"
+
+#: src/Admin/ErrorAlerts.php:104
+msgid "Social Publishing: some shares failed in Postiz."
+msgstr "Social Publishing: Postiz'de bazı paylaşımlar başarısız oldu."
+
+#. translators: %d: number of posts.
+#: src/Admin/ErrorAlerts.php:114
+#, php-format
+msgid "And %d more post."
+msgid_plural "And %d more posts."
+msgstr[0] "Ve %d yazı daha."
+msgstr[1] "Ve %d yazı daha."
+
+#: src/Admin/ErrorAlerts.php:120
+msgid "Posts with errors"
+msgstr "Hatalı yazılar"
+
+#: src/Admin/ErrorAlerts.php:122
+msgid "Hide until new errors"
+msgstr "Yeni hatalara kadar gizle"
+
+#: src/Admin/ErrorAlerts.php:135
+msgid "Sorry, you are not allowed to do that."
+msgstr "Ne yazık ki, bunu yapma izniniz yok."
+
+#. translators: %s: site name.
+#: src/Admin/ErrorAlerts.php:176
+#, php-format
+msgid "[%s] Some social media shares failed"
+msgstr "[%s] Bazı sosyal medya paylaşımları başarısız oldu"
+
+#: src/Admin/ErrorAlerts.php:180
+msgid "These shares to Postiz failed and were not retried with success:"
+msgstr "Postiz'e yapılan şu paylaşımlar başarısız oldu ve yeniden denemeleri de başarılı olmadı:"
+
+#. translators: %s: URL of the posts list filtered by errors.
+#: src/Admin/ErrorAlerts.php:183
+#, php-format
+msgid "Posts with errors: %s"
+msgstr "Hatalı yazılar: %s"
+
+#: src/Admin/ErrorAlerts.php:184
+msgid "You get this email because failure emails are on in Social Publishing → Settings → Advanced."
+msgstr "Bu e-postayı, Social Publishing → Ayarlar → Gelişmiş bölümünde hata e-postaları açık olduğu için alıyorsunuz."
+
+#: src/Admin/ErrorAlerts.php:220
+#: src/Admin/ErrorAlerts.php:258
+#: src/Admin/StatusLabels.php:26
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Error"
+msgstr "Hata"
+
+#: src/Admin/PostsColumn.php:99
+#: build/editor-panel.js:3
+#: build/editor-panel.js:20
+msgid "Social networks"
+msgstr "Sosyal ağlar"
+
+#: src/Admin/PostsColumn.php:150
+msgid "Sharing off"
+msgstr "Paylaşım kapalı"
+
+#: src/Admin/PostsColumn.php:196
+msgid "All social statuses"
+msgstr "Tüm sosyal durumlar"
+
+#: src/Admin/PostsColumn.php:197
+msgid "Social: with errors"
+msgstr "Sosyal: hatalı"
+
+#: src/Admin/PostsColumn.php:198
+msgid "Social: queued or draft"
+msgstr "Sosyal: sırada ya da taslak"
+
+#: src/Admin/PostsColumn.php:201
+msgid "Filter by social network status"
+msgstr "Sosyal ağ durumuna göre süz"
+
+#: src/Admin/Privacy.php:36
+msgid "Color Vivo Social Publishing for Postiz does not collect data from your visitors. It only acts when you publish content."
+msgstr "Color Vivo Social Publishing for Postiz ziyaretçilerinizden veri toplamaz. Yalnızca siz içerik yayınladığınızda devreye girer."
+
+#: src/Admin/Privacy.php:37
+msgid "When we publish a post, the message we wrote for social networks, the link to the post and its featured image address are sent to our Postiz instance, which publishes them on the social networks we connected. Postiz then makes that content public on those networks."
+msgstr "Bir yazı yayınladığımızda, sosyal ağlar için yazdığımız ileti, yazının bağlantısı ve öne çıkarılmış görselinin adresi Postiz kurulumumuza gönderilir; Postiz de bunları bağladığımız sosyal ağlarda yayınlar. Böylece bu içerik o ağlarda herkese açık hâle gelir."
+
+#: src/Admin/Privacy.php:38
+msgid "If we use Postiz Cloud, that information is processed by Postiz according to its privacy policy: https://postiz.com/privacy"
+msgstr "Postiz Cloud kullanıyorsak bu bilgiler Postiz tarafından kendi gizlilik ilkesine göre işlenir: https://postiz.com/privacy"
+
+#: src/Admin/Privacy.php:39
+msgid "When we ask for a suggested message, the text of the post is sent to the AI provider we set up in WordPress, under its own terms. It contains no visitor data."
+msgstr "Önerilen bir ileti istediğimizde, yazının metni WordPress'te ayarladığımız yapay zekâ sağlayıcısına, sağlayıcının kendi koşulları çerçevesinde gönderilir. Bu metin hiçbir ziyaretçi verisi içermez."
+
+#: src/Admin/SettingsPage.php:45
+#: build/editor-panel.js:20
+msgid "Social Publishing"
+msgstr "Social Publishing"
+
+#: src/Admin/StatusLabels.php:25
+#: build/editor-panel.js:15
+msgid "Published"
+msgstr "Yayınlandı"
+
+#: src/Admin/StatusLabels.php:28
+#: build/editor-panel.js:15
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+#: src/Connector/ConnectorRegistration.php:57
+msgid "Publish to social networks through your Postiz instance (self-hosted or Postiz Cloud). Set the instance URL in Social Publishing → Settings."
+msgstr "Postiz kurulumunuz (kendi barındırdığınız ya da Postiz Cloud) aracılığıyla sosyal ağlarda yayınlayın. Kurulum adresini Social Publishing → Ayarlar bölümünden girin."
+
+#: src/Postiz/ChannelRepository.php:79
+#: src/Rest/ConnectionController.php:293
+#: src/Sharing/ShareService.php:283
+msgid "Postiz is not configured yet."
+msgstr "Postiz henüz yapılandırılmadı."
+
+#: src/Postiz/Client.php:80
+msgid "Postiz took too long to answer and may have created the post anyway. Check Postiz before sharing again."
+msgstr "Postiz'in yanıtı çok uzun sürdü; gönderiyi yine de oluşturmuş olabilir. Yeniden paylaşmadan önce Postiz'i denetleyin."
+
+#: src/Postiz/Client.php:238
+msgid "401 · The API key is not valid for this Postiz instance."
+msgstr "401 · API anahtarı bu Postiz kurulumu için geçerli değil."
+
+#: src/Postiz/Client.php:239
+msgid "403 · The API key cannot access this resource."
+msgstr "403 · API anahtarı bu kaynağa erişemiyor."
+
+#: src/Postiz/Client.php:240
+msgid "404 · Endpoint not found. Check the Postiz URL."
+msgstr "404 · Uç nokta bulunamadı. Postiz adresini denetleyin."
+
+#: src/Postiz/Client.php:241
+msgid "413 · Request too large."
+msgstr "413 · İstek çok büyük."
+
+#: src/Postiz/Client.php:242
+msgid "429 · Postiz API rate limit reached."
+msgstr "429 · Postiz API istek sınırına ulaşıldı."
+
+#. translators: %d: HTTP status code.
+#: src/Postiz/Client.php:244
+#, php-format
+msgid "%d · Unexpected response from Postiz."
+msgstr "%d · Postiz'den beklenmeyen yanıt."
+
+#: src/Postiz/ProviderRules.php:129
+msgid "Who can reply"
+msgstr "Kimler yanıtlayabilir"
+
+#: src/Postiz/ProviderRules.php:131
+msgid "Everyone"
+msgstr "Herkes"
+
+#: src/Postiz/ProviderRules.php:132
+msgid "Accounts you follow"
+msgstr "Takip ettiğiniz hesaplar"
+
+#: src/Postiz/ProviderRules.php:133
+msgid "Mentioned accounts"
+msgstr "Bahsedilen hesaplar"
+
+#: src/Postiz/ProviderRules.php:134
+msgid "Subscribers"
+msgstr "Aboneler"
+
+#: src/Postiz/ProviderRules.php:135
+msgid "Verified accounts"
+msgstr "Doğrulanmış hesaplar"
+
+#: src/Postiz/ProviderRules.php:140
+msgid "Community URL (optional)"
+msgstr "Topluluk adresi (isteğe bağlı)"
+
+#: src/Postiz/ProviderRules.php:146
+msgid "Show several images as a carousel"
+msgstr "Birden çok görseli karusel olarak göster"
+
+#: src/Postiz/ProviderRules.php:152
+msgid "Publish as"
+msgstr "Şu biçimde yayınla"
+
+#: src/Postiz/ProviderRules.php:154
+msgctxt "Instagram publication type"
+msgid "Post"
+msgstr "Gönderi"
+
+#: src/Postiz/ProviderRules.php:155
+msgctxt "Instagram publication type"
+msgid "Story"
+msgstr "Hikâye"
+
+#: src/Postiz/ProviderRules.php:162
+msgid "Board ID"
+msgstr "Pano kimliği"
+
+#: src/Postiz/ProviderRules.php:169
+msgid "Post type"
+msgstr "Yazı türü"
+
+#: src/Postiz/ProviderRules.php:170
+msgctxt "Google Business publication type"
+msgid "Update"
+msgstr "Güncelleme"
+
+#: src/Postiz/ProviderRules.php:174
+msgid "Button"
+msgstr "Düğme"
+
+#: src/Postiz/ProviderRules.php:176
+#: build/editor-panel.js:4
+#: build/editor-panel.js:6
+msgid "None"
+msgstr "Yok"
+
+#: src/Postiz/ProviderRules.php:177
+msgid "Learn more"
+msgstr "Ayrıntılı bilgi alın"
+
+#: src/Postiz/ProviderRules.php:178
+msgid "Book"
+msgstr "Rezervasyon yap"
+
+#: src/Postiz/ProviderRules.php:179
+msgid "Order"
+msgstr "Sipariş ver"
+
+#: src/Postiz/ProviderRules.php:180
+msgid "Shop"
+msgstr "Alışveriş yap"
+
+#: src/Postiz/ProviderRules.php:181
+msgid "Sign up"
+msgstr "Kaydol"
+
+#: src/Queue/Queue.php:179
+msgid "Every 15 minutes"
+msgstr "15 dakikada bir"
+
+#: src/Rest/AdminController.php:262
+msgid "Use an https:// address: the API key must not travel unencrypted."
+msgstr "https:// ile başlayan bir adres kullanın: API anahtarı şifrelenmeden iletilmemelidir."
+
+#: src/Rest/AdminController.php:270
+msgid "The Postiz address changed: type the API key again so it is not sent to a different server."
+msgstr "Postiz adresi değişti: başka bir sunucuya gönderilmemesi için API anahtarını yeniden yazın."
+
+#. translators: %s: Postiz host name.
+#: src/Rest/AdminController.php:279
+#, php-format
+msgid "The API key from the server configuration will be sent to %s. Use this address only if that Postiz instance is yours."
+msgstr "Sunucu yapılandırmasındaki API anahtarı şu adrese gönderilecek: %s. Bu adresi yalnızca o Postiz kurulumu size aitse kullanın."
+
+#: src/Rest/AdminController.php:375
+#: build/settings.js:5
+msgid "This file is not an export of Social Publishing profiles."
+msgstr "Bu dosya, Social Publishing profillerinin dışa aktarımı değil."
+
+#: src/Rest/ConnectionController.php:115
+msgid "Only these channel ids (retry). Empty: every channel of the post."
+msgstr "Yalnızca bu kanal kimlikleri (yeniden deneme). Boş: yazının tüm kanalları."
+
+#: src/Rest/ConnectionController.php:153
+msgid "Channel id to write for; empty for a text for all networks."
+msgstr "Metnin yazılacağı kanal kimliği; tüm ağlar için tek metin istiyorsanız boş bırakın."
+
+#: src/Rest/ConnectionController.php:321
+msgid "You have asked for many suggestions in the last hour. Try again later."
+msgstr "Son bir saatte çok fazla öneri istediniz. Daha sonra yeniden deneyin."
+
+#: src/Settings/ConnectionTester.php:39
+msgid "Enter the URL of your Postiz instance."
+msgstr "Postiz kurulumunuzun adresini girin."
+
+#: src/Settings/ConnectionTester.php:43
+msgid "Enter your Postiz API key (Postiz → Settings → Developers → Public API)."
+msgstr "Postiz API anahtarınızı girin (Postiz → Settings → Developers → Public API)."
+
+#: src/Settings/ConnectionTester.php:56
+msgid "Connection to Postiz OK."
+msgstr "Postiz bağlantısı sorunsuz."
+
+#. translators: 1: host name, 2: technical error.
+#: src/Settings/ConnectionTester.php:73
+#, php-format
+msgid "Could not reach %1$s. Check the URL, DNS and firewall. (%2$s)"
+msgstr "Şu adrese ulaşılamadı: %1$s. Adresi, DNS'i ve güvenlik duvarını denetleyin. (%2$s)"
+
+#: src/Settings/ConnectionTester.php:88
+msgid "The Postiz URL is not valid."
+msgstr "Postiz adresi geçerli değil."
+
+#: src/Sharing/AiSuggester.php:76
+msgid "No AI provider is set up. Add one in Settings → Connectors."
+msgstr "Ayarlanmış bir yapay zekâ sağlayıcısı yok. Ayarlar → Bağlayıcılar bölümünden bir tane ekleyin."
+
+#: src/Sharing/ShareRepository.php:234
+msgid "Postiz never reported this post as published. Check it in Postiz."
+msgstr "Postiz bu gönderinin yayınlandığını hiç bildirmedi. Postiz'de denetleyin."
+
+#: src/Sharing/ShareService.php:109
+msgid "The post does not match the profile conditions; not shared."
+msgstr "Yazı profil koşullarıyla eşleşmiyor; paylaşılmadı."
+
+#: src/Sharing/ShareService.php:115
+msgid "Postiz is not configured; nothing was sent."
+msgstr "Postiz yapılandırılmamış; hiçbir şey gönderilmedi."
+
+#: src/Sharing/ShareService.php:151
+msgid "Same content was already sent; skipped to avoid a duplicate."
+msgstr "Aynı içerik zaten gönderildi; yinelenmemesi için atlandı."
+
+#: src/Sharing/ShareService.php:161
+msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
+msgstr "Postiz API'sinin saatlik sınırı dolmak üzere; 10 dakika sonra gönderilecek."
+
+#: src/Sharing/ShareService.php:175
+msgid "This network needs an image and the post has none; skipped."
+msgstr "Bu ağ görsel gerektiriyor ve yazıda görsel yok; atlandı."
+
+#. translators: %s: post type name.
+#: src/Sharing/ShareService.php:288
+#, php-format
+msgid "Sharing is turned off in the publishing profile for \"%s\"."
+msgstr "“%s” için yayın profilinde paylaşım kapalı."
+
+#: src/Sharing/ShareService.php:292
+msgid "Sharing is turned off for this post."
+msgstr "Bu yazı için paylaşım kapalı."
+
+#: src/Sharing/ShareService.php:296
+msgid "The post is not published yet."
+msgstr "Yazı henüz yayınlanmadı."
+
+#: src/Sharing/ShareService.php:300
+msgid "The post is password protected; its text is not shared."
+msgstr "Yazı parola korumalı; metni paylaşılmaz."
+
+#: src/Sharing/ShareService.php:387
+msgid "Channel no longer exists in Postiz; skipped."
+msgstr "Kanal artık Postiz'de yok; atlandı."
+
+#: src/Sharing/ShareService.php:396
+msgid "Channel is disabled in Postiz; skipped."
+msgstr "Kanal Postiz'de devre dışı; atlandı."
+
+#. translators: %s: list of missing settings.
+#: src/Sharing/ShareService.php:414
+#, php-format
+msgid "Missing network settings (%s); skipped."
+msgstr "Ağ ayarları eksik (%s); atlandı."
+
+#: src/Sharing/ShareService.php:514
+msgid "Pending posts cancelled in Postiz."
+msgstr "Postiz'deki bekleyen gönderiler iptal edildi."
+
+#: src/Sharing/ShareService.php:562
+msgid "The post is no longer published; nothing was sent."
+msgstr "Yazı artık yayında değil; hiçbir şey gönderilmedi."
+
+#: src/Sharing/ShareService.php:595
+msgid "Postiz accepted the request but did not return the post; check it in Postiz."
+msgstr "Postiz isteği kabul etti ama gönderiyi geri döndürmedi; Postiz'de denetleyin."
+
+#. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
+#: src/Sharing/ShareService.php:611
+#, php-format
+msgid "Sent to Postiz: %1$d channel, %2$s."
+msgid_plural "Sent to Postiz: %1$d channels, %2$s."
+msgstr[0] "Postiz'e gönderildi: %1$d kanal, %2$s."
+msgstr[1] "Postiz'e gönderildi: %1$d kanal, %2$s."
+
+#: src/Sharing/ShareService.php:614
+msgid "scheduled"
+msgstr "zamanlanmış olarak"
+
+#: src/Sharing/ShareService.php:615
+msgid "as a draft"
+msgstr "taslak olarak"
+
+#: src/Sharing/ShareService.php:616
+msgid "to publish now"
+msgstr "hemen yayınlanmak üzere"
+
+#. translators: 1: error message, 2: attempt number, 3: max attempts.
+#: src/Sharing/ShareService.php:679
+#, php-format
+msgid "%1$s Retrying (%2$d of %3$d)."
+msgstr "%1$s Yeniden deneniyor (%2$d/%3$d)."
+
+#: src/Sharing/ShareService.php:938
+msgid "Unexpected upload response."
+msgstr "Beklenmeyen yükleme yanıtı."
+
+#. translators: %s: error message.
+#: src/Sharing/ShareService.php:942
+#, php-format
+msgid "Postiz could not fetch an image (%s). Sent without it."
+msgstr "Postiz bir görseli alamadı (%s). Görsel olmadan gönderildi."
+
+#: src/Sync/StatusSync.php:139
+msgid "No longer in Postiz."
+msgstr "Artık Postiz'de yok."
+
+#: src/Sync/StatusSync.php:178
+msgid "Published on the network."
+msgstr "Ağda yayınlandı."
+
+#: src/Sync/StatusSync.php:180
+msgid "Postiz reports an error for this post."
+msgstr "Postiz bu gönderi için bir hata bildiriyor."
+
+#. translators: %s: date and time.
+#: build/editor-panel.js:2
+#, js-format
+msgid "Scheduled for %s"
+msgstr "Zamanlandı: %s"
+
+#. translators: %d: minutes of delay.
+#: build/editor-panel.js:3
+#, js-format
+msgid "Scheduled %d minutes after publishing"
+msgstr "Yayınlandıktan %d dakika sonraya zamanlandı"
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared: its categories or tags do not match the profile conditions."
+msgstr "Bu yazı paylaşılmayacak: kategorileri ya da etiketleri profil koşullarıyla eşleşmiyor."
+
+#: build/editor-panel.js:3
+msgid "This post will not be shared."
+msgstr "Bu yazı paylaşılmayacak."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:4
+#, js-format
+msgid "Will be sent to Postiz for %d channel:"
+msgid_plural "Will be sent to Postiz for %d channels:"
+msgstr[0] "%d kanal için Postiz'e gönderilecek:"
+msgstr[1] "%d kanal için Postiz'e gönderilecek:"
+
+#: build/editor-panel.js:4
+msgid "No channels in Postiz yet."
+msgstr "Postiz'de henüz kanal yok."
+
+#: build/editor-panel.js:4
+msgid "Chosen for this post"
+msgstr "Bu yazı için seçilenler"
+
+#: build/editor-panel.js:4
+msgid "From the publishing profile"
+msgstr "Yayın profilinden"
+
+#: build/editor-panel.js:4
+msgctxt "select all channels"
+msgid "All"
+msgstr "Tümü"
+
+#: build/editor-panel.js:4
+msgid "Disconnected in Postiz"
+msgstr "Postiz'de bağlantısı kesik"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:5
+#, js-format
+msgid "%d selected channel no longer exists in Postiz and will be skipped."
+msgid_plural "%d selected channels no longer exist in Postiz and will be skipped."
+msgstr[0] "Seçili %d kanal artık Postiz'de yok ve atlanacak."
+msgstr[1] "Seçili %d kanal artık Postiz'de yok ve atlanacak."
+
+#: build/editor-panel.js:5
+#: build/settings.js:19
+msgid "Remove them"
+msgstr "Kaldır"
+
+#: build/editor-panel.js:5
+msgid "Review the profile"
+msgstr "Profili gözden geçir"
+
+#: build/editor-panel.js:5
+msgid "Use the profile channels"
+msgstr "Profilin kanallarını kullan"
+
+#. translators: %s: image setting of the profile.
+#: build/editor-panel.js:6
+#, js-format
+msgid "Profile setting: %s."
+msgstr "Profil ayarı: %s."
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image and images in the post"
+msgstr "Öne çıkarılmış görsel ve yazıdaki görseller"
+
+#: build/editor-panel.js:6
+#: build/settings.js:1
+msgid "Featured image"
+msgstr "Öne çıkarılmış görsel"
+
+#: build/editor-panel.js:6
+msgid "Shared without images. Networks that need one (Instagram, Pinterest…) are skipped."
+msgstr "Görselsiz paylaşılır. Görsel gerektiren ağlar (Instagram, Pinterest…) atlanır."
+
+#: build/editor-panel.js:6
+msgid "Only these images, in this order."
+msgstr "Yalnızca bu görseller, bu sırayla."
+
+#: build/editor-panel.js:6
+msgid "Pick the images for this post in the media library."
+msgstr "Bu yazının görsellerini ortam kitaplığından seçin."
+
+#: build/editor-panel.js:6
+msgid "This post has no images for the profile setting yet."
+msgstr "Bu yazıda profil ayarına uyan bir görsel henüz yok."
+
+#: build/editor-panel.js:6
+msgid "Profile"
+msgstr "Profil"
+
+#: build/editor-panel.js:6
+msgid "Choose"
+msgstr "Seç"
+
+#: build/editor-panel.js:6
+msgid "Remove image"
+msgstr "Görseli kaldır"
+
+#: build/editor-panel.js:6
+msgid "Edit selection"
+msgstr "Seçimi düzenle"
+
+#: build/editor-panel.js:6
+msgid "Select images"
+msgstr "Görselleri seç"
+
+#. translators: 1: network name, 2: number of images.
+#: build/editor-panel.js:7
+#, js-format
+msgid "%1$s gets the first %2$d."
+msgstr "%1$s ilk %2$d görseli alır."
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "customized"
+msgstr "özelleştirildi"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Insert tag"
+msgstr "Değişken ekle"
+
+#: build/editor-panel.js:7
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Post"
+msgstr "Yazı"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Title"
+msgstr "Başlık"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Excerpt, up to 180 characters"
+msgstr "Özet, en fazla 180 karakter"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "First 40 words of the content"
+msgstr "İçeriğin ilk 40 sözcüğü"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Link to the post"
+msgstr "Yazının bağlantısı"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Short link"
+msgstr "Kısa bağlantı"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Author"
+msgstr "Yazar"
+
+#: build/editor-panel.js:7
+#: build/editor-panel.js:18
+#: build/log.js:1
+#: build/settings.js:15
+msgid "Date"
+msgstr "Tarih"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Minutes to read"
+msgstr "Okuma süresi (dakika)"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories and tags"
+msgstr "Kategoriler ve etiketler"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Main category (Yoast or Rank Math) or the first one"
+msgstr "Ana kategori (Yoast ya da Rank Math) veya ilk kategori"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "All categories"
+msgstr "Tüm kategoriler"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Tags as #hashtags"
+msgstr "#hashtag olarak etiketler"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Categories as #hashtags"
+msgstr "#hashtag olarak kategoriler"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site and SEO"
+msgstr "Site ve SEO"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Site name"
+msgstr "Site adı"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "SEO title, or the title"
+msgstr "SEO başlığı ya da başlık"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Meta description, or the excerpt"
+msgstr "Meta açıklaması ya da özet"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "Threads"
+msgstr "Zincirler"
+
+#: build/editor-panel.js:7
+#: build/settings.js:15
+msgid "New part of the thread"
+msgstr "Zincirin yeni parçası"
+
+#: build/editor-panel.js:7
+msgid "Suggest with AI"
+msgstr "Yapay zekâyla öner"
+
+#: build/editor-panel.js:7
+msgid "Undo"
+msgstr "Geri al"
+
+#: build/editor-panel.js:7
+msgid "Use profile text"
+msgstr "Profil metnini kullan"
+
+#: build/editor-panel.js:7
+msgid "AI uses the saved post and your provider in Settings → Connectors. Review the text before publishing."
+msgstr "Yapay zekâ, kaydedilmiş yazıyı ve Ayarlar → Bağlayıcılar bölümündeki sağlayıcınızı kullanır. Yayınlamadan önce metni gözden geçirin."
+
+#: build/editor-panel.js:7
+msgid "own text"
+msgstr "kendi metni"
+
+#: build/editor-panel.js:7
+msgctxt "message tab for all networks"
+msgid "All"
+msgstr "Tümü"
+
+#: build/editor-panel.js:7
+msgid "Text for all channels"
+msgstr "Tüm kanallar için metin"
+
+#: build/editor-panel.js:7
+msgid "Leave it empty to use the profile template (in grey). A dot on a channel tab means it has its own text."
+msgstr "Profil şablonunu (gri renkte) kullanmak için boş bırakın. Kanal sekmesindeki nokta, o kanalın kendi metni olduğunu gösterir."
+
+#. translators: %d: character limit of the network.
+#: build/editor-panel.js:8
+#, js-format
+msgid "Empty: uses the text for all channels. Limit: %d characters; check the count in Preview."
+msgstr "Boş: tüm kanallar için olan metni kullanır. Sınır: %d karakter; sayıyı Ön izleme bölümünde denetleyin."
+
+#: build/editor-panel.js:8
+msgid "Empty: uses the text for all channels."
+msgstr "Boş: tüm kanallar için olan metni kullanır."
+
+#: build/editor-panel.js:8
+#: build/settings.js:19
+msgid "characters"
+msgstr "karakter"
+
+#. translators: %d: number of parts in a thread.
+#: build/editor-panel.js:9
+#: build/settings.js:20
+#, js-format
+msgid "Thread of %d part."
+msgid_plural "Thread of %d parts."
+msgstr[0] "%d parçalı zincir."
+msgstr[1] "%d parçalı zincir."
+
+#: build/editor-panel.js:9
+#: build/settings.js:20
+msgid "Longer than the network allows: it will be shortened."
+msgstr "Ağın izin verdiğinden uzun: kısaltılacak."
+
+#. translators: 1: reason, 2: number of channels.
+#: build/editor-panel.js:10
+#: build/settings.js:21
+#, js-format
+msgid "%1$s (%2$d channel)"
+msgid_plural "%1$s (%2$d channels)"
+msgstr[0] "%1$s (%2$d kanal)"
+msgstr[1] "%1$s (%2$d kanal)"
+
+#: build/editor-panel.js:10
+#: build/settings.js:21
+msgid "This post does not match the profile conditions and will not be shared."
+msgstr "Bu yazı profil koşullarıyla eşleşmiyor ve paylaşılmayacak."
+
+#: build/editor-panel.js:10
+msgid "You have unsaved changes: the preview shows the last saved version."
+msgstr "Kaydedilmemiş değişiklikleriniz var: ön izleme son kaydedilen sürümü gösteriyor."
+
+#: build/editor-panel.js:10
+msgid "Based on the last saved version."
+msgstr "Son kaydedilen sürüme göre."
+
+#: build/editor-panel.js:10
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Refresh"
+msgstr "Yenile"
+
+#: build/editor-panel.js:10
+msgid "Save a draft to see the preview."
+msgstr "Ön izlemeyi görmek için bir taslak kaydedin."
+
+#: build/editor-panel.js:10
+#: build/log.js:1
+#: build/settings.js:6
+msgid "Cancel"
+msgstr "İptal"
+
+#: build/editor-panel.js:10
+msgid "Queued for Postiz. The status updates here in a few seconds."
+msgstr "Postiz için sıraya alındı. Durum birkaç saniye içinde burada güncellenir."
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:11
+#, js-format
+msgid "%d queued"
+msgid_plural "%d queued"
+msgstr[0] "%d sırada"
+msgstr[1] "%d sırada"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:12
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] "%d yayınlandı"
+msgstr[1] "%d yayınlandı"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:13
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] "%d hata"
+msgstr[1] "%d hata"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:14
+#, js-format
+msgid "%d draft in Postiz"
+msgid_plural "%d drafts in Postiz"
+msgstr[0] "Postiz'de %d taslak"
+msgstr[1] "Postiz'de %d taslak"
+
+#. translators: %d: number of channels.
+#: build/editor-panel.js:15
+#, js-format
+msgid "%d cancelled"
+msgid_plural "%d cancelled"
+msgstr[0] "%d iptal edildi"
+msgstr[1] "%d iptal edildi"
+
+#: build/editor-panel.js:15
+msgid "Could not load the status:"
+msgstr "Durum yüklenemedi:"
+
+#: build/editor-panel.js:15
+msgid "Retry"
+msgstr "Yeniden dene"
+
+#: build/editor-panel.js:15
+msgid "Nothing sent to Postiz yet."
+msgstr "Postiz'e henüz hiçbir şey gönderilmedi."
+
+#: build/editor-panel.js:15
+#: build/log.js:1
+msgid "Channel not in Postiz"
+msgstr "Kanal Postiz'de yok"
+
+#: build/editor-panel.js:15
+msgid "Pending"
+msgstr "Bekleyen"
+
+#: build/editor-panel.js:15
+msgid "Share again now…"
+msgstr "Şimdi yeniden paylaş…"
+
+#: build/editor-panel.js:15
+msgid "No channels to share to: pick some under Channels."
+msgstr "Paylaşılacak kanal yok: Kanallar bölümünden birkaç kanal seçin."
+
+#: build/editor-panel.js:15
+msgid "Save your changes first: Postiz gets the saved version."
+msgstr "Önce değişikliklerinizi kaydedin: Postiz'e kaydedilmiş sürüm gider."
+
+#: build/editor-panel.js:15
+#: build/editor-panel.js:16
+msgid "Cancel pending"
+msgstr "Bekleyenleri iptal et"
+
+#: build/editor-panel.js:15
+msgid "Share again now?"
+msgstr "Şimdi yeniden paylaşılsın mı?"
+
+#: build/editor-panel.js:15
+msgid "Share again"
+msgstr "Yeniden paylaş"
+
+#. translators: 1: number of channels, 2: timing, e.g. "Next free time in Postiz".
+#: build/editor-panel.js:16
+#, js-format
+msgid "The saved post is sent to Postiz again for %1$d channel. Timing: %2$s."
+msgid_plural "The saved post is sent to Postiz again for %1$d channels. Timing: %2$s."
+msgstr[0] "Kaydedilmiş yazı, %1$d kanal için Postiz'e yeniden gönderilir. Zamanlama: %2$s."
+msgstr[1] "Kaydedilmiş yazı, %1$d kanal için Postiz'e yeniden gönderilir. Zamanlama: %2$s."
+
+#: build/editor-panel.js:16
+msgid "Cancel what is pending?"
+msgstr "Bekleyenler iptal edilsin mi?"
+
+#: build/editor-panel.js:16
+msgid "Keep them"
+msgstr "Kalsın"
+
+#. translators: %d: number of groups.
+#: build/editor-panel.js:17
+#, js-format
+msgid "Cancelled %d scheduled post in Postiz."
+msgid_plural "Cancelled %d scheduled posts in Postiz."
+msgstr[0] "Postiz'de %d zamanlanmış gönderi iptal edildi."
+msgstr[1] "Postiz'de %d zamanlanmış gönderi iptal edildi."
+
+#: build/editor-panel.js:17
+msgid "Nothing pending in Postiz for this post."
+msgstr "Postiz'de bu yazı için bekleyen bir şey yok."
+
+#: build/editor-panel.js:17
+msgid "Scheduled posts and drafts of this post are deleted in Postiz. What is already published stays."
+msgstr "Bu yazının Postiz'deki zamanlanmış gönderileri ve taslakları silinir. Daha önce yayınlananlar kalır."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes right away when the post is published."
+msgstr "Yazı yayınlandığında Postiz de hemen yayınlar."
+
+#: build/editor-panel.js:17
+msgid "Postiz picks the next free time in the posting schedule of each channel."
+msgstr "Postiz, her kanalın yayın takvimindeki bir sonraki boş zamanı seçer."
+
+#: build/editor-panel.js:17
+msgid "Created as a draft in Postiz, to review and publish there."
+msgstr "Postiz'de taslak olarak oluşturulur; orada gözden geçirip yayınlayabilirsiniz."
+
+#: build/editor-panel.js:17
+msgid "Without a date: right after publishing."
+msgstr "Tarih yoksa: yayınlandıktan hemen sonra."
+
+#: build/editor-panel.js:17
+msgid "Postiz publishes on this date. A past date means right away."
+msgstr "Postiz bu tarihte yayınlar. Geçmiş bir tarih, hemen yayınlanacağı anlamına gelir."
+
+#. translators: %d: minutes.
+#: build/editor-panel.js:18
+#, js-format
+msgid "Without a date: %d minutes after publishing, as in the profile."
+msgstr "Tarih yoksa: profildeki gibi, yayınlandıktan %d dakika sonra."
+
+#: build/editor-panel.js:18
+msgid "Now"
+msgstr "Şimdi"
+
+#: build/editor-panel.js:18
+msgid "Next free"
+msgstr "Sonraki boş zaman"
+
+#: build/editor-panel.js:18
+msgid "Draft"
+msgstr "Taslak"
+
+#: build/editor-panel.js:18
+msgid "Pick a date"
+msgstr "Bir tarih seçin"
+
+#: build/editor-panel.js:18
+msgid "Clear"
+msgstr "Temizle"
+
+#. translators: %s: timing of the profile.
+#: build/editor-panel.js:19
+#, js-format
+msgid "Back to the profile (%s)"
+msgstr "Profile dön (%s)"
+
+#: build/editor-panel.js:19
+msgid "(Profile setting.)"
+msgstr "(Profil ayarı.)"
+
+#: build/editor-panel.js:19
+msgid "Sharing is off for this post type."
+msgstr "Bu yazı türü için paylaşım kapalı."
+
+#: build/editor-panel.js:19
+msgid "Postiz is not connected yet."
+msgstr "Postiz henüz bağlanmadı."
+
+#: build/editor-panel.js:19
+msgid "Set up a publishing profile"
+msgstr "Bir yayın profili ayarlayın"
+
+#: build/editor-panel.js:19
+msgid "Connect Postiz"
+msgstr "Postiz'i bağla"
+
+#. translators: 1: profile name (post type), 2: channels used, 3: channels available, 4: timing.
+#: build/editor-panel.js:20
+#, js-format
+msgid "Profile “%1$s” · %2$d of %3$d channels · %4$s"
+msgstr "“%1$s” profili · %2$d/%3$d kanal · %4$s"
+
+#: build/editor-panel.js:20
+msgid "Share this post"
+msgstr "Bu yazıyı paylaş"
+
+#: build/editor-panel.js:20
+#: build/log.js:1
+#: build/settings.js:19
+msgid "Message"
+msgstr "İleti"
+
+#: build/editor-panel.js:20
+msgid "Preview"
+msgstr "Ön izleme"
+
+#: build/log.js:1
+msgid "All levels"
+msgstr "Tüm düzeyler"
+
+#: build/log.js:1
+msgid "Info"
+msgstr "Bilgi"
+
+#: build/log.js:1
+msgid "Share"
+msgstr "Paylaşım"
+
+#: build/log.js:1
+msgid "Status sync"
+msgstr "Durum eşitleme"
+
+#: build/log.js:1
+msgid "Connection test"
+msgstr "Bağlantı denemesi"
+
+#: build/log.js:1
+msgid "Image upload"
+msgstr "Görsel yükleme"
+
+#: build/log.js:1
+#: build/settings.js:21
+msgid "Webhook"
+msgstr "Webhook"
+
+#: build/log.js:1
+msgid "Level"
+msgstr "Düzey"
+
+#: build/log.js:1
+msgid "Action"
+msgstr "İşlem"
+
+#: build/log.js:1
+msgid "Channel"
+msgstr "Kanal"
+
+#: build/log.js:1
+#: build/log.js:2
+msgid "Clear log"
+msgstr "Kayıtları temizle"
+
+#: build/log.js:1
+msgid "Published (30 days)"
+msgstr "Yayınlanan (30 gün)"
+
+#: build/log.js:1
+msgid "Errors (30 days)"
+msgstr "Hatalar (30 gün)"
+
+#: build/log.js:1
+msgid "Requests to Postiz in the last hour (it allows 90)"
+msgstr "Son bir saatte Postiz'e yapılan istekler (en fazla 90)"
+
+#: build/log.js:1
+msgid "Search messages"
+msgstr "İletilerde ara"
+
+#: build/log.js:1
+msgid "Log cleared."
+msgstr "Kayıtlar temizlendi."
+
+#: build/log.js:1
+msgid "No entries match the search or filter."
+msgstr "Aramayla ya da süzgeçle eşleşen kayıt yok."
+
+#: build/log.js:1
+msgid "Nothing logged yet."
+msgstr "Henüz kayıt yok."
+
+#: build/log.js:1
+msgid "Previous"
+msgstr "Önceki"
+
+#. translators: 1: current page, 2: total pages, 3: total entries.
+#: build/log.js:2
+#, js-format
+msgid "Page %1$d of %2$d (%3$d entries)"
+msgstr "Sayfa %1$d / %2$d (%3$d kayıt)"
+
+#: build/log.js:2
+msgctxt "pagination button"
+msgid "Next"
+msgstr "Sonraki"
+
+#: build/log.js:2
+msgid "Delete every log entry? This cannot be undone."
+msgstr "Tüm kayıtlar silinsin mi? Bu işlem geri alınamaz."
+
+#: build/settings.js:1
+msgid "Publish right away"
+msgstr "Hemen yayınla"
+
+#: build/settings.js:1
+msgid "Schedule with a delay"
+msgstr "Gecikmeli zamanla"
+
+#: build/settings.js:1
+msgid "Create as draft in Postiz"
+msgstr "Postiz'de taslak olarak oluştur"
+
+#. translators: %s: list of post type names.
+#: build/settings.js:2
+#, js-format
+msgid "Imported: %s."
+msgstr "İçe aktarıldı: %s."
+
+#. translators: %s: list of post type names.
+#: build/settings.js:3
+#, js-format
+msgid "Not on this site, skipped: %s."
+msgstr "Bu sitede yok, atlandı: %s."
+
+#. translators: %s: list of category or tag names.
+#: build/settings.js:4
+#, js-format
+msgid "Categories or tags this site does not have, left out of the conditions: %s."
+msgstr "Bu sitede bulunmayan ve koşulların dışında bırakılan kategoriler ya da etiketler: %s."
+
+#. translators: %d: number of channels.
+#: build/settings.js:5
+#, js-format
+msgid "%d channel is not in your Postiz instance. Review the profiles to remove it."
+msgid_plural "%d channels are not in your Postiz instance. Review the profiles to remove them."
+msgstr[0] "%d kanal Postiz kurulumunuzda yok. Kaldırmak için profilleri gözden geçirin."
+msgstr[1] "%d kanal Postiz kurulumunuzda yok. Kaldırmak için profilleri gözden geçirin."
+
+#: build/settings.js:5
+#: build/settings.js:21
+msgid "Publishing profiles"
+msgstr "Yayın profilleri"
+
+#: build/settings.js:5
+msgid "Copy your profiles to another site: channels, messages, timing and conditions. The connection to Postiz is not included."
+msgstr "Profillerinizi başka bir siteye kopyalayın: kanallar, iletiler, zamanlama ve koşullar. Postiz bağlantısı dahil değildir."
+
+#: build/settings.js:5
+msgid "Export profiles"
+msgstr "Profilleri dışa aktar"
+
+#: build/settings.js:5
+msgid "Import profiles…"
+msgstr "Profilleri içe aktar…"
+
+#: build/settings.js:5
+msgid "Import profiles?"
+msgstr "Profiller içe aktarılsın mı?"
+
+#. translators: 1: file name, 2: list of post type names.
+#: build/settings.js:6
+#, js-format
+msgid "“%1$s” replaces the profiles of: %2$s."
+msgstr "“%1$s” dosyası şu içerik türlerinin profillerinin yerini alır: %2$s."
+
+#: build/settings.js:6
+msgid "Other post types keep their profile. Posts already shared are not touched."
+msgstr "Diğer yazı türleri kendi profillerini korur. Daha önce paylaşılmış yazılara dokunulmaz."
+
+#: build/settings.js:6
+msgid "Import"
+msgstr "İçe aktar"
+
+#: build/settings.js:6
+msgid "Notifications"
+msgstr "Bildirimler"
+
+#: build/settings.js:6
+msgid "Saved."
+msgstr "Kaydedildi."
+
+#: build/settings.js:6
+msgid "Email me when a share fails"
+msgstr "Bir paylaşım başarısız olduğunda bana e-posta gönder"
+
+#. translators: %s: email address.
+#: build/settings.js:7
+#, js-format
+msgid "A summary to %s, at most once an hour, only for failures that were not retried with success. Admins also see a notice in the dashboard."
+msgstr "Yalnızca yeniden denemesi başarılı olmayan hatalar için, saatte en fazla bir kez, şu adrese bir özet: %s. Yöneticiler ayrıca başlangıç ekranında bir bildirim görür."
+
+#: build/settings.js:7
+msgid "Plugin data"
+msgstr "Eklenti verileri"
+
+#: build/settings.js:7
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Eklenti silindiğinde tüm eklenti verilerini sil"
+
+#: build/settings.js:7
+msgid "Removes the settings, the log, the record of what was sent and the per-post options. Nothing is deleted in Postiz."
+msgstr "Ayarları, kayıtları, gönderilenlerin dökümünü ve yazıya özel seçenekleri kaldırır. Postiz'de hiçbir şey silinmez."
+
+#: build/settings.js:7
+msgid "Forced by SOCIALRELAYCVI_DELETE_DATA in wp-config.php."
+msgstr "wp-config.php dosyasındaki SOCIALRELAYCVI_DELETE_DATA tarafından zorunlu kılındı."
+
+#. translators: %s: time since the last call, e.g. "5 minutes ago".
+#: build/settings.js:8
+#, js-format
+msgid "Last call %s"
+msgstr "Son çağrı: %s"
+
+#: build/settings.js:8
+msgid "Never received"
+msgstr "Hiç alınmadı"
+
+#: build/settings.js:8
+msgid "Call without posts (a test from Postiz?)."
+msgstr "Gönderi içermeyen çağrı (Postiz'den bir deneme mi?)."
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post not sent from this site."
+msgid_plural "%d posts not sent from this site."
+msgstr[0] "Bu siteden gönderilmemiş %d gönderi."
+msgstr[1] "Bu siteden gönderilmemiş %d gönderi."
+
+#: build/settings.js:9
+msgid "Postiz webhook"
+msgstr "Postiz webhook'u"
+
+#: build/settings.js:9
+msgid "Postiz calls this URL as soon as a post goes out, and the status in WordPress updates right away. Without it, the plugin asks Postiz every 15 minutes."
+msgstr "Postiz, bir gönderi yayına çıkar çıkmaz bu adresi çağırır ve WordPress'teki durum hemen güncellenir. Bu adres olmadan eklenti, Postiz'e 15 dakikada bir sorar."
+
+#. translators: %s: site host name, e.g. localhost.
+#: build/settings.js:10
+#, js-format
+msgid "This site (%s) is not reachable from the internet, so Postiz can only call it if both run on the same machine or network. Statuses still update every 15 minutes."
+msgstr "Bu siteye (%s) internetten erişilemiyor; bu nedenle Postiz, ancak ikisi aynı makinede ya da ağda çalışıyorsa siteyi çağırabilir. Durumlar yine de 15 dakikada bir güncellenir."
+
+#: build/settings.js:10
+msgid "No call for several days. If you published in the meantime, check that the webhook still exists in Postiz with this URL."
+msgstr "Birkaç gündür çağrı gelmedi. Bu arada yayın yaptıysanız webhook'un Postiz'de bu adresle hâlâ durduğunu denetleyin."
+
+#: build/settings.js:10
+msgid "Webhook URL"
+msgstr "Webhook adresi"
+
+#: build/settings.js:10
+msgid "Copied"
+msgstr "Kopyalandı"
+
+#: build/settings.js:10
+msgid "Copy"
+msgstr "Kopyala"
+
+#: build/settings.js:10
+msgid "New webhook URL created. Update it in Postiz: the old one no longer works."
+msgstr "Yeni webhook adresi oluşturuldu. Postiz'de güncelleyin: eski adres artık çalışmıyor."
+
+#: build/settings.js:10
+msgid "Set it up in Postiz"
+msgstr "Postiz'de ayarlayın"
+
+#: build/settings.js:10
+msgid "In Postiz, open Settings → Webhooks and add a webhook."
+msgstr "Postiz'de Settings → Webhooks bölümünü açın ve bir webhook ekleyin."
+
+#: build/settings.js:10
+msgid "Give it a name (for example “WordPress”), paste the URL above and choose all channels, or the ones used on this site."
+msgstr "Bir ad verin (örneğin “WordPress”), yukarıdaki adresi yapıştırın ve tüm kanalları ya da bu sitede kullanılanları seçin."
+
+#: build/settings.js:10
+msgid "Save it and press “Send test”: the call appears below within a few seconds."
+msgstr "Kaydedin ve “Send test” düğmesine basın: çağrı birkaç saniye içinde aşağıda görünür."
+
+#: build/settings.js:10
+msgid "The URL answers. Postiz can use it if it can reach this site."
+msgstr "Adres yanıt veriyor. Postiz bu siteye erişebiliyorsa adresi kullanabilir."
+
+#: build/settings.js:10
+msgid "The URL answers “not found” (404). The REST API may be off or rewritten: check the permalinks and any plugin that limits the REST API."
+msgstr "Adres “bulunamadı” (404) yanıtını veriyor. REST API kapalı ya da yeniden yazılmış olabilir: kalıcı bağlantıları ve REST API'yi sınırlayan eklentileri denetleyin."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:11
+#, js-format
+msgid "The URL is blocked (%d). A security plugin, Cloudflare or a firewall is stopping calls to the REST API: allow /wp-json/socialrelaycvi/v1/webhook/."
+msgstr "Adres engelleniyor (%d). Bir güvenlik eklentisi, Cloudflare ya da bir güvenlik duvarı REST API çağrılarını durduruyor: /wp-json/socialrelaycvi/v1/webhook/ yoluna izin verin."
+
+#: build/settings.js:11
+msgid "This server could not call its own address. Many hosts block that, so it does not mean Postiz cannot: use “Send test” in Postiz to be sure."
+msgstr "Bu sunucu kendi adresini çağıramadı. Birçok barındırma hizmeti bunu engeller; bu, Postiz'in de çağıramayacağı anlamına gelmez. Emin olmak için Postiz'de “Send test” düğmesini kullanın."
+
+#. translators: %d: HTTP status code.
+#: build/settings.js:12
+#, js-format
+msgid "Unexpected answer (%d). Use “Send test” in Postiz to check it."
+msgstr "Beklenmeyen yanıt (%d). Denetlemek için Postiz'de “Send test” düğmesini kullanın."
+
+#: build/settings.js:12
+msgid "Check URL"
+msgstr "Adresi denetle"
+
+#: build/settings.js:12
+msgid "Create a new URL"
+msgstr "Yeni bir adres oluştur"
+
+#: build/settings.js:12
+msgid "Create new URL"
+msgstr "Yeni adres oluştur"
+
+#: build/settings.js:12
+msgid "The current URL stops working at once, and you will have to paste the new one in Postiz. Continue?"
+msgstr "Mevcut adres hemen çalışmaz hâle gelir ve yenisini Postiz'e yapıştırmanız gerekir. Devam edilsin mi?"
+
+#: build/settings.js:12
+msgid "Last calls"
+msgstr "Son çağrılar"
+
+#: build/settings.js:12
+msgid "No calls yet. The first one shows up here when Postiz publishes, or when you press “Send test”."
+msgstr "Henüz çağrı yok. İlk çağrı, Postiz bir gönderi yayınladığında ya da “Send test” düğmesine bastığınızda burada görünür."
+
+#: build/settings.js:12
+msgid "Read from the POSTIZ_API_KEY environment variable."
+msgstr "POSTIZ_API_KEY ortam değişkeninden okunuyor."
+
+#: build/settings.js:12
+msgid "Defined in wp-config.php (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+msgstr "wp-config.php dosyasında tanımlı (SOCIALRELAYCVI_POSTIZ_API_KEY)."
+
+#: build/settings.js:12
+msgid "Not connected"
+msgstr "Bağlı değil"
+
+#: build/settings.js:12
+msgid "Cannot reach Postiz"
+msgstr "Postiz'e ulaşılamıyor"
+
+#. translators: %d: number of channels.
+#: build/settings.js:13
+#, js-format
+msgid "Connected · %d channel"
+msgid_plural "Connected · %d channels"
+msgstr[0] "Bağlı · %d kanal"
+msgstr[1] "Bağlı · %d kanal"
+
+#: build/settings.js:13
+msgid "Postiz instance"
+msgstr "Postiz kurulumu"
+
+#: build/settings.js:13
+msgid "Statuses update at once through the Postiz webhook."
+msgstr "Durumlar Postiz webhook'u aracılığıyla anında güncellenir."
+
+#: build/settings.js:13
+msgid "Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once."
+msgstr "Durumlar 15 dakikada bir güncellenir. Anında almak için webhook'u ayarlayın (Webhook sekmesi)."
+
+#. translators: %d: number of channels.
+#: build/settings.js:14
+#, js-format
+msgid "Connected to Postiz. %d channel available."
+msgid_plural "Connected to Postiz. %d channels available."
+msgstr[0] "Postiz'e bağlanıldı. %d kanal kullanılabilir."
+msgstr[1] "Postiz'e bağlanıldı. %d kanal kullanılabilir."
+
+#: build/settings.js:14
+msgid "Postiz URL"
+msgstr "Postiz adresi"
+
+#. translators: %s: detected API URL.
+#: build/settings.js:15
+#, js-format
+msgid "Detected API: %s"
+msgstr "Algılanan API: %s"
+
+#: build/settings.js:15
+msgid "Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com."
+msgstr "Kendi barındırdığınız Postiz'in adresi. Postiz Cloud için https://api.postiz.com adresini kullanın."
+
+#: build/settings.js:15
+msgid "API key"
+msgstr "API anahtarı"
+
+#: build/settings.js:15
+msgid "Paste your API key"
+msgstr "API anahtarınızı yapıştırın"
+
+#: build/settings.js:15
+msgid "In Postiz: Settings → Developers → Public API. Leave it empty to keep the current key."
+msgstr "Postiz'de: Settings → Developers → Public API. Mevcut anahtarı korumak için boş bırakın."
+
+#: build/settings.js:15
+msgid "Save and test connection"
+msgstr "Kaydet ve bağlantıyı dene"
+
+#: build/settings.js:15
+msgid "Next: set up a publishing profile"
+msgstr "Sonraki adım: bir yayın profili ayarlayın"
+
+#: build/settings.js:15
+msgid "Postiz public API documentation"
+msgstr "Postiz herkese açık API belgeleri"
+
+#: build/settings.js:15
+msgid "Use this address"
+msgstr "Bu adresi kullan"
+
+#: build/settings.js:15
+msgid "Developers can keep the key out of the database with SOCIALRELAYCVI_POSTIZ_API_KEY in wp-config.php or the POSTIZ_API_KEY environment variable."
+msgstr "Geliştiriciler, wp-config.php dosyasındaki SOCIALRELAYCVI_POSTIZ_API_KEY sabitiyle ya da POSTIZ_API_KEY ortam değişkeniyle anahtarı veri tabanının dışında tutabilir."
+
+#: build/settings.js:15
+#: build/settings.js:16
+msgid "Categories"
+msgstr "Kategoriler"
+
+#. translators: %d: number of categories.
+#: build/settings.js:16
+#, js-format
+msgid "%d category selected."
+msgid_plural "%d categories selected."
+msgstr[0] "%d kategori seçildi."
+msgstr[1] "%d kategori seçildi."
+
+#: build/settings.js:16
+msgid "Search categories"
+msgstr "Kategorilerde ara"
+
+#: build/settings.js:16
+msgid "No categories match."
+msgstr "Eşleşen kategori yok."
+
+#: build/settings.js:16
+msgid "Only"
+msgstr "Yalnızca"
+
+#: build/settings.js:16
+msgid "Share only posts with at least one of these. Empty: any post."
+msgstr "Yalnızca bunlardan en az birini içeren yazıları paylaş. Boş: tüm yazılar."
+
+#: build/settings.js:16
+msgid "Never"
+msgstr "Hiçbir zaman"
+
+#: build/settings.js:16
+msgid "Never share posts with any of these, even if they match “Only”."
+msgstr "Bunlardan herhangi birini içeren yazıları, “Yalnızca” ile eşleşseler bile hiçbir zaman paylaşma."
+
+#: build/settings.js:16
+msgid "Choose which posts are shared by their categories and tags (those of this site). Leave everything empty to share all posts."
+msgstr "Hangi yazıların paylaşılacağını kategorilerine ve etiketlerine göre seçin (bu sitedekiler). Tüm yazıları paylaşmak için hepsini boş bırakın."
+
+#: build/settings.js:16
+msgid "Tags"
+msgstr "Etiketler"
+
+#. translators: %d: character limit of the network.
+#: build/settings.js:17
+#, js-format
+msgid "Template for this channel (limit: %d characters)"
+msgstr "Bu kanalın şablonu (sınır: %d karakter)"
+
+#: build/settings.js:17
+msgid "Template for this channel"
+msgstr "Bu kanalın şablonu"
+
+#: build/settings.js:17
+msgid "Empty = common template"
+msgstr "Boş = ortak şablon"
+
+#: build/settings.js:17
+msgid "Default"
+msgstr "Varsayılan"
+
+#. translators: %s: post type label, e.g. Posts.
+#: build/settings.js:18
+#, js-format
+msgid "Share %s when they are published"
+msgstr "%s yayınlandığında paylaşılsın"
+
+#: build/settings.js:18
+msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
+msgstr "Paylaşım açık ama hiçbir kanal işaretli değil, bu yüzden hiçbir şey gönderilmeyecek. Aşağıdan en az bir kanal seçin."
+
+#: build/settings.js:18
+msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
+msgstr "Postiz'de henüz kanal yok. Kanalları Postiz'de ekleyin ve bu sayfayı yeniden yükleyin."
+
+#. translators: %d: number of channels.
+#: build/settings.js:19
+#, js-format
+msgid "%d channel of this profile no longer exists in Postiz and is skipped."
+msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
+msgstr[0] "Bu profilin %d kanalı artık Postiz'de yok ve atlanıyor."
+msgstr[1] "Bu profilin %d kanalı artık Postiz'de yok ve atlanıyor."
+
+#: build/settings.js:19
+msgid "Message template"
+msgstr "İleti şablonu"
+
+#: build/settings.js:19
+msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
+msgstr "Yazı verileri için “Değişken ekle” menüsünü kullanın. |limit:100, |words:30, |upper, |hashtag ya da |default:text gibi süzgeçler bir değişkenin içine yazılır. --- içeren bir satır, zincirin yeni bir parçasını başlatır."
+
+#: build/settings.js:19
+msgid "Optional. A channel without its own template uses the common one."
+msgstr "İsteğe bağlı. Kendi şablonu olmayan bir kanal ortak şablonu kullanır."
+
+#: build/settings.js:19
+msgid "Delay in minutes"
+msgstr "Dakika cinsinden gecikme"
+
+#: build/settings.js:19
+msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
+msgstr "En fazla 10 görsel; her ağ kabul ettiği kadarını alır (X 4, LinkedIn 9, Instagram 10, Pinterest 1). Düzenleyen kişi her yazı için başka görseller seçebilir."
+
+#: build/settings.js:19
+msgid "Let editors share a post again after updating it"
+msgstr "Düzenleyenler bir yazıyı güncelledikten sonra yeniden paylaşabilsin"
+
+#: build/settings.js:19
+msgid "Conditions"
+msgstr "Koşullar"
+
+#: build/settings.js:19
+msgid "Links and tags"
+msgstr "Bağlantılar ve etiketler"
+
+#: build/settings.js:19
+msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
+msgstr "{url} değişkenine UTM parametreleri ekle (utm_source = ağ, utm_medium = social)"
+
+#: build/settings.js:19
+msgid "Accepts tags, e.g. {slug}."
+msgstr "Değişken kabul eder, örn. {slug}."
+
+#: build/settings.js:19
+msgid "Shorten links with Postiz"
+msgstr "Bağlantıları Postiz ile kısalt"
+
+#: build/settings.js:19
+msgid "Tag the posts in Postiz with the post categories"
+msgstr "Postiz'deki gönderileri yazının kategorileriyle etiketle"
+
+#: build/settings.js:21
+msgid "Test this profile"
+msgstr "Bu profili dene"
+
+#: build/settings.js:21
+msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
+msgstr "Kayıtlı profilin göndereceği iletileri görmek için bir yazı seçin. Hiçbir şey gönderilmez."
+
+#: build/settings.js:21
+msgid "Save the profile to test your latest changes."
+msgstr "Son değişikliklerinizi denemek için profili kaydedin."
+
+#: build/settings.js:21
+msgid "Type to search a post…"
+msgstr "Yazı aramak için yazmaya başlayın…"
+
+#: build/settings.js:21
+msgid "No channels selected."
+msgstr "Seçili kanal yok."
+
+#: build/settings.js:21
+msgid "Connect Postiz first (Connection tab)."
+msgstr "Önce Postiz'i bağlayın (Bağlantı sekmesi)."
+
+#: build/settings.js:21
+msgid "sharing on"
+msgstr "paylaşım açık"
+
+#: build/settings.js:21
+msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
+msgstr "Her içerik türü için bir profil: paylaşımı açın, kanalları seçin, iletiyi düzenleyin ve kaydedin. Bundan sonra yazılar, siz yayınladığınızda paylaşılır."
+
+#: build/settings.js:21
+msgid "Save profiles"
+msgstr "Profilleri kaydet"
+
+#: build/settings.js:21
+msgid "Unsaved changes"
+msgstr "Kaydedilmemiş değişiklikler"
+
+#: build/settings.js:21
+msgid "Profiles saved."
+msgstr "Profiller kaydedildi."
+
+#: build/settings.js:21
+msgid "Connection"
+msgstr "Bağlantı"
+
+#: build/settings.js:21
+msgid "Advanced"
+msgstr "Gelişmiş"
