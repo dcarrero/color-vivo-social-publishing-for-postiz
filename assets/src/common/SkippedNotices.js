@@ -36,7 +36,7 @@ export default function SkippedNotices( { skipped, names = {} } ) {
 							),
 							reason,
 							list.length
-					  )
+						)
 					: reason }
 				{ known.length > 0 && (
 					<>

@@ -57,11 +57,11 @@ export default function ChannelsSection( { meta, setMeta } ) {
 						? __(
 								'Chosen for this post',
 								'color-vivo-social-publishing-for-postiz'
-						  )
+							)
 						: __(
 								'From the publishing profile',
 								'color-vivo-social-publishing-for-postiz'
-						  ) }
+							) }
 				</span>
 				<span>
 					<Button
@@ -103,7 +103,7 @@ export default function ChannelsSection( { meta, setMeta } ) {
 									? __(
 											'Disconnected in Postiz',
 											'color-vivo-social-publishing-for-postiz'
-									  )
+										)
 									: ''
 							}
 						/>

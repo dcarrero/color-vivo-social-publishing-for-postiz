@@ -187,11 +187,11 @@ export default function ImagesSection( { meta, setMeta } ) {
 			? __(
 					'Only these images, in this order.',
 					'color-vivo-social-publishing-for-postiz'
-			  )
+				)
 			: __(
 					'Pick the images for this post in the media library.',
 					'color-vivo-social-publishing-for-postiz'
-			  );
+				);
 	} else if ( ! ids.length && profileMode !== 'none' ) {
 		help = __(
 			'This post has no images for the profile setting yet.',
@@ -303,11 +303,11 @@ export default function ImagesSection( { meta, setMeta } ) {
 							? __(
 									'Edit selection',
 									'color-vivo-social-publishing-for-postiz'
-							  )
+								)
 							: __(
 									'Select images',
 									'color-vivo-social-publishing-for-postiz'
-							  ),
+								),
 						'secondary'
 					) }
 				</div>

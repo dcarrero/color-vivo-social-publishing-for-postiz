@@ -19,7 +19,7 @@ function firstHost( text ) {
 	}
 	try {
 		return new URL( match[ 0 ] ).host.replace( /^www\./, '' );
-	} catch ( e ) {
+	} catch {
 		return '';
 	}
 }

@@ -127,7 +127,7 @@ export default function TimingSection( { meta, setMeta } ) {
 									: __(
 											'Pick a date',
 											'color-vivo-social-publishing-for-postiz'
-									  ) }
+										) }
 							</Button>
 						) }
 						renderContent={ () => (

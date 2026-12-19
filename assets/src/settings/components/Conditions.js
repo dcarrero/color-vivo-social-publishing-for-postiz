@@ -76,7 +76,7 @@ function CategoriesField( { id, categories, value, onToggle } ) {
 	const shown = term
 		? categories.filter( ( category ) =>
 				category.name.toLowerCase().includes( term )
-		  )
+			)
 		: categories;
 
 	return (
@@ -97,7 +97,7 @@ function CategoriesField( { id, categories, value, onToggle } ) {
 								'color-vivo-social-publishing-for-postiz'
 							),
 							value.length
-					  )
+						)
 					: undefined
 			}
 			__nextHasNoMarginBottom

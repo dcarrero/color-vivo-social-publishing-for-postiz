@@ -128,11 +128,11 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 							? __(
 									'Statuses update at once through the Postiz webhook.',
 									'color-vivo-social-publishing-for-postiz'
-							  )
+								)
 							: __(
 									'Statuses update every 15 minutes. Set up the webhook (Webhook tab) to get them at once.',
 									'color-vivo-social-publishing-for-postiz'
-							  ) }
+								) }
 					</p>
 				) }
 				{ connection.configured && settings.channelsError && (
@@ -155,7 +155,7 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 										'color-vivo-social-publishing-for-postiz'
 									),
 									result.channels
-							  )
+								)
 							: result.message }
 					</Notice>
 				) }
@@ -178,11 +178,11 @@ export default function ConnectionTab( { settings, setSettings, goTo } ) {
 										'color-vivo-social-publishing-for-postiz'
 									),
 									connection.api_base
-							  )
+								)
 							: __(
 									'Your self-hosted Postiz address. For Postiz Cloud, use https://api.postiz.com.',
 									'color-vivo-social-publishing-for-postiz'
-							  )
+								)
 					}
 					__nextHasNoMarginBottom
 					__next40pxDefaultSize

@@ -40,7 +40,7 @@ export default function NetworkOptions( {
 			? ` · ${ __(
 					'customized',
 					'color-vivo-social-publishing-for-postiz'
-			  ) }`
+				) }`
 			: '' );
 
 	return (
@@ -55,11 +55,11 @@ export default function NetworkOptions( {
 									'color-vivo-social-publishing-for-postiz'
 								),
 								limit
-						  )
+							)
 						: __(
 								'Template for this channel',
 								'color-vivo-social-publishing-for-postiz'
-						  )
+							)
 				}
 				placeholder={ __(
 					'Empty = common template',
