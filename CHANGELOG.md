@@ -4,6 +4,11 @@ All notable changes to Color Vivo Social Publishing for Postiz. The format follo
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-19
+
+### Changed
+- Tested with WordPress 7.2 (`Tested up to: 7.2`).
+
 ### Security
 - Build tools updated (`@wordpress/scripts` 38, `@wordpress/env` 12, and pinned versions of some of their dependencies) to close every open Dependabot alert. They are only used in development: none of these packages is part of the plugin zip.
 
@@ -185,6 +190,7 @@ First public release on GitHub: the changes below, on top of the development ver
 - Shares and log tables, settings and log screens, `socialrelaycvi/v1` status and channels routes.
 - Module registry (`socialrelaycvi_modules` filter) for the Pro add-on.
 
+[1.0.2]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v0.3.1...v1.0.0
 [0.3.1]: https://github.com/dcarrero/color-vivo-social-publishing-for-postiz/compare/v0.3.0...v0.3.1

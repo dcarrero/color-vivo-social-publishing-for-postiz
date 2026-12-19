@@ -2,9 +2,9 @@
 Contributors: dcarrero
 Tags: postiz, social media, auto post, schedule, self-hosted
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -148,6 +148,10 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 
 == Changelog ==
 
+= 1.0.2 =
+* Tested with WordPress 7.2.
+* JavaScript compiled with up-to-date build tools. No changes in how the plugin works.
+
 = 1.0.1 =
 * Translations included for Arabic, Catalan, Dutch, French, German, Hebrew, Indonesian, Italian, Japanese, Polish, Portuguese (Portugal and Brazil), Russian, Spanish and Turkish. A language pack from translate.wordpress.org always takes precedence.
 * Separate translations for "Next" and "All" where they mean different things.
@@ -163,6 +167,9 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 * WP-CLI commands and Abilities API for AI agents.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Tested with WordPress 7.2. No changes in how the plugin works.
 
 = 1.0.1 =
 Adds translations for 15 languages, used when wordpress.org has no language pack for yours.
