@@ -262,11 +262,11 @@ export default function StatusSection( { postId, saves, meta } ) {
 								'color-vivo-social-publishing-for-postiz'
 							),
 							response.cancelled
-					  )
+						)
 					: __(
 							'Nothing pending in Postiz for this post.',
 							'color-vivo-social-publishing-for-postiz'
-					  ),
+						),
 				{ type: 'snackbar' }
 			)
 		);
@@ -361,7 +361,7 @@ export default function StatusSection( { postId, saves, meta } ) {
 										: __(
 												'Channel not in Postiz',
 												'color-vivo-social-publishing-for-postiz'
-										  )
+											)
 								}
 							/>
 							<span

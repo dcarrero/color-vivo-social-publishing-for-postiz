@@ -97,11 +97,11 @@ export default function PreviewSection( { postId, saves } ) {
 					? __(
 							'You have unsaved changes: the preview shows the last saved version.',
 							'color-vivo-social-publishing-for-postiz'
-					  )
+						)
 					: __(
 							'Based on the last saved version.',
 							'color-vivo-social-publishing-for-postiz'
-					  ) }{ ' ' }
+						) }{ ' ' }
 				<Button variant="link" onClick={ load } disabled={ loading }>
 					{ __(
 						'Refresh',

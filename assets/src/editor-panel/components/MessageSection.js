@@ -254,11 +254,11 @@ export default function MessageSection( { meta, setMeta } ) {
 											'color-vivo-social-publishing-for-postiz'
 										),
 										limit
-								  )
+									)
 								: __(
 										'Empty: uses the text for all channels.',
 										'color-vivo-social-publishing-for-postiz'
-								  )
+									)
 						}
 						value={ overrides[ tab.name ] || '' }
 						channel={ tab.name }

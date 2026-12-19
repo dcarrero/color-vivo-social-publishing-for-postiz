@@ -340,11 +340,11 @@ export default function WebhookTab( { settings, setSettings } ) {
 								? __(
 										'Copied',
 										'color-vivo-social-publishing-for-postiz'
-								  )
+									)
 								: __(
 										'Copy',
 										'color-vivo-social-publishing-for-postiz'
-								  ) }
+									) }
 						</Button>
 					</div>
 

@@ -332,11 +332,11 @@ function LogApp() {
 									? __(
 											'No entries match the search or filter.',
 											'color-vivo-social-publishing-for-postiz'
-									  )
+										)
 									: __(
 											'Nothing logged yet.',
 											'color-vivo-social-publishing-for-postiz'
-									  ) }
+										) }
 							</td>
 						</tr>
 					) }

@@ -2,6 +2,11 @@
 
 All notable changes to Color Vivo Social Publishing for Postiz. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+- Build tools updated (`@wordpress/scripts` 38, `@wordpress/env` 12, and pinned versions of some of their dependencies) to close every open Dependabot alert. They are only used in development: none of these packages is part of the plugin zip.
+
 ## [1.0.1] - 2026-12-05
 
 ### Added

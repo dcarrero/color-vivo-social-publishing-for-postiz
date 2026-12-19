@@ -13,8 +13,20 @@
 		"env": "wp-env"
 	},
 	"devDependencies": {
-		"@wordpress/env": "^10.39.0",
-		"@wordpress/scripts": "^30.0.0",
+		"@wordpress/env": "^12.4.1",
+		"@wordpress/scripts": "^38.0.1",
 		"typescript": "^5.9.3"
+	},
+	"overrides": {
+		"css-what": "^8.1.0",
+		"markdownlint-cli": "^0.50.1",
+		"katex": "^0.18.2",
+		"rimraf": "^6.1.5",
+		"express": {
+			"qs": "^6.16.1"
+		},
+		"npm-packlist": {
+			"glob": "^15.0.9"
+		}
 	}
 }

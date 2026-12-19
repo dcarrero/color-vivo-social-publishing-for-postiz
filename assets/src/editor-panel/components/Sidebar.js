@@ -25,11 +25,11 @@ function NotReady() {
 					? __(
 							'Sharing is off for this post type.',
 							'color-vivo-social-publishing-for-postiz'
-					  )
+						)
 					: __(
 							'Postiz is not connected yet.',
 							'color-vivo-social-publishing-for-postiz'
-					  ) }
+						) }
 			</p>
 			{ config.canManage && (
 				<ExternalLink href={ config.settingsUrl }>
@@ -37,11 +37,11 @@ function NotReady() {
 						? __(
 								'Set up a publishing profile',
 								'color-vivo-social-publishing-for-postiz'
-						  )
+							)
 						: __(
 								'Connect Postiz',
 								'color-vivo-social-publishing-for-postiz'
-						  ) }
+							) }
 				</ExternalLink>
 			) }
 		</PanelBody>
