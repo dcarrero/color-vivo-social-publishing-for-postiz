@@ -3,7 +3,7 @@
  * Plugin Name:       Color Vivo Social Publishing for Postiz
  * Plugin URI:        https://github.com/dcarrero/color-vivo-social-publishing-for-postiz
  * Description:       Auto-publish and schedule your WordPress content on social networks through your own Postiz instance (self-hosted or Postiz Cloud).
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 7.0
  * Requires PHP:      8.2
  * Author:            Color Vivo
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SOCIALRELAYCVI_VERSION', '1.0.1' );
+define( 'SOCIALRELAYCVI_VERSION', '1.0.2' );
 define( 'SOCIALRELAYCVI_FILE', __FILE__ );
 define( 'SOCIALRELAYCVI_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SOCIALRELAYCVI_URL', plugin_dir_url( __FILE__ ) );
