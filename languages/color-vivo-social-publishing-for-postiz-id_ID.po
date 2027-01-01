@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-05T10:13:06+00:00\n"
+"PO-Revision-Date: 2027-01-01T09:44:13+00:00\n"
 "POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
@@ -17,7 +17,7 @@ msgstr ""
 #: color-vivo-social-publishing-for-postiz.php:3
 #: src/Admin/SettingsPage.php:44
 #: src/Admin/SettingsPage.php:89
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Color Vivo Social Publishing for Postiz"
 msgstr "Color Vivo Social Publishing for Postiz"
 
@@ -144,9 +144,16 @@ msgstr "Bagikan saat memublikasikan"
 
 #: src/Admin/ClassicMetabox.php:84
 #: build/editor-panel.js:20
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Channels"
 msgstr "Saluran"
+
+#: src/Admin/ClassicMetabox.php:88
+#: build/editor-panel.js:4
+#: build/log.js:1
+#: build/settings.js:7
+msgid "Reconnect it in Postiz"
+msgstr "Hubungkan kembali di Postiz"
 
 #: src/Admin/ClassicMetabox.php:96
 #: src/Admin/ClassicMetabox.php:118
@@ -178,7 +185,7 @@ msgstr "Draf di Postiz"
 #: src/Admin/ClassicMetabox.php:104
 #: build/editor-panel.js:18
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "When"
 msgstr "Kapan"
 
@@ -207,7 +214,7 @@ msgstr[1] "%d gambar dipilih di editor blok"
 #: src/Admin/ClassicMetabox.php:127
 #: build/editor-panel.js:6
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Images"
 msgstr "Gambar"
 
@@ -288,7 +295,7 @@ msgstr "Buka Postiz"
 #: src/Admin/ErrorAlerts.php:257
 #: build/log.js:1
 #: build/settings.js:9
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "(no title)"
 msgstr "(tanpa judul)"
 
@@ -407,7 +414,7 @@ msgstr "Publikasikan ke jejaring sosial melalui instans Postiz Anda (di-hosting 
 
 #: src/Postiz/ChannelRepository.php:79
 #: src/Rest/ConnectionController.php:293
-#: src/Sharing/ShareService.php:283
+#: src/Sharing/ShareService.php:329
 msgid "Postiz is not configured yet."
 msgstr "Postiz belum dikonfigurasi."
 
@@ -441,92 +448,133 @@ msgstr "429 · Batas laju API Postiz tercapai."
 msgid "%d · Unexpected response from Postiz."
 msgstr "%d · Respons tidak terduga dari Postiz."
 
-#: src/Postiz/ProviderRules.php:129
+#: src/Postiz/ProviderRules.php:187
 msgid "Who can reply"
 msgstr "Siapa yang dapat membalas"
 
-#: src/Postiz/ProviderRules.php:131
+#: src/Postiz/ProviderRules.php:189
+#: src/Postiz/ProviderRules.php:243
 msgid "Everyone"
 msgstr "Semua orang"
 
-#: src/Postiz/ProviderRules.php:132
+#: src/Postiz/ProviderRules.php:190
 msgid "Accounts you follow"
 msgstr "Akun yang Anda ikuti"
 
-#: src/Postiz/ProviderRules.php:133
+#: src/Postiz/ProviderRules.php:191
 msgid "Mentioned accounts"
 msgstr "Akun yang disebut"
 
-#: src/Postiz/ProviderRules.php:134
+#: src/Postiz/ProviderRules.php:192
 msgid "Subscribers"
 msgstr "Pelanggan"
 
-#: src/Postiz/ProviderRules.php:135
+#: src/Postiz/ProviderRules.php:193
 msgid "Verified accounts"
 msgstr "Akun terverifikasi"
 
-#: src/Postiz/ProviderRules.php:140
+#: src/Postiz/ProviderRules.php:198
 msgid "Community URL (optional)"
 msgstr "URL komunitas (opsional)"
 
-#: src/Postiz/ProviderRules.php:146
+#: src/Postiz/ProviderRules.php:204
 msgid "Show several images as a carousel"
 msgstr "Tampilkan beberapa gambar sebagai carousel"
 
-#: src/Postiz/ProviderRules.php:152
+#: src/Postiz/ProviderRules.php:210
 msgid "Publish as"
 msgstr "Publikasikan sebagai"
 
-#: src/Postiz/ProviderRules.php:154
+#: src/Postiz/ProviderRules.php:212
 msgctxt "Instagram publication type"
 msgid "Post"
 msgstr "Unggahan"
 
-#: src/Postiz/ProviderRules.php:155
+#: src/Postiz/ProviderRules.php:213
 msgctxt "Instagram publication type"
 msgid "Story"
 msgstr "Cerita"
 
-#: src/Postiz/ProviderRules.php:162
+#: src/Postiz/ProviderRules.php:220
 msgid "Board ID"
 msgstr "ID papan"
 
-#: src/Postiz/ProviderRules.php:169
+#: src/Postiz/ProviderRules.php:227
+msgid "Discord channel ID"
+msgstr "ID saluran Discord"
+
+#: src/Postiz/ProviderRules.php:234
+msgid "Slack channel ID"
+msgstr "ID saluran Slack"
+
+#: src/Postiz/ProviderRules.php:241
+msgid "Who can see the post"
+msgstr "Siapa yang dapat melihat pos"
+
+#: src/Postiz/ProviderRules.php:244
+msgid "Friends (you follow each other)"
+msgstr "Teman (saling mengikuti)"
+
+#: src/Postiz/ProviderRules.php:245
+msgid "Followers"
+msgstr "Pengikut"
+
+#: src/Postiz/ProviderRules.php:246
+msgid "Only you"
+msgstr "Hanya Anda"
+
+#: src/Postiz/ProviderRules.php:252
+msgid "How to publish"
+msgstr "Cara menerbitkan"
+
+#: src/Postiz/ProviderRules.php:254
+msgid "Publish directly"
+msgstr "Terbitkan langsung"
+
+#: src/Postiz/ProviderRules.php:255
+msgid "Send to the TikTok app inbox, to finish it there"
+msgstr "Kirim ke kotak masuk aplikasi TikTok, untuk diselesaikan di sana"
+
+#: src/Postiz/ProviderRules.php:260
+msgid "Allow comments"
+msgstr "Izinkan komentar"
+
+#: src/Postiz/ProviderRules.php:266
 msgid "Post type"
 msgstr "Tipe pos"
 
-#: src/Postiz/ProviderRules.php:170
+#: src/Postiz/ProviderRules.php:267
 msgctxt "Google Business publication type"
 msgid "Update"
 msgstr "Kabar terbaru"
 
-#: src/Postiz/ProviderRules.php:174
+#: src/Postiz/ProviderRules.php:271
 msgid "Button"
 msgstr "Tombol"
 
-#: src/Postiz/ProviderRules.php:176
+#: src/Postiz/ProviderRules.php:273
 #: build/editor-panel.js:4
 #: build/editor-panel.js:6
 msgid "None"
 msgstr "Tidak ada"
 
-#: src/Postiz/ProviderRules.php:177
+#: src/Postiz/ProviderRules.php:274
 msgid "Learn more"
 msgstr "Pelajari selengkapnya"
 
-#: src/Postiz/ProviderRules.php:178
+#: src/Postiz/ProviderRules.php:275
 msgid "Book"
 msgstr "Reservasi"
 
-#: src/Postiz/ProviderRules.php:179
+#: src/Postiz/ProviderRules.php:276
 msgid "Order"
 msgstr "Pesan"
 
-#: src/Postiz/ProviderRules.php:180
+#: src/Postiz/ProviderRules.php:277
 msgid "Shop"
 msgstr "Belanja"
 
-#: src/Postiz/ProviderRules.php:181
+#: src/Postiz/ProviderRules.php:278
 msgid "Sign up"
 msgstr "Daftar"
 
@@ -603,94 +651,109 @@ msgstr "Pos tidak sesuai dengan ketentuan profil; tidak dibagikan."
 msgid "Postiz is not configured; nothing was sent."
 msgstr "Postiz belum dikonfigurasi; tidak ada yang dikirim."
 
-#: src/Sharing/ShareService.php:151
+#: src/Sharing/ShareService.php:157
 msgid "Same content was already sent; skipped to avoid a duplicate."
 msgstr "Konten yang sama sudah dikirim; dilewati untuk menghindari duplikat."
 
-#: src/Sharing/ShareService.php:161
+#: src/Sharing/ShareService.php:167
 msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
 msgstr "Batas per jam API Postiz hampir habis; akan dikirim dalam 10 menit."
 
-#: src/Sharing/ShareService.php:175
+#: src/Sharing/ShareService.php:190
 msgid "This network needs an image and the post has none; skipped."
 msgstr "Jaringan ini memerlukan gambar dan pos tidak memilikinya; dilewati."
 
+#: src/Sharing/ShareService.php:248
+msgid "The channel is disconnected: reconnect it in Postiz and try again."
+msgstr "Saluran terputus: hubungkan kembali di Postiz lalu coba lagi."
+
 #. translators: %s: post type name.
-#: src/Sharing/ShareService.php:288
+#: src/Sharing/ShareService.php:334
 #, php-format
 msgid "Sharing is turned off in the publishing profile for \"%s\"."
 msgstr "Berbagi dinonaktifkan di profil publikasi untuk “%s”."
 
-#: src/Sharing/ShareService.php:292
+#: src/Sharing/ShareService.php:338
 msgid "Sharing is turned off for this post."
 msgstr "Berbagi dinonaktifkan untuk pos ini."
 
-#: src/Sharing/ShareService.php:296
+#: src/Sharing/ShareService.php:342
 msgid "The post is not published yet."
 msgstr "Pos belum dipublikasikan."
 
-#: src/Sharing/ShareService.php:300
+#: src/Sharing/ShareService.php:346
 msgid "The post is password protected; its text is not shared."
 msgstr "Pos dilindungi kata sandi; teksnya tidak dibagikan."
 
-#: src/Sharing/ShareService.php:387
+#: src/Sharing/ShareService.php:433
 msgid "Channel no longer exists in Postiz; skipped."
 msgstr "Saluran sudah tidak ada di Postiz; dilewati."
 
-#: src/Sharing/ShareService.php:396
+#: src/Sharing/ShareService.php:442
 msgid "Channel is disabled in Postiz; skipped."
 msgstr "Saluran dinonaktifkan di Postiz; dilewati."
 
+#. translators: %s: network name.
+#: src/Sharing/ShareService.php:464
+#: build/settings.js:17
+#, js-format,php-format
+msgid "%s needs settings that this plugin cannot send yet; skipped."
+msgstr "%s memerlukan pengaturan yang belum dapat dikirim plugin ini; dilewati."
+
 #. translators: %s: list of missing settings.
-#: src/Sharing/ShareService.php:414
+#: src/Sharing/ShareService.php:481
 #, php-format
 msgid "Missing network settings (%s); skipped."
 msgstr "Pengaturan jaringan tidak lengkap (%s); dilewati."
 
-#: src/Sharing/ShareService.php:514
+#: src/Sharing/ShareService.php:581
 msgid "Pending posts cancelled in Postiz."
 msgstr "Unggahan yang tertunda dibatalkan di Postiz."
 
-#: src/Sharing/ShareService.php:562
+#: src/Sharing/ShareService.php:629
 msgid "The post is no longer published; nothing was sent."
 msgstr "Pos sudah tidak dipublikasikan; tidak ada yang dikirim."
 
-#: src/Sharing/ShareService.php:595
+#: src/Sharing/ShareService.php:639
+msgid "Postiz rejected the request because of one channel; sending each channel on its own."
+msgstr "Postiz menolak permintaan karena satu saluran; setiap saluran dikirim secara terpisah."
+
+#: src/Sharing/ShareService.php:673
 msgid "Postiz accepted the request but did not return the post; check it in Postiz."
 msgstr "Postiz menerima permintaan tetapi tidak mengembalikan unggahannya; periksa di Postiz."
 
 #. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
-#: src/Sharing/ShareService.php:611
+#: src/Sharing/ShareService.php:689
 #, php-format
 msgid "Sent to Postiz: %1$d channel, %2$s."
 msgid_plural "Sent to Postiz: %1$d channels, %2$s."
 msgstr[0] "Dikirim ke Postiz: %1$d saluran, %2$s."
 msgstr[1] "Dikirim ke Postiz: %1$d saluran, %2$s."
 
-#: src/Sharing/ShareService.php:614
+#: src/Sharing/ShareService.php:692
 msgid "scheduled"
 msgstr "terjadwal"
 
-#: src/Sharing/ShareService.php:615
+#: src/Sharing/ShareService.php:693
 msgid "as a draft"
 msgstr "sebagai draf"
 
-#: src/Sharing/ShareService.php:616
+#: src/Sharing/ShareService.php:694
 msgid "to publish now"
 msgstr "untuk dipublikasikan sekarang"
 
 #. translators: 1: error message, 2: attempt number, 3: max attempts.
-#: src/Sharing/ShareService.php:679
+#: src/Sharing/ShareService.php:757
 #, php-format
 msgid "%1$s Retrying (%2$d of %3$d)."
 msgstr "%1$s Mencoba lagi (%2$d dari %3$d)."
 
-#: src/Sharing/ShareService.php:938
+#: src/Sharing/ShareService.php:1016
 msgid "Unexpected upload response."
 msgstr "Respons unggahan tidak terduga."
 
 #. translators: %s: error message.
-#: src/Sharing/ShareService.php:942
+#: src/Sharing/ShareService.php:1020
 #, php-format
 msgid "Postiz could not fetch an image (%s). Sent without it."
 msgstr "Postiz tidak dapat mengambil gambar (%s). Dikirim tanpa gambar tersebut."
@@ -765,7 +828,7 @@ msgstr[0] "%d saluran yang dipilih sudah tidak ada di Postiz dan akan dilewati."
 msgstr[1] "%d saluran yang dipilih sudah tidak ada di Postiz dan akan dilewati."
 
 #: build/editor-panel.js:5
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Remove them"
 msgstr "Hapus saluran tersebut"
 
@@ -993,13 +1056,13 @@ msgid "Empty: uses the text for all channels."
 msgstr "Kosong: menggunakan teks untuk semua saluran."
 
 #: build/editor-panel.js:8
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "characters"
 msgstr "karakter"
 
 #. translators: %d: number of parts in a thread.
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 #, js-format
 msgid "Thread of %d part."
 msgid_plural "Thread of %d parts."
@@ -1007,13 +1070,13 @@ msgstr[0] "Utas berisi %d bagian."
 msgstr[1] "Utas berisi %d bagian."
 
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 msgid "Longer than the network allows: it will be shortened."
 msgstr "Lebih panjang dari yang diizinkan jaringan: teks akan dipersingkat."
 
 #. translators: 1: reason, 2: number of channels.
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 #, js-format
 msgid "%1$s (%2$d channel)"
 msgid_plural "%1$s (%2$d channels)"
@@ -1021,7 +1084,7 @@ msgstr[0] "%1$s (%2$d saluran)"
 msgstr[1] "%1$s (%2$d saluran)"
 
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "This post does not match the profile conditions and will not be shared."
 msgstr "Pos ini tidak sesuai dengan ketentuan profil dan tidak akan dibagikan."
 
@@ -1255,7 +1318,7 @@ msgstr "Bagikan pos ini"
 
 #: build/editor-panel.js:20
 #: build/log.js:1
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message"
 msgstr "Pesan"
 
@@ -1288,7 +1351,7 @@ msgid "Image upload"
 msgstr "Unggah gambar"
 
 #: build/log.js:1
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Webhook"
 msgstr "Webhook"
 
@@ -1395,7 +1458,7 @@ msgstr[0] "%d saluran tidak ada di instans Postiz Anda. Tinjau profil untuk meng
 msgstr[1] "%d saluran tidak ada di instans Postiz Anda. Tinjau profil untuk menghapusnya."
 
 #: build/settings.js:5
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Publishing profiles"
 msgstr "Profil publikasi"
 
@@ -1719,141 +1782,145 @@ msgid "Tags"
 msgstr "Tag"
 
 #. translators: %d: character limit of the network.
-#: build/settings.js:17
+#: build/settings.js:18
 #, js-format
 msgid "Template for this channel (limit: %d characters)"
 msgstr "Template untuk saluran ini (batas: %d karakter)"
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Template for this channel"
 msgstr "Template untuk saluran ini"
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Empty = common template"
 msgstr "Kosong = template umum"
 
-#: build/settings.js:17
+#: build/settings.js:18
+msgid "Choose one"
+msgstr "Pilih salah satu"
+
+#: build/settings.js:18
 msgid "Default"
 msgstr "Standar"
 
 #. translators: %s: post type label, e.g. Posts.
-#: build/settings.js:18
+#: build/settings.js:19
 #, js-format
 msgid "Share %s when they are published"
 msgstr "Bagikan %s saat dipublikasikan"
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
 msgstr "Berbagi aktif, tetapi tidak ada saluran yang dicentang, sehingga tidak ada yang akan dikirim. Pilih setidaknya satu saluran di bawah."
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
 msgstr "Belum ada saluran di Postiz. Tambahkan di Postiz, lalu muat ulang halaman ini."
 
 #. translators: %d: number of channels.
-#: build/settings.js:19
+#: build/settings.js:20
 #, js-format
 msgid "%d channel of this profile no longer exists in Postiz and is skipped."
 msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
 msgstr[0] "%d saluran dari profil ini sudah tidak ada di Postiz dan dilewati."
 msgstr[1] "%d saluran dari profil ini sudah tidak ada di Postiz dan dilewati."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message template"
 msgstr "Template pesan"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
 msgstr "Gunakan “Sisipkan tag” untuk data pos. Penyaring seperti |limit:100, |words:30, |upper, |hashtag, atau |default:text ditulis di dalam tag. Baris berisi --- memulai bagian utas yang baru."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Optional. A channel without its own template uses the common one."
 msgstr "Opsional. Saluran tanpa template sendiri menggunakan template umum."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Delay in minutes"
 msgstr "Jeda dalam menit"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
 msgstr "Hingga 10 gambar; setiap jaringan mendapat sebanyak yang diterimanya (X 4, LinkedIn 9, Instagram 10, Pinterest 1). Penyunting dapat memilih gambar lain untuk setiap pos."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Let editors share a post again after updating it"
 msgstr "Izinkan penyunting membagikan ulang pos setelah memperbaruinya"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Conditions"
 msgstr "Ketentuan"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Links and tags"
 msgstr "Tautan dan tag"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
 msgstr "Tambahkan parameter UTM ke {url} (utm_source = jaringan, utm_medium = social)"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Accepts tags, e.g. {slug}."
 msgstr "Menerima tag, misalnya {slug}."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Shorten links with Postiz"
 msgstr "Persingkat tautan dengan Postiz"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Tag the posts in Postiz with the post categories"
 msgstr "Beri tag pada unggahan di Postiz dengan kategori pos"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Test this profile"
 msgstr "Uji profil ini"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
 msgstr "Pilih pos untuk melihat pesan yang akan dikirim oleh profil yang tersimpan. Tidak ada yang dikirim."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save the profile to test your latest changes."
 msgstr "Simpan profil untuk menguji perubahan terbaru Anda."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Type to search a post…"
 msgstr "Ketik untuk mencari pos…"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "No channels selected."
 msgstr "Tidak ada saluran yang dipilih."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connect Postiz first (Connection tab)."
 msgstr "Sambungkan Postiz terlebih dahulu (tab Koneksi)."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "sharing on"
 msgstr "berbagi aktif"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
 msgstr "Satu profil per tipe konten: aktifkan berbagi, pilih saluran, sesuaikan pesan, lalu simpan. Setelah itu, pos akan dibagikan saat Anda memublikasikannya."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save profiles"
 msgstr "Simpan profil"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Unsaved changes"
 msgstr "Perubahan belum disimpan"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Profiles saved."
 msgstr "Profil telah disimpan."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connection"
 msgstr "Koneksi"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Advanced"
 msgstr "Tingkat lanjut"

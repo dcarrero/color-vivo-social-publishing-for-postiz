@@ -1,5 +1,6 @@
 import {
 	CheckboxControl,
+	Notice,
 	PanelBody,
 	SelectControl,
 	TextControl,
@@ -12,12 +13,13 @@ import TemplateField from '../../common/TemplateField';
 /**
  * Template and network settings for one channel of a profile.
  *
- * @param {Object}   props          Props.
- * @param {Object}   props.channel  Channel.
- * @param {Object}   props.options  { template, settings } for this channel.
- * @param {Object[]} props.fields   Network setting fields (from ProviderRules).
- * @param {?number}  props.limit    Character limit of the network.
- * @param {Function} props.onChange Receives the new options.
+ * @param {Object}   props             Props.
+ * @param {Object}   props.channel     Channel.
+ * @param {Object}   props.options     { template, settings } for this channel.
+ * @param {Object[]} props.fields      Network setting fields (from ProviderRules).
+ * @param {?number}  props.limit       Character limit of the network.
+ * @param {boolean}  props.unsupported Whether the plugin cannot send to this network.
+ * @param {Function} props.onChange    Receives the new options.
  * @return {Element} Panel.
  */
 export default function NetworkOptions( {
@@ -25,6 +27,7 @@ export default function NetworkOptions( {
 	options,
 	fields,
 	limit,
+	unsupported,
 	onChange,
 } ) {
 	const settings = options.settings || {};
@@ -45,6 +48,18 @@ export default function NetworkOptions( {
 
 	return (
 		<PanelBody title={ title } initialOpen={ false }>
+			{ unsupported && (
+				<Notice status="warning" isDismissible={ false }>
+					{ sprintf(
+						/* translators: %s: network name. */
+						__(
+							'%s needs settings that this plugin cannot send yet; skipped.',
+							'color-vivo-social-publishing-for-postiz'
+						),
+						network( channel.identifier ).label
+					) }
+				</Notice>
+			) }
 			<TemplateField
 				label={
 					limit
@@ -89,15 +104,22 @@ export default function NetworkOptions( {
 					return (
 						<SelectControl
 							key={ key }
-							label={ field.label }
+							label={
+								field.label + ( field.required ? ' *' : '' )
+							}
 							value={ settings[ key ] ?? '' }
 							options={ [
 								{
 									value: '',
-									label: __(
-										'Default',
-										'color-vivo-social-publishing-for-postiz'
-									),
+									label: field.required
+										? __(
+												'Choose one',
+												'color-vivo-social-publishing-for-postiz'
+											)
+										: __(
+												'Default',
+												'color-vivo-social-publishing-for-postiz'
+											),
 								},
 								...Object.entries( field.options || {} ).map(
 									( [ value, label ] ) => ( { value, label } )

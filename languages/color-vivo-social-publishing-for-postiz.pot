@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Color Vivo
+# Copyright (C) 2027 Color Vivo
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-05T10:13:04+00:00\n"
-"Project-Id-Version: Color Vivo Social Publishing for Postiz 1.0.1 1.0.1\n"
+"POT-Creation-Date: 2027-01-01T09:44:12+00:00\n"
+"Project-Id-Version: Color Vivo Social Publishing for Postiz 1.0.3 1.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/color-vivo-social-publishing-for-postiz\n"
 "X-Domain: color-vivo-social-publishing-for-postiz\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -18,7 +18,7 @@ msgstr ""
 #: color-vivo-social-publishing-for-postiz.php:3
 #: src/Admin/SettingsPage.php:44
 #: src/Admin/SettingsPage.php:89
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Color Vivo Social Publishing for Postiz"
 msgstr ""
 
@@ -145,8 +145,15 @@ msgstr ""
 
 #: src/Admin/ClassicMetabox.php:84
 #: build/editor-panel.js:20
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Channels"
+msgstr ""
+
+#: src/Admin/ClassicMetabox.php:88
+#: build/editor-panel.js:4
+#: build/log.js:1
+#: build/settings.js:7
+msgid "Reconnect it in Postiz"
 msgstr ""
 
 #: src/Admin/ClassicMetabox.php:96
@@ -179,7 +186,7 @@ msgstr ""
 #: src/Admin/ClassicMetabox.php:104
 #: build/editor-panel.js:18
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "When"
 msgstr ""
 
@@ -208,7 +215,7 @@ msgstr[1] ""
 #: src/Admin/ClassicMetabox.php:127
 #: build/editor-panel.js:6
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Images"
 msgstr ""
 
@@ -289,7 +296,7 @@ msgstr ""
 #: src/Admin/ErrorAlerts.php:257
 #: build/log.js:1
 #: build/settings.js:9
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "(no title)"
 msgstr ""
 
@@ -408,7 +415,7 @@ msgstr ""
 
 #: src/Postiz/ChannelRepository.php:79
 #: src/Rest/ConnectionController.php:293
-#: src/Sharing/ShareService.php:283
+#: src/Sharing/ShareService.php:329
 msgid "Postiz is not configured yet."
 msgstr ""
 
@@ -442,92 +449,133 @@ msgstr ""
 msgid "%d · Unexpected response from Postiz."
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:129
+#: src/Postiz/ProviderRules.php:187
 msgid "Who can reply"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:131
+#: src/Postiz/ProviderRules.php:189
+#: src/Postiz/ProviderRules.php:243
 msgid "Everyone"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:132
+#: src/Postiz/ProviderRules.php:190
 msgid "Accounts you follow"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:133
+#: src/Postiz/ProviderRules.php:191
 msgid "Mentioned accounts"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:134
+#: src/Postiz/ProviderRules.php:192
 msgid "Subscribers"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:135
+#: src/Postiz/ProviderRules.php:193
 msgid "Verified accounts"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:140
+#: src/Postiz/ProviderRules.php:198
 msgid "Community URL (optional)"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:146
+#: src/Postiz/ProviderRules.php:204
 msgid "Show several images as a carousel"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:152
+#: src/Postiz/ProviderRules.php:210
 msgid "Publish as"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:154
+#: src/Postiz/ProviderRules.php:212
 msgctxt "Instagram publication type"
 msgid "Post"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:155
+#: src/Postiz/ProviderRules.php:213
 msgctxt "Instagram publication type"
 msgid "Story"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:162
+#: src/Postiz/ProviderRules.php:220
 msgid "Board ID"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:169
+#: src/Postiz/ProviderRules.php:227
+msgid "Discord channel ID"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:234
+msgid "Slack channel ID"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:241
+msgid "Who can see the post"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:244
+msgid "Friends (you follow each other)"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:245
+msgid "Followers"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:246
+msgid "Only you"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:252
+msgid "How to publish"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:254
+msgid "Publish directly"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:255
+msgid "Send to the TikTok app inbox, to finish it there"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:260
+msgid "Allow comments"
+msgstr ""
+
+#: src/Postiz/ProviderRules.php:266
 msgid "Post type"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:170
+#: src/Postiz/ProviderRules.php:267
 msgctxt "Google Business publication type"
 msgid "Update"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:174
+#: src/Postiz/ProviderRules.php:271
 msgid "Button"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:176
+#: src/Postiz/ProviderRules.php:273
 #: build/editor-panel.js:4
 #: build/editor-panel.js:6
 msgid "None"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:177
+#: src/Postiz/ProviderRules.php:274
 msgid "Learn more"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:178
+#: src/Postiz/ProviderRules.php:275
 msgid "Book"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:179
+#: src/Postiz/ProviderRules.php:276
 msgid "Order"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:180
+#: src/Postiz/ProviderRules.php:277
 msgid "Shop"
 msgstr ""
 
-#: src/Postiz/ProviderRules.php:181
+#: src/Postiz/ProviderRules.php:278
 msgid "Sign up"
 msgstr ""
 
@@ -604,94 +652,109 @@ msgstr ""
 msgid "Postiz is not configured; nothing was sent."
 msgstr ""
 
-#: src/Sharing/ShareService.php:151
+#: src/Sharing/ShareService.php:157
 msgid "Same content was already sent; skipped to avoid a duplicate."
 msgstr ""
 
-#: src/Sharing/ShareService.php:161
+#: src/Sharing/ShareService.php:167
 msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
 msgstr ""
 
-#: src/Sharing/ShareService.php:175
+#: src/Sharing/ShareService.php:190
 msgid "This network needs an image and the post has none; skipped."
 msgstr ""
 
+#: src/Sharing/ShareService.php:248
+msgid "The channel is disconnected: reconnect it in Postiz and try again."
+msgstr ""
+
 #. translators: %s: post type name.
-#: src/Sharing/ShareService.php:288
+#: src/Sharing/ShareService.php:334
 #, php-format
 msgid "Sharing is turned off in the publishing profile for \"%s\"."
 msgstr ""
 
-#: src/Sharing/ShareService.php:292
+#: src/Sharing/ShareService.php:338
 msgid "Sharing is turned off for this post."
 msgstr ""
 
-#: src/Sharing/ShareService.php:296
+#: src/Sharing/ShareService.php:342
 msgid "The post is not published yet."
 msgstr ""
 
-#: src/Sharing/ShareService.php:300
+#: src/Sharing/ShareService.php:346
 msgid "The post is password protected; its text is not shared."
 msgstr ""
 
-#: src/Sharing/ShareService.php:387
+#: src/Sharing/ShareService.php:433
 msgid "Channel no longer exists in Postiz; skipped."
 msgstr ""
 
-#: src/Sharing/ShareService.php:396
+#: src/Sharing/ShareService.php:442
 msgid "Channel is disabled in Postiz; skipped."
 msgstr ""
 
+#. translators: %s: network name.
+#: src/Sharing/ShareService.php:464
+#: build/settings.js:17
+#, js-format,php-format
+msgid "%s needs settings that this plugin cannot send yet; skipped."
+msgstr ""
+
 #. translators: %s: list of missing settings.
-#: src/Sharing/ShareService.php:414
+#: src/Sharing/ShareService.php:481
 #, php-format
 msgid "Missing network settings (%s); skipped."
 msgstr ""
 
-#: src/Sharing/ShareService.php:514
+#: src/Sharing/ShareService.php:581
 msgid "Pending posts cancelled in Postiz."
 msgstr ""
 
-#: src/Sharing/ShareService.php:562
+#: src/Sharing/ShareService.php:629
 msgid "The post is no longer published; nothing was sent."
 msgstr ""
 
-#: src/Sharing/ShareService.php:595
+#: src/Sharing/ShareService.php:639
+msgid "Postiz rejected the request because of one channel; sending each channel on its own."
+msgstr ""
+
+#: src/Sharing/ShareService.php:673
 msgid "Postiz accepted the request but did not return the post; check it in Postiz."
 msgstr ""
 
 #. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
-#: src/Sharing/ShareService.php:611
+#: src/Sharing/ShareService.php:689
 #, php-format
 msgid "Sent to Postiz: %1$d channel, %2$s."
 msgid_plural "Sent to Postiz: %1$d channels, %2$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Sharing/ShareService.php:614
+#: src/Sharing/ShareService.php:692
 msgid "scheduled"
 msgstr ""
 
-#: src/Sharing/ShareService.php:615
+#: src/Sharing/ShareService.php:693
 msgid "as a draft"
 msgstr ""
 
-#: src/Sharing/ShareService.php:616
+#: src/Sharing/ShareService.php:694
 msgid "to publish now"
 msgstr ""
 
 #. translators: 1: error message, 2: attempt number, 3: max attempts.
-#: src/Sharing/ShareService.php:679
+#: src/Sharing/ShareService.php:757
 #, php-format
 msgid "%1$s Retrying (%2$d of %3$d)."
 msgstr ""
 
-#: src/Sharing/ShareService.php:938
+#: src/Sharing/ShareService.php:1016
 msgid "Unexpected upload response."
 msgstr ""
 
 #. translators: %s: error message.
-#: src/Sharing/ShareService.php:942
+#: src/Sharing/ShareService.php:1020
 #, php-format
 msgid "Postiz could not fetch an image (%s). Sent without it."
 msgstr ""
@@ -766,7 +829,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: build/editor-panel.js:5
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Remove them"
 msgstr ""
 
@@ -994,13 +1057,13 @@ msgid "Empty: uses the text for all channels."
 msgstr ""
 
 #: build/editor-panel.js:8
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "characters"
 msgstr ""
 
 #. translators: %d: number of parts in a thread.
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 #, js-format
 msgid "Thread of %d part."
 msgid_plural "Thread of %d parts."
@@ -1008,13 +1071,13 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 msgid "Longer than the network allows: it will be shortened."
 msgstr ""
 
 #. translators: 1: reason, 2: number of channels.
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 #, js-format
 msgid "%1$s (%2$d channel)"
 msgid_plural "%1$s (%2$d channels)"
@@ -1022,7 +1085,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "This post does not match the profile conditions and will not be shared."
 msgstr ""
 
@@ -1256,7 +1319,7 @@ msgstr ""
 
 #: build/editor-panel.js:20
 #: build/log.js:1
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message"
 msgstr ""
 
@@ -1289,7 +1352,7 @@ msgid "Image upload"
 msgstr ""
 
 #: build/log.js:1
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Webhook"
 msgstr ""
 
@@ -1396,7 +1459,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: build/settings.js:5
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Publishing profiles"
 msgstr ""
 
@@ -1720,141 +1783,145 @@ msgid "Tags"
 msgstr ""
 
 #. translators: %d: character limit of the network.
-#: build/settings.js:17
+#: build/settings.js:18
 #, js-format
 msgid "Template for this channel (limit: %d characters)"
 msgstr ""
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Template for this channel"
 msgstr ""
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Empty = common template"
 msgstr ""
 
-#: build/settings.js:17
+#: build/settings.js:18
+msgid "Choose one"
+msgstr ""
+
+#: build/settings.js:18
 msgid "Default"
 msgstr ""
 
 #. translators: %s: post type label, e.g. Posts.
-#: build/settings.js:18
+#: build/settings.js:19
 #, js-format
 msgid "Share %s when they are published"
 msgstr ""
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
 msgstr ""
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
 msgstr ""
 
 #. translators: %d: number of channels.
-#: build/settings.js:19
+#: build/settings.js:20
 #, js-format
 msgid "%d channel of this profile no longer exists in Postiz and is skipped."
 msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
 msgstr[0] ""
 msgstr[1] ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message template"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Optional. A channel without its own template uses the common one."
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Delay in minutes"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Let editors share a post again after updating it"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Conditions"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Links and tags"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Accepts tags, e.g. {slug}."
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Shorten links with Postiz"
 msgstr ""
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Tag the posts in Postiz with the post categories"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Test this profile"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save the profile to test your latest changes."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Type to search a post…"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "No channels selected."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connect Postiz first (Connection tab)."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "sharing on"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save profiles"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Unsaved changes"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Profiles saved."
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connection"
 msgstr ""
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Advanced"
 msgstr ""

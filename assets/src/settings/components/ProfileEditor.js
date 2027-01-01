@@ -194,6 +194,9 @@ export default function ProfileEditor( {
 								}
 								fields={ settings.fields[ channel.identifier ] }
 								limit={ settings.limits[ channel.identifier ] }
+								unsupported={ settings.unsupported?.includes(
+									channel.identifier
+								) }
 								onChange={ ( options ) =>
 									update( {
 										channel_options: {

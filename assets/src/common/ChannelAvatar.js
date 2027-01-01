@@ -1,4 +1,5 @@
 import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 
 import { network } from './networks';
 import './channel.css';
@@ -48,13 +49,22 @@ export default function ChannelAvatar( { channel, size = 28 } ) {
  * @return {Element} Label.
  */
 export function ChannelLabel( { channel, note } ) {
+	const text =
+		note ||
+		( channel.refresh_needed
+			? __(
+					'Reconnect it in Postiz',
+					'color-vivo-social-publishing-for-postiz'
+				)
+			: '' );
+
 	return (
 		<span className="socialrelaycvi-channel">
 			<ChannelAvatar channel={ channel } />
 			<span className="socialrelaycvi-channel__text">
 				<strong>{ channel.name }</strong>
-				<span className={ note ? 'is-note' : '' }>
-					{ note || network( channel.identifier ).label }
+				<span className={ text ? 'is-note' : '' }>
+					{ text || network( channel.identifier ).label }
 				</span>
 			</span>
 		</span>

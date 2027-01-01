@@ -30,10 +30,11 @@ final class ProviderRules {
 			'instagram', 'instagram-standalone' => array( 'Instagram', '#D62976' ),
 			'facebook'                          => array( 'Facebook', '#1877F2' ),
 			'pinterest'                         => array( 'Pinterest', '#E60023' ),
-			'tiktok'                            => array( 'TikTok', '#000000' ),
+			'tiktok', 'tiktok-business'         => array( 'TikTok', '#000000' ),
 			'youtube'                           => array( 'YouTube', '#FF0000' ),
 			'telegram'                          => array( 'Telegram', '#229ED9' ),
 			'discord'                           => array( 'Discord', '#5865F2' ),
+			'slack'                             => array( 'Slack', '#4A154B' ),
 			'gmb'                               => array( 'Google Business', '#4285F4' ),
 			'reddit'                            => array( 'Reddit', '#FF4500' ),
 			default                             => array( $identifier, '#5B3DF5' ),
@@ -47,6 +48,7 @@ final class ProviderRules {
 
 	/**
 	 * Character limit per post, or null when the network has no practical limit.
+	 * Postiz rejects the whole request when one channel is over its own limit, so these match its maxLength().
 	 *
 	 * @param string $identifier Postiz provider identifier (x, bluesky, linkedin-page…).
 	 */
@@ -56,11 +58,14 @@ final class ProviderRules {
 			'bluesky'                              => 300,
 			'mastodon', 'threads'                  => 500,
 			'instagram', 'instagram-standalone'    => 2200,
-			'tiktok'                               => 2200,
+			'tiktok'                               => 2000,
+			'tiktok-business'                      => 2200,
 			'linkedin', 'linkedin-page'            => 3000,
 			'pinterest'                            => 500,
 			'gmb'                                  => 1500,
-			'discord'                              => 2000,
+			'discord'                              => 1980,
+			'vk'                                   => 2048,
+			'wrapcast', 'warpcast'                 => 800,
 			'telegram'                             => 4096,
 			default                                => null,
 		};
@@ -75,7 +80,7 @@ final class ProviderRules {
 		return match ( $identifier ) {
 			'pinterest', 'gmb'                                                => 1,
 			'linkedin', 'linkedin-page'                                       => 9,
-			'instagram', 'instagram-standalone', 'facebook', 'threads', 'tiktok' => 10,
+			'instagram', 'instagram-standalone', 'facebook', 'threads', 'tiktok', 'tiktok-business' => 10,
 			default                                                           => 4,
 		};
 	}
@@ -86,7 +91,19 @@ final class ProviderRules {
 	 * @param string $identifier Provider identifier.
 	 */
 	public static function requires_media( string $identifier ): bool {
-		return in_array( $identifier, array( 'instagram', 'instagram-standalone', 'pinterest', 'tiktok', 'youtube' ), true );
+		return in_array( $identifier, array( 'instagram', 'instagram-standalone', 'pinterest', 'tiktok', 'tiktok-business', 'youtube' ), true );
+	}
+
+	/**
+	 * Whether the plugin can send everything Postiz requires for the network.
+	 *
+	 * These need a video, a subreddit, an article title, a list… that a profile cannot set yet.
+	 * Postiz answers 400 to a request that carries one of them without those settings.
+	 *
+	 * @param string $identifier Provider identifier.
+	 */
+	public static function is_supported( string $identifier ): bool {
+		return ! in_array( $identifier, array( 'youtube', 'reddit', 'lemmy', 'dribbble', 'medium', 'devto', 'hashnode', 'wordpress', 'listmonk', 'skool', 'whop' ), true );
 	}
 
 	/**
@@ -107,10 +124,51 @@ final class ProviderRules {
 				'collaborators' => array(),
 			),
 			'linkedin', 'linkedin-page'         => array( 'post_as_images_carousel' => false ),
+			// Every key is required by Postiz. The privacy level has no default: the site owner chooses it.
+			'tiktok', 'tiktok-business'         => array(
+				'duet'                   => false,
+				'stitch'                 => false,
+				'comment'                => false,
+				'autoAddMusic'           => 'no',
+				'brand_content_toggle'   => false,
+				'brand_organic_toggle'   => false,
+				'content_posting_method' => 'DIRECT_POST',
+			),
+			'mewe'                              => array( 'postType' => 'timeline' ),
 			default                             => array(),
 		};
 
 		return array( '__type' => $identifier ) + $settings;
+	}
+
+	/**
+	 * Settings that depend on the post: completes or drops what Postiz would reject or ignore.
+	 *
+	 * @param string               $identifier  Provider identifier.
+	 * @param array<string, mixed> $settings    Profile settings of the channel.
+	 * @param int                  $image_count Images that go with the post on this network.
+	 * @param string               $url         Post URL, with UTM parameters when the profile adds them.
+	 * @return array<string, mixed>
+	 */
+	public static function settings_for_post( string $identifier, array $settings, int $image_count, string $url ): array {
+		switch ( $identifier ) {
+			case 'linkedin':
+			case 'linkedin-page':
+				// Postiz refuses a carousel with fewer than two images.
+				if ( $image_count < 2 ) {
+					$settings['post_as_images_carousel'] = false;
+				}
+				break;
+
+			case 'gmb':
+				// Without a URL, Postiz publishes the post without its button.
+				if ( '' !== $url && ! in_array( $settings['callToActionType'] ?? 'NONE', array( '', 'NONE' ), true ) ) {
+					$settings += array( 'callToActionUrl' => $url );
+				}
+				break;
+		}
+
+		return $settings;
 	}
 
 	/**
@@ -161,6 +219,45 @@ final class ProviderRules {
 					'type'     => 'text',
 					'label'    => __( 'Board ID', 'color-vivo-social-publishing-for-postiz' ),
 					'required' => true,
+				),
+			),
+			'discord'                           => array(
+				'channel' => array(
+					'type'     => 'text',
+					'label'    => __( 'Discord channel ID', 'color-vivo-social-publishing-for-postiz' ),
+					'required' => true,
+				),
+			),
+			'slack'                             => array(
+				'channel' => array(
+					'type'     => 'text',
+					'label'    => __( 'Slack channel ID', 'color-vivo-social-publishing-for-postiz' ),
+					'required' => true,
+				),
+			),
+			'tiktok', 'tiktok-business'         => array(
+				'privacy_level'          => array(
+					'type'     => 'select',
+					'label'    => __( 'Who can see the post', 'color-vivo-social-publishing-for-postiz' ),
+					'options'  => array(
+						'PUBLIC_TO_EVERYONE'    => __( 'Everyone', 'color-vivo-social-publishing-for-postiz' ),
+						'MUTUAL_FOLLOW_FRIENDS' => __( 'Friends (you follow each other)', 'color-vivo-social-publishing-for-postiz' ),
+						'FOLLOWER_OF_CREATOR'   => __( 'Followers', 'color-vivo-social-publishing-for-postiz' ),
+						'SELF_ONLY'             => __( 'Only you', 'color-vivo-social-publishing-for-postiz' ),
+					),
+					'required' => true,
+				),
+				'content_posting_method' => array(
+					'type'    => 'select',
+					'label'   => __( 'How to publish', 'color-vivo-social-publishing-for-postiz' ),
+					'options' => array(
+						'DIRECT_POST' => __( 'Publish directly', 'color-vivo-social-publishing-for-postiz' ),
+						'UPLOAD'      => __( 'Send to the TikTok app inbox, to finish it there', 'color-vivo-social-publishing-for-postiz' ),
+					),
+				),
+				'comment'                => array(
+					'type'  => 'bool',
+					'label' => __( 'Allow comments', 'color-vivo-social-publishing-for-postiz' ),
 				),
 			),
 			'gmb'                               => array(
@@ -251,6 +348,7 @@ final class ProviderRules {
 		return match ( $identifier ) {
 			'linkedin-page'        => 'linkedin',
 			'instagram-standalone' => 'instagram',
+			'tiktok-business'      => 'tiktok',
 			'gmb'                  => 'google_business',
 			default                => $identifier,
 		};

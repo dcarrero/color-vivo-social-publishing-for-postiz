@@ -14,9 +14,11 @@ const NETWORKS = {
 	facebook: { label: 'Facebook', color: '#1877F2' },
 	pinterest: { label: 'Pinterest', color: '#E60023' },
 	tiktok: { label: 'TikTok', color: '#000000' },
+	'tiktok-business': { label: 'TikTok', color: '#000000' },
 	youtube: { label: 'YouTube', color: '#FF0000' },
 	telegram: { label: 'Telegram', color: '#229ED9' },
 	discord: { label: 'Discord', color: '#5865F2' },
+	slack: { label: 'Slack', color: '#4A154B' },
 	gmb: { label: 'Google Business', color: '#4285F4' },
 	reddit: { label: 'Reddit', color: '#FF4500' },
 };
