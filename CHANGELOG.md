@@ -4,7 +4,7 @@ All notable changes to Color Vivo Social Publishing for Postiz. The format follo
 
 ## [Unreleased]
 
-## [1.0.3] - Unreleased
+## [1.0.3] - 2027-01-01
 
 Checked against the validation of Postiz 2.32.0. Postiz validates every channel of a request before creating anything, so one invalid channel rejected the post for all of them.
 
