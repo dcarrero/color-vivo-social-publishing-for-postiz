@@ -4,6 +4,23 @@ All notable changes to Color Vivo Social Publishing for Postiz. The format follo
 
 ## [Unreleased]
 
+## [1.0.3] - 2027-01-01
+
+Checked against the validation of Postiz 2.32.0. Postiz validates every channel of a request before creating anything, so one invalid channel rejected the post for all of them.
+
+### Added
+- Network settings for Discord and Slack (channel ID) and TikTok (who can see the post, publish directly or send to the app inbox, comments). Channels without a required setting are skipped with a notice.
+- Channels that Postiz reports as disconnected (`refreshNeeded`) show "Reconnect it in Postiz" in the profile, the editor and the classic metabox. "Publish now" records the error on that channel without sending it, after reading the channel list again; scheduled posts and drafts are still sent, since the channel can be reconnected in time.
+- Filter `socialrelaycvi_network_supported( $supported, $identifier, $post )`.
+
+### Fixed
+- When Postiz answers 400 to a request with several channels, each channel is sent on its own, so only the one that caused it fails.
+- YouTube, Reddit, Lemmy, Dribbble, Medium, Dev.to, Hashnode, WordPress, Listmonk, Skool and Whop need settings a profile cannot set: they are skipped with a notice instead of making the whole request fail.
+- LinkedIn carousel with fewer than two images: sent as a normal post.
+- Google Business button: the post URL (with its UTM parameters) is sent as `callToActionUrl`. Postiz drops the button without it.
+- Character limits: Discord 1,980 (was 2,000) and TikTok 2,000 (was 2,200). Added VK and Farcaster.
+- Farcaster (`wrapcast`) gets thread parts as a thread.
+
 ## [1.0.2] - 2026-12-19
 
 ### Changed

@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-05T10:13:05+00:00\n"
+"PO-Revision-Date: 2027-01-01T09:44:13+00:00\n"
 "POT-Creation-Date: 2026-12-05T10:05:10+00:00\n"
 "Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
 "Project-Id-Version: Plugins - Color Vivo Social Publishing for Postiz - Stable (latest release)\n"
@@ -17,7 +17,7 @@ msgstr ""
 #: color-vivo-social-publishing-for-postiz.php:3
 #: src/Admin/SettingsPage.php:44
 #: src/Admin/SettingsPage.php:89
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Color Vivo Social Publishing for Postiz"
 msgstr "Color Vivo Social Publishing for Postiz"
 
@@ -144,9 +144,16 @@ msgstr "المشاركة عند النشر"
 
 #: src/Admin/ClassicMetabox.php:84
 #: build/editor-panel.js:20
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Channels"
 msgstr "القنوات"
+
+#: src/Admin/ClassicMetabox.php:88
+#: build/editor-panel.js:4
+#: build/log.js:1
+#: build/settings.js:7
+msgid "Reconnect it in Postiz"
+msgstr "أعد ربطها في Postiz"
 
 #: src/Admin/ClassicMetabox.php:96
 #: src/Admin/ClassicMetabox.php:118
@@ -178,7 +185,7 @@ msgstr "مسودة في Postiz"
 #: src/Admin/ClassicMetabox.php:104
 #: build/editor-panel.js:18
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "When"
 msgstr "التوقيت"
 
@@ -211,7 +218,7 @@ msgstr[5] "%d صورة مختارة في محرر المكوّنات"
 #: src/Admin/ClassicMetabox.php:127
 #: build/editor-panel.js:6
 #: build/editor-panel.js:20
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Images"
 msgstr "الصور"
 
@@ -292,7 +299,7 @@ msgstr "فتح Postiz"
 #: src/Admin/ErrorAlerts.php:257
 #: build/log.js:1
 #: build/settings.js:9
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "(no title)"
 msgstr "(بدون عنوان)"
 
@@ -415,7 +422,7 @@ msgstr "انشر على الشبكات الاجتماعية عبر نسخة Post
 
 #: src/Postiz/ChannelRepository.php:79
 #: src/Rest/ConnectionController.php:293
-#: src/Sharing/ShareService.php:283
+#: src/Sharing/ShareService.php:329
 msgid "Postiz is not configured yet."
 msgstr "لم يتم إعداد Postiz بعد."
 
@@ -449,92 +456,133 @@ msgstr "429 · تم بلوغ حد معدل الطلبات لواجهة Postiz AP
 msgid "%d · Unexpected response from Postiz."
 msgstr "%d · استجابة غير متوقعة من Postiz."
 
-#: src/Postiz/ProviderRules.php:129
+#: src/Postiz/ProviderRules.php:187
 msgid "Who can reply"
 msgstr "من يمكنه الرد"
 
-#: src/Postiz/ProviderRules.php:131
+#: src/Postiz/ProviderRules.php:189
+#: src/Postiz/ProviderRules.php:243
 msgid "Everyone"
 msgstr "الجميع"
 
-#: src/Postiz/ProviderRules.php:132
+#: src/Postiz/ProviderRules.php:190
 msgid "Accounts you follow"
 msgstr "الحسابات التي تتابعها"
 
-#: src/Postiz/ProviderRules.php:133
+#: src/Postiz/ProviderRules.php:191
 msgid "Mentioned accounts"
 msgstr "الحسابات المُشار إليها"
 
-#: src/Postiz/ProviderRules.php:134
+#: src/Postiz/ProviderRules.php:192
 msgid "Subscribers"
 msgstr "المشتركون"
 
-#: src/Postiz/ProviderRules.php:135
+#: src/Postiz/ProviderRules.php:193
 msgid "Verified accounts"
 msgstr "الحسابات الموثّقة"
 
-#: src/Postiz/ProviderRules.php:140
+#: src/Postiz/ProviderRules.php:198
 msgid "Community URL (optional)"
 msgstr "رابط المجتمع (اختياري)"
 
-#: src/Postiz/ProviderRules.php:146
+#: src/Postiz/ProviderRules.php:204
 msgid "Show several images as a carousel"
 msgstr "عرض عدة صور على شكل عرض دوّار"
 
-#: src/Postiz/ProviderRules.php:152
+#: src/Postiz/ProviderRules.php:210
 msgid "Publish as"
 msgstr "النشر بصفة"
 
-#: src/Postiz/ProviderRules.php:154
+#: src/Postiz/ProviderRules.php:212
 msgctxt "Instagram publication type"
 msgid "Post"
 msgstr "منشور"
 
-#: src/Postiz/ProviderRules.php:155
+#: src/Postiz/ProviderRules.php:213
 msgctxt "Instagram publication type"
 msgid "Story"
 msgstr "قصة"
 
-#: src/Postiz/ProviderRules.php:162
+#: src/Postiz/ProviderRules.php:220
 msgid "Board ID"
 msgstr "معرّف اللوحة"
 
-#: src/Postiz/ProviderRules.php:169
+#: src/Postiz/ProviderRules.php:227
+msgid "Discord channel ID"
+msgstr "معرّف قناة Discord"
+
+#: src/Postiz/ProviderRules.php:234
+msgid "Slack channel ID"
+msgstr "معرّف قناة Slack"
+
+#: src/Postiz/ProviderRules.php:241
+msgid "Who can see the post"
+msgstr "من يمكنه رؤية المنشور"
+
+#: src/Postiz/ProviderRules.php:244
+msgid "Friends (you follow each other)"
+msgstr "الأصدقاء (متابعة متبادلة)"
+
+#: src/Postiz/ProviderRules.php:245
+msgid "Followers"
+msgstr "المتابعون"
+
+#: src/Postiz/ProviderRules.php:246
+msgid "Only you"
+msgstr "أنت فقط"
+
+#: src/Postiz/ProviderRules.php:252
+msgid "How to publish"
+msgstr "طريقة النشر"
+
+#: src/Postiz/ProviderRules.php:254
+msgid "Publish directly"
+msgstr "نشر مباشر"
+
+#: src/Postiz/ProviderRules.php:255
+msgid "Send to the TikTok app inbox, to finish it there"
+msgstr "إرسال إلى صندوق الوارد في تطبيق TikTok لإكماله هناك"
+
+#: src/Postiz/ProviderRules.php:260
+msgid "Allow comments"
+msgstr "السماح بالتعليقات"
+
+#: src/Postiz/ProviderRules.php:266
 msgid "Post type"
 msgstr "نوع المنشور"
 
-#: src/Postiz/ProviderRules.php:170
+#: src/Postiz/ProviderRules.php:267
 msgctxt "Google Business publication type"
 msgid "Update"
 msgstr "تحديث"
 
-#: src/Postiz/ProviderRules.php:174
+#: src/Postiz/ProviderRules.php:271
 msgid "Button"
 msgstr "الزر"
 
-#: src/Postiz/ProviderRules.php:176
+#: src/Postiz/ProviderRules.php:273
 #: build/editor-panel.js:4
 #: build/editor-panel.js:6
 msgid "None"
 msgstr "لا شيء"
 
-#: src/Postiz/ProviderRules.php:177
+#: src/Postiz/ProviderRules.php:274
 msgid "Learn more"
 msgstr "معرفة المزيد"
 
-#: src/Postiz/ProviderRules.php:178
+#: src/Postiz/ProviderRules.php:275
 msgid "Book"
 msgstr "الحجز"
 
-#: src/Postiz/ProviderRules.php:179
+#: src/Postiz/ProviderRules.php:276
 msgid "Order"
 msgstr "الطلب"
 
-#: src/Postiz/ProviderRules.php:180
+#: src/Postiz/ProviderRules.php:277
 msgid "Shop"
 msgstr "التسوّق"
 
-#: src/Postiz/ProviderRules.php:181
+#: src/Postiz/ProviderRules.php:278
 msgid "Sign up"
 msgstr "التسجيل"
 
@@ -611,64 +659,79 @@ msgstr "لا تطابق المقالة شروط ملف التعريف؛ لم ت�
 msgid "Postiz is not configured; nothing was sent."
 msgstr "لم يتم إعداد Postiz؛ لم يُرسَل أي شيء."
 
-#: src/Sharing/ShareService.php:151
+#: src/Sharing/ShareService.php:157
 msgid "Same content was already sent; skipped to avoid a duplicate."
 msgstr "أُرسِل المحتوى نفسه من قبل؛ تم التخطي لتجنب التكرار."
 
-#: src/Sharing/ShareService.php:161
+#: src/Sharing/ShareService.php:167
 msgid "The hourly limit of the Postiz API is almost used up; sending in 10 minutes."
 msgstr "الحد الأقصى للطلبات في الساعة لواجهة Postiz API على وشك النفاد؛ سيتم الإرسال بعد 10 دقائق."
 
-#: src/Sharing/ShareService.php:175
+#: src/Sharing/ShareService.php:190
 msgid "This network needs an image and the post has none; skipped."
 msgstr "تتطلب هذه الشبكة صورة والمقالة لا تحتوي على أي صورة؛ تم التخطي."
 
+#: src/Sharing/ShareService.php:248
+msgid "The channel is disconnected: reconnect it in Postiz and try again."
+msgstr "القناة غير متصلة: أعد ربطها في Postiz ثم حاول مرة أخرى."
+
 #. translators: %s: post type name.
-#: src/Sharing/ShareService.php:288
+#: src/Sharing/ShareService.php:334
 #, php-format
 msgid "Sharing is turned off in the publishing profile for \"%s\"."
 msgstr "المشاركة معطّلة في ملف تعريف النشر الخاص بـ «%s»."
 
-#: src/Sharing/ShareService.php:292
+#: src/Sharing/ShareService.php:338
 msgid "Sharing is turned off for this post."
 msgstr "المشاركة معطّلة لهذه المقالة."
 
-#: src/Sharing/ShareService.php:296
+#: src/Sharing/ShareService.php:342
 msgid "The post is not published yet."
 msgstr "لم تُنشر المقالة بعد."
 
-#: src/Sharing/ShareService.php:300
+#: src/Sharing/ShareService.php:346
 msgid "The post is password protected; its text is not shared."
 msgstr "المقالة محمية بكلمة مرور؛ لا يُشارَك نصها."
 
-#: src/Sharing/ShareService.php:387
+#: src/Sharing/ShareService.php:433
 msgid "Channel no longer exists in Postiz; skipped."
 msgstr "لم تعد القناة موجودة في Postiz؛ تم التخطي."
 
-#: src/Sharing/ShareService.php:396
+#: src/Sharing/ShareService.php:442
 msgid "Channel is disabled in Postiz; skipped."
 msgstr "القناة معطّلة في Postiz؛ تم التخطي."
 
+#. translators: %s: network name.
+#: src/Sharing/ShareService.php:464
+#: build/settings.js:17
+#, js-format,php-format
+msgid "%s needs settings that this plugin cannot send yet; skipped."
+msgstr "تحتاج %s إلى إعدادات لا تستطيع هذه الإضافة إرسالها بعد؛ تم التخطي."
+
 #. translators: %s: list of missing settings.
-#: src/Sharing/ShareService.php:414
+#: src/Sharing/ShareService.php:481
 #, php-format
 msgid "Missing network settings (%s); skipped."
 msgstr "إعدادات الشبكة ناقصة (%s)؛ تم التخطي."
 
-#: src/Sharing/ShareService.php:514
+#: src/Sharing/ShareService.php:581
 msgid "Pending posts cancelled in Postiz."
 msgstr "تم إلغاء المنشورات المعلّقة في Postiz."
 
-#: src/Sharing/ShareService.php:562
+#: src/Sharing/ShareService.php:629
 msgid "The post is no longer published; nothing was sent."
 msgstr "لم تعد المقالة منشورة؛ لم يُرسَل أي شيء."
 
-#: src/Sharing/ShareService.php:595
+#: src/Sharing/ShareService.php:639
+msgid "Postiz rejected the request because of one channel; sending each channel on its own."
+msgstr "رفض Postiz الطلب بسبب قناة واحدة؛ يتم إرسال كل قناة على حدة."
+
+#: src/Sharing/ShareService.php:673
 msgid "Postiz accepted the request but did not return the post; check it in Postiz."
 msgstr "قبِل Postiz الطلب لكنه لم يُعِد المنشور؛ تحقق منه في Postiz."
 
 #. translators: 1: number of channels, 2: how Postiz handles it, e.g. "to publish now".
-#: src/Sharing/ShareService.php:611
+#: src/Sharing/ShareService.php:689
 #, php-format
 msgid "Sent to Postiz: %1$d channel, %2$s."
 msgid_plural "Sent to Postiz: %1$d channels, %2$s."
@@ -679,30 +742,30 @@ msgstr[3] "أُرسِل إلى Postiz: %1$d قنوات، %2$s."
 msgstr[4] "أُرسِل إلى Postiz: %1$d قناة، %2$s."
 msgstr[5] "أُرسِل إلى Postiz: %1$d قناة، %2$s."
 
-#: src/Sharing/ShareService.php:614
+#: src/Sharing/ShareService.php:692
 msgid "scheduled"
 msgstr "مجدولة"
 
-#: src/Sharing/ShareService.php:615
+#: src/Sharing/ShareService.php:693
 msgid "as a draft"
 msgstr "كمسودة"
 
-#: src/Sharing/ShareService.php:616
+#: src/Sharing/ShareService.php:694
 msgid "to publish now"
 msgstr "للنشر الآن"
 
 #. translators: 1: error message, 2: attempt number, 3: max attempts.
-#: src/Sharing/ShareService.php:679
+#: src/Sharing/ShareService.php:757
 #, php-format
 msgid "%1$s Retrying (%2$d of %3$d)."
 msgstr "%1$s جاري إعادة المحاولة (%2$d من %3$d)."
 
-#: src/Sharing/ShareService.php:938
+#: src/Sharing/ShareService.php:1016
 msgid "Unexpected upload response."
 msgstr "استجابة رفع غير متوقعة."
 
 #. translators: %s: error message.
-#: src/Sharing/ShareService.php:942
+#: src/Sharing/ShareService.php:1020
 #, php-format
 msgid "Postiz could not fetch an image (%s). Sent without it."
 msgstr "تعذّر على Postiz جلب صورة (%s). أُرسِل من دونها."
@@ -785,7 +848,7 @@ msgstr[4] "%d قناة محددة لم تعد موجودة في Postiz وسيت�
 msgstr[5] "%d قناة محددة لم تعد موجودة في Postiz وسيتم تخطيها."
 
 #: build/editor-panel.js:5
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Remove them"
 msgstr "إزالتها"
 
@@ -1013,13 +1076,13 @@ msgid "Empty: uses the text for all channels."
 msgstr "فارغ: يُستخدم النص المشترك لجميع القنوات."
 
 #: build/editor-panel.js:8
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "characters"
 msgstr "حرف"
 
 #. translators: %d: number of parts in a thread.
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 #, js-format
 msgid "Thread of %d part."
 msgid_plural "Thread of %d parts."
@@ -1031,13 +1094,13 @@ msgstr[4] "سلسلة من %d جزءًا."
 msgstr[5] "سلسلة من %d جزء."
 
 #: build/editor-panel.js:9
-#: build/settings.js:20
+#: build/settings.js:21
 msgid "Longer than the network allows: it will be shortened."
 msgstr "أطول مما تسمح به الشبكة: سيتم اختصاره."
 
 #. translators: 1: reason, 2: number of channels.
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 #, js-format
 msgid "%1$s (%2$d channel)"
 msgid_plural "%1$s (%2$d channels)"
@@ -1049,7 +1112,7 @@ msgstr[4] "%1$s (%2$d قناة)"
 msgstr[5] "%1$s (%2$d قناة)"
 
 #: build/editor-panel.js:10
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "This post does not match the profile conditions and will not be shared."
 msgstr "لا تطابق هذه المقالة شروط ملف التعريف ولن تُشارَك."
 
@@ -1311,7 +1374,7 @@ msgstr "مشاركة هذه المقالة"
 
 #: build/editor-panel.js:20
 #: build/log.js:1
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message"
 msgstr "الرسالة"
 
@@ -1344,7 +1407,7 @@ msgid "Image upload"
 msgstr "رفع الصور"
 
 #: build/log.js:1
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Webhook"
 msgstr "خطاف الويب"
 
@@ -1455,7 +1518,7 @@ msgstr[4] "هناك %d قناة غير موجودة في نسخة Postiz الخ�
 msgstr[5] "هناك %d قناة غير موجودة في نسخة Postiz الخاصة بك. راجع ملفات التعريف لإزالتها."
 
 #: build/settings.js:5
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Publishing profiles"
 msgstr "ملفات تعريف النشر"
 
@@ -1795,39 +1858,43 @@ msgid "Tags"
 msgstr "الوسوم"
 
 #. translators: %d: character limit of the network.
-#: build/settings.js:17
+#: build/settings.js:18
 #, js-format
 msgid "Template for this channel (limit: %d characters)"
 msgstr "قالب هذه القناة (الحد: %d حرف)"
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Template for this channel"
 msgstr "قالب هذه القناة"
 
-#: build/settings.js:17
+#: build/settings.js:18
 msgid "Empty = common template"
 msgstr "فارغ = القالب المشترك"
 
-#: build/settings.js:17
+#: build/settings.js:18
+msgid "Choose one"
+msgstr "اختر واحدًا"
+
+#: build/settings.js:18
 msgid "Default"
 msgstr "افتراضي"
 
 #. translators: %s: post type label, e.g. Posts.
-#: build/settings.js:18
+#: build/settings.js:19
 #, js-format
 msgid "Share %s when they are published"
 msgstr "مشاركة %s عند نشرها"
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "Sharing is on but no channel is ticked, so nothing will be sent. Pick at least one channel below."
 msgstr "المشاركة مفعّلة لكن لم تُحدَّد أي قناة، لذا لن يُرسَل شيء. اختر قناة واحدة على الأقل أدناه."
 
-#: build/settings.js:18
+#: build/settings.js:19
 msgid "No channels in Postiz yet. Add them in Postiz and reload this page."
 msgstr "لا توجد قنوات في Postiz بعد. أضفها في Postiz ثم أعد تحميل هذه الصفحة."
 
 #. translators: %d: number of channels.
-#: build/settings.js:19
+#: build/settings.js:20
 #, js-format
 msgid "%d channel of this profile no longer exists in Postiz and is skipped."
 msgid_plural "%d channels of this profile no longer exist in Postiz and are skipped."
@@ -1838,102 +1905,102 @@ msgstr[3] "%d قنوات من ملف التعريف هذا لم تعد موجو�
 msgstr[4] "%d قناة من ملف التعريف هذا لم تعد موجودة في Postiz وسيتم تخطيها."
 msgstr[5] "%d قناة من ملف التعريف هذا لم تعد موجودة في Postiz وسيتم تخطيها."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Message template"
 msgstr "قالب الرسالة"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Use “Insert tag” for the post data. Filters such as |limit:100, |words:30, |upper, |hashtag or |default:text go inside a tag. A line with --- starts a new thread part."
 msgstr "استخدم «إدراج متغيّر» لبيانات المقالة. توضع عوامل التصفية مثل |limit:100 و|words:30 و|upper و|hashtag و|default:text داخل المتغيّر. والسطر الذي يحتوي على --- يبدأ جزءًا جديدًا من السلسلة."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Optional. A channel without its own template uses the common one."
 msgstr "اختياري. القناة التي ليس لها قالب خاص تستخدم القالب المشترك."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Delay in minutes"
 msgstr "المهلة بالدقائق"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Up to 10 images; each network gets as many as it accepts (X 4, LinkedIn 9, Instagram 10, Pinterest 1). The editor can choose others for each post."
 msgstr "حتى 10 صور؛ وتحصل كل شبكة على العدد الذي تقبله (4 في X، و9 في LinkedIn، و10 في Instagram، وواحدة في Pinterest). ويمكن للمحرر اختيار صور أخرى لكل مقالة."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Let editors share a post again after updating it"
 msgstr "السماح للمحررين بإعادة مشاركة المقالة بعد تحديثها"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Conditions"
 msgstr "الشروط"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Links and tags"
 msgstr "الروابط والوسوم"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Add UTM parameters to {url} (utm_source = network, utm_medium = social)"
 msgstr "إضافة معاملات UTM إلى {url} (utm_source = الشبكة، utm_medium = social)"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Accepts tags, e.g. {slug}."
 msgstr "يقبل المتغيرات، مثل {slug}."
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Shorten links with Postiz"
 msgstr "اختصار الروابط باستخدام Postiz"
 
-#: build/settings.js:19
+#: build/settings.js:20
 msgid "Tag the posts in Postiz with the post categories"
 msgstr "وسم المنشورات في Postiz بتصنيفات المقالة"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Test this profile"
 msgstr "اختبار ملف التعريف هذا"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Pick a post to see the messages the saved profile would send. Nothing is sent."
 msgstr "اختر مقالة لرؤية الرسائل التي سيرسلها ملف التعريف المحفوظ. لن يُرسَل أي شيء."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save the profile to test your latest changes."
 msgstr "احفظ ملف التعريف لاختبار آخر تغييراتك."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Type to search a post…"
 msgstr "اكتب للبحث عن مقالة…"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "No channels selected."
 msgstr "لم تُحدَّد أي قنوات."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connect Postiz first (Connection tab)."
 msgstr "اربط Postiz أولًا (تبويب «الاتصال»)."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "sharing on"
 msgstr "المشاركة مفعّلة"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "One profile per type of content: turn sharing on, pick the channels, adjust the message and save. Posts are then shared when you publish them."
 msgstr "ملف تعريف واحد لكل نوع محتوى: فعّل المشاركة، واختر القنوات، واضبط الرسالة، ثم احفظ. بعد ذلك تُشارَك المقالات عند نشرها."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Save profiles"
 msgstr "حفظ ملفات التعريف"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Unsaved changes"
 msgstr "تغييرات غير محفوظة"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Profiles saved."
 msgstr "تم حفظ ملفات التعريف."
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Connection"
 msgstr "الاتصال"
 
-#: build/settings.js:21
+#: build/settings.js:22
 msgid "Advanced"
 msgstr "متقدم"

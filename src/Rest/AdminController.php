@@ -508,11 +508,15 @@ final class AdminController implements Module {
 		$error      = is_wp_error( $channels ) ? $channels->get_error_message() : '';
 		$channels   = is_wp_error( $channels ) ? array() : $channels;
 
-		$fields = array();
-		$limits = array();
+		$fields     = array();
+		$limits     = array();
+		$no_support = array();
 		foreach ( $channels as $channel ) {
 			$fields[ $channel['identifier'] ] = ProviderRules::setting_fields( $channel['identifier'] );
 			$limits[ $channel['identifier'] ] = ProviderRules::char_limit( $channel['identifier'] );
+			if ( ! ProviderRules::is_supported( $channel['identifier'] ) ) {
+				$no_support[] = $channel['identifier'];
+			}
 		}
 
 		$profiles = array();
@@ -550,6 +554,7 @@ final class AdminController implements Module {
 			'profiles'      => $profiles,
 			'fields'        => $fields,
 			'limits'        => $limits,
+			'unsupported'   => array_values( array_unique( $no_support ) ),
 			'categories'    => is_array( $categories )
 				? array_values(
 					array_map(

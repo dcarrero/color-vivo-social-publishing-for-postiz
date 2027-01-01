@@ -33,7 +33,7 @@ final class ChannelRepository {
 	/**
 	 * Result of this request, so a page never asks Postiz twice.
 	 *
-	 * @var list<array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool}>|WP_Error|null
+	 * @var list<array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool, refresh_needed?: bool}>|WP_Error|null
 	 */
 	private array|WP_Error|null $memo = null;
 
@@ -52,7 +52,7 @@ final class ChannelRepository {
 	 * All channels, normalized.
 	 *
 	 * @param bool $refresh Skip the cache.
-	 * @return list<array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool}>|WP_Error
+	 * @return list<array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool, refresh_needed?: bool}>|WP_Error
 	 */
 	public function all( bool $refresh = false ): array|WP_Error {
 		$cache_key = $this->cache_key();
@@ -93,12 +93,14 @@ final class ChannelRepository {
 			}
 
 			$channels[] = array(
-				'id'         => (string) $item['id'],
-				'name'       => (string) ( $item['name'] ?? '' ),
-				'identifier' => (string) ( $item['identifier'] ?? '' ),
-				'picture'    => (string) ( $item['picture'] ?? '' ),
-				'profile'    => (string) ( $item['profile'] ?? '' ),
-				'disabled'   => ! empty( $item['disabled'] ),
+				'id'             => (string) $item['id'],
+				'name'           => (string) ( $item['name'] ?? '' ),
+				'identifier'     => (string) ( $item['identifier'] ?? '' ),
+				'picture'        => (string) ( $item['picture'] ?? '' ),
+				'profile'        => (string) ( $item['profile'] ?? '' ),
+				'disabled'       => ! empty( $item['disabled'] ),
+				// The account lost its session: Postiz accepts posts for it, and then they fail.
+				'refresh_needed' => ! empty( $item['refreshNeeded'] ),
 			);
 		}
 
@@ -113,7 +115,7 @@ final class ChannelRepository {
 	/**
 	 * Channels indexed by id.
 	 *
-	 * @return array<string, array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool}>|WP_Error
+	 * @return array<string, array{id: string, name: string, identifier: string, picture: string, profile: string, disabled: bool, refresh_needed?: bool}>|WP_Error
 	 */
 	public function by_id(): array|WP_Error {
 		$all = $this->all();

@@ -31,7 +31,7 @@ final class ShareService implements Module {
 	/**
 	 * Networks where Postiz publishes several value[] items as a thread.
 	 */
-	private const THREAD_NETWORKS = array( 'x', 'bluesky', 'mastodon', 'threads', 'nostr', 'warpcast' );
+	private const THREAD_NETWORKS = array( 'x', 'bluesky', 'mastodon', 'threads', 'nostr', 'wrapcast', 'warpcast' );
 
 	/**
 	 * Template engine.
@@ -122,6 +122,12 @@ final class ShareService implements Module {
 			return;
 		}
 
+		// The list may be 15 minutes old: ask again before giving up on a channel that was just reconnected.
+		if ( array() !== array_filter( $channels, static fn ( array $channel ): bool => ! empty( $channel['refresh_needed'] ) ) ) {
+			$fresh    = $this->plugin->channels->all( true );
+			$channels = is_wp_error( $fresh ) ? $channels : array_column( $fresh, null, 'id' );
+		}
+
 		$timing          = $this->timing( $post, $profile );
 		$profile['mode'] = $timing['mode'];
 
@@ -162,6 +168,14 @@ final class ShareService implements Module {
 			return;
 		}
 
+		// Scheduled posts and drafts still go: the channel can be reconnected before they are due.
+		if ( 'now' === $profile['mode'] ) {
+			$items = $this->without_disconnected( $post_id, $items, $channels, $hash, $attempt );
+			if ( array() === $items ) {
+				return;
+			}
+		}
+
 		$images = $this->upload_images( $client, $post, $image_ids, $attempt < self::MAX_ATTEMPTS );
 		if ( is_wp_error( $images ) ) {
 			// Postiz could not fetch an image for a passing reason: try the whole share again later.
@@ -169,14 +183,17 @@ final class ShareService implements Module {
 			return;
 		}
 
+		$context  = PostContext::for_post( $post );
 		$sendable = array();
 		foreach ( $items as $item ) {
 			if ( array() === $images && ProviderRules::requires_media( $item['identifier'] ) ) {
 				$log->error( 'share', __( 'This network needs an image and the post has none; skipped.', 'color-vivo-social-publishing-for-postiz' ), $post_id, $item['integration_id'] );
 				continue;
 			}
-			$item['images'] = array_slice( $images, 0, ProviderRules::max_images( $item['identifier'] ) );
-			$sendable[]     = $item;
+			$item['images']   = array_slice( $images, 0, ProviderRules::max_images( $item['identifier'] ) );
+			$url              = $this->channel_context( $context, $profile, $item['identifier'] )['url'] ?? '';
+			$item['settings'] = ProviderRules::settings_for_post( $item['identifier'], $item['settings'], count( $item['images'] ), is_string( $url ) ? $url : '' );
+			$sendable[]       = $item;
 		}
 		$items = $sendable;
 
@@ -204,6 +221,35 @@ final class ShareService implements Module {
 
 			$this->send( $client, $post, $items, $when, $type, $batch, $hash, $attempt, true, $request );
 		}
+	}
+
+	/**
+	 * Takes out the channels that have to be reconnected in Postiz, recording why on each one.
+	 *
+	 * @param int                                                                                                          $post_id  Post id.
+	 * @param list<array{integration_id: string, identifier: string, parts: list<string>, settings: array<string, mixed>}> $items    Channel items.
+	 * @param array<string, array<string, mixed>>                                                                          $channels Channels by id.
+	 * @param string                                                                                                       $hash     Content hash.
+	 * @param int                                                                                                          $attempt  Attempt number.
+	 * @return list<array{integration_id: string, identifier: string, parts: list<string>, settings: array<string, mixed>}>
+	 */
+	private function without_disconnected( int $post_id, array $items, array $channels, string $hash, int $attempt ): array {
+		$lost = static fn ( array $item ): bool => ! empty( $channels[ $item['integration_id'] ]['refresh_needed'] );
+
+		// A retry of the same share already has them on record.
+		if ( 1 === $attempt ) {
+			$this->record_error(
+				$post_id,
+				array_values( array_filter( $items, $lost ) ),
+				'',
+				$hash,
+				PayloadBuilder::TYPE_NOW,
+				time(),
+				new WP_Error( 'socialrelaycvi_refresh_needed', __( 'The channel is disconnected: reconnect it in Postiz and try again.', 'color-vivo-social-publishing-for-postiz' ) )
+			);
+		}
+
+		return array_values( array_filter( $items, static fn ( array $item ): bool => ! $lost( $item ) ) );
 	}
 
 	/**
@@ -399,12 +445,33 @@ final class ShareService implements Module {
 			}
 
 			$identifier = (string) $channel['identifier'];
-			$options    = $profile['channel_options'][ $channel_id ] ?? array(
+
+			/**
+			 * Filters whether the plugin sends posts to a network.
+			 *
+			 * Default false for networks that need settings a profile cannot set (YouTube, Reddit, Medium…).
+			 * Return true only if the socialrelaycvi_payload filter adds those settings.
+			 *
+			 * @param bool    $supported  Default decision.
+			 * @param string  $identifier Postiz provider identifier.
+			 * @param WP_Post $post       Post being shared.
+			 */
+			if ( ! apply_filters( 'socialrelaycvi_network_supported', ProviderRules::is_supported( $identifier ), $identifier, $post ) ) {
+				$skipped[] = array(
+					'integration_id' => $channel_id,
+					'code'           => 'unsupported',
+					/* translators: %s: network name. */
+					'reason'         => sprintf( __( '%s needs settings that this plugin cannot send yet; skipped.', 'color-vivo-social-publishing-for-postiz' ), ProviderRules::network( $identifier )['label'] ),
+				);
+				continue;
+			}
+
+			$options  = $profile['channel_options'][ $channel_id ] ?? array(
 				'template' => '',
 				'settings' => array(),
 			);
-			$settings   = (array) $options['settings'];
-			$missing    = ProviderRules::missing_required( $identifier, $settings );
+			$settings = (array) $options['settings'];
+			$missing  = ProviderRules::missing_required( $identifier, $settings );
 
 			if ( array() !== $missing ) {
 				$skipped[] = array(
@@ -564,6 +631,17 @@ final class ShareService implements Module {
 		}
 
 		$response = $client->create_posts( $payload );
+
+		// Postiz checks every channel before creating anything, and one bad channel rejects them all:
+		// send them one by one, so the error stays on the channel that caused it.
+		if ( is_wp_error( $response ) && 'socialrelaycvi_api_400' === $response->get_error_code() && count( $items ) > 1
+			&& RequestCounter::count() + count( $items ) <= RequestCounter::LIMIT ) {
+			$log->info( 'share', __( 'Postiz rejected the request because of one channel; sending each channel on its own.', 'color-vivo-social-publishing-for-postiz' ), $post->ID );
+			foreach ( $items as $item ) {
+				$this->send( $client, $post, array( $item ), $when, $type, $batch, $hash, $attempt, false, $request );
+			}
+			return;
+		}
 
 		if ( is_wp_error( $response ) ) {
 			if ( $retry ) {

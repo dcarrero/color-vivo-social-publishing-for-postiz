@@ -4,7 +4,7 @@ WordPress plugin that auto-publishes and schedules your content on social networ
 
 - On wordpress.org: https://wordpress.org/plugins/color-vivo-social-publishing-for-postiz/
 - Requires WordPress 7.0+ and PHP 8.2+.
-- Status: version 1.0.2 (see [CHANGELOG.md](CHANGELOG.md)).
+- Status: version 1.0.3 (see [CHANGELOG.md](CHANGELOG.md)).
 
 ## Features
 
@@ -74,7 +74,7 @@ add_filter( 'socialrelaycvi_modules', function ( array $modules, \SocialRelayCvi
 }, 10, 2 );
 ```
 
-Other hooks: `socialrelaycvi_gateway`, `socialrelaycvi_status_changed`, `socialrelaycvi_cancel_on_unpublish`, `socialrelaycvi_template_context`, `socialrelaycvi_payload`, `socialrelaycvi_should_share`, `socialrelaycvi_shared`, `socialrelaycvi_post_types`, `socialrelaycvi_allow_local_instance`, `socialrelaycvi_log_retention_days`.
+Other hooks: `socialrelaycvi_gateway`, `socialrelaycvi_status_changed`, `socialrelaycvi_cancel_on_unpublish`, `socialrelaycvi_template_context`, `socialrelaycvi_payload`, `socialrelaycvi_network_supported`, `socialrelaycvi_should_share`, `socialrelaycvi_shared`, `socialrelaycvi_post_types`, `socialrelaycvi_allow_local_instance`, `socialrelaycvi_log_retention_days`.
 
 ## Releases
 

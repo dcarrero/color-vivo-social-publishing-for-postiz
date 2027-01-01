@@ -85,7 +85,7 @@ final class ClassicMetabox implements Module {
 			<?php foreach ( $channels as $channel ) : ?>
 				<label style="display:block;margin:2px 0">
 					<input type="checkbox" name="socialrelaycvi[channels][]" value="<?php echo esc_attr( $channel['id'] ); ?>" <?php checked( in_array( $channel['id'], $selected, true ) ); ?> <?php disabled( $channel['disabled'] ); ?>>
-					<?php echo esc_html( $channel['name'] ); ?> <span class="description">· <?php echo esc_html( ProviderRules::network( (string) $channel['identifier'] )['label'] ); ?></span>
+					<?php echo esc_html( $channel['name'] ); ?> <span class="description">· <?php echo esc_html( ProviderRules::network( (string) $channel['identifier'] )['label'] ); ?><?php echo empty( $channel['refresh_needed'] ) ? '' : esc_html( ' · ' . __( 'Reconnect it in Postiz', 'color-vivo-social-publishing-for-postiz' ) ); ?></span>
 				</label>
 			<?php endforeach; ?>
 		</p>

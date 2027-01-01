@@ -4,7 +4,7 @@ Tags: postiz, social media, auto post, schedule, self-hosted
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,7 +87,9 @@ Yes. Use https://api.postiz.com as the URL.
 
 = Which social networks are supported? =
 
-Every channel you connect in Postiz. The plugin knows the character limits and settings of the most common ones (X, LinkedIn, Bluesky, Mastodon, Threads, Instagram, Facebook, Pinterest, TikTok, Google Business, Telegram, Discord…).
+X, LinkedIn, Bluesky, Mastodon, Threads, Instagram, Facebook, Pinterest, TikTok, Google Business, Telegram, Discord, Slack and the other Postiz channels that publish a text with images. Discord and Slack need a channel ID, Pinterest a board ID and TikTok who can see the post: set them in the publishing profile, under the template of each channel.
+
+Networks that need a video, a community or an article title are not supported yet and are skipped with a notice, without affecting the rest: YouTube, Reddit, Lemmy, Dribbble, Medium, Dev.to, Hashnode, WordPress, Listmonk, Skool and Whop.
 
 = Can I write a different text for each network? =
 
@@ -148,6 +150,15 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 
 == Changelog ==
 
+= 1.0.3 =
+* Fixed: a Discord, Slack or TikTok channel made Postiz reject the post for every network. The profile now asks for the settings they need (channel ID, who can see the post).
+* Fixed: if Postiz rejects one channel, the other channels are still sent and the error stays on the one that failed.
+* Fixed: networks the plugin cannot fill in yet (YouTube, Reddit, Medium…) are skipped with a notice.
+* Fixed: a LinkedIn carousel with fewer than two images is sent as a normal post instead of being rejected.
+* Fixed: the Google Business button now links to the post. Before, it was not shown.
+* Fixed: character limits of Discord (1,980) and TikTok (2,000).
+* New: channels that lost their connection show "Reconnect it in Postiz", and the post says so instead of failing later.
+
 = 1.0.2 =
 * Tested with WordPress 7.2.
 * JavaScript compiled with up-to-date build tools. No changes in how the plugin works.
@@ -167,6 +178,9 @@ The editor panel and the admin screens are built from the JavaScript sources in 
 * WP-CLI commands and Abilities API for AI agents.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Fixes posts rejected on every network when the profile included Discord, Slack or TikTok. Open the profile and fill in the new settings of those channels.
 
 = 1.0.2 =
 Tested with WordPress 7.2. No changes in how the plugin works.

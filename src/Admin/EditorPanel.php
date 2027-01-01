@@ -119,11 +119,12 @@ final class EditorPanel implements Module {
 			),
 			'channels'    => array_map(
 				static fn ( array $channel ): array => array(
-					'id'         => $channel['id'],
-					'name'       => $channel['name'],
-					'identifier' => $channel['identifier'],
-					'picture'    => $channel['picture'],
-					'disabled'   => $channel['disabled'],
+					'id'             => $channel['id'],
+					'name'           => $channel['name'],
+					'identifier'     => $channel['identifier'],
+					'picture'        => $channel['picture'],
+					'disabled'       => $channel['disabled'],
+					'refresh_needed' => ! empty( $channel['refresh_needed'] ),
 				),
 				$channels
 			),
